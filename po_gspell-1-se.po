@@ -1,0 +1,159 @@
+# Northern Sami translation for gspell
+# Copyright (c) 2021 Rosetta Contributors and Canonical Ltd 2021
+# This file is distributed under the same license as the gspell package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gspell\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2025-01-05 20:22+0000\n"
+"PO-Revision-Date: 2026-05-10 22:11+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:32+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+
+#: gspell/gspell-checker.c:397
+#, c-format
+msgid "Error when checking the spelling of word “%s”: %s"
+msgstr "Meattáhus go dárkkistii sáni “%s” čállinvuogi: %s"
+
+#. Translators: Displayed in the "Check Spelling"
+#. * dialog if there are no suggestions for the current
+#. * misspelled word.
+#. 
+#. No suggestions. Put something in the menu anyway...
+#: gspell/gspell-checker-dialog.c:132 gspell/gspell-context-menu.c:199
+msgid "(no suggested words)"
+msgstr "(eai evttohuvvon sánit)"
+
+#: gspell/gspell-checker-dialog.c:217
+msgid "Error:"
+msgstr "Meattáhus:"
+
+#: gspell/gspell-checker-dialog.c:253
+msgid "Completed spell checking"
+msgstr "Čállinvuohkedárkkisteapmi lea čađahuvvon"
+
+#: gspell/gspell-checker-dialog.c:257
+msgid "No misspelled words"
+msgstr "Ii leat boastut čállojuvvon sátni"
+
+#. Translators: Displayed in the "Check
+#. * Spelling" dialog if the current word
+#. * isn't misspelled.
+#. 
+#: gspell/gspell-checker-dialog.c:484
+msgid "(correct spelling)"
+msgstr "(riekta čállin)"
+
+#: gspell/gspell-checker-dialog.c:626
+msgid "Suggestions"
+msgstr "Evttohusat"
+
+#: gspell/gspell-context-menu.c:134
+msgid "_Language"
+msgstr "_Giella"
+
+#: gspell/gspell-context-menu.c:222
+msgid "_More…"
+msgstr "_Eanet..."
+
+#. Ignore all
+#: gspell/gspell-context-menu.c:267
+msgid "_Ignore All"
+msgstr "_Badjelgeahča Visot"
+
+#. Add to Dictionary
+#: gspell/gspell-context-menu.c:285
+msgid "_Add"
+msgstr "_Lasit"
+
+#: gspell/gspell-context-menu.c:322
+msgid "_Spelling Suggestions…"
+msgstr "_Čállinvuohkievttohusat..."
+
+#. Translators: %s is the language ISO code.
+#: gspell/gspell-language.c:71
+#, c-format
+msgctxt "language"
+msgid "Unknown (%s)"
+msgstr "Amas (%s)"
+
+#: gspell/gspell-language-chooser-button.c:66
+msgid "No language selected"
+msgstr "Ii leat válljejuvvon giella"
+
+#: gspell/gspell-navigator-text-view.c:292
+msgid ""
+"Spell checker error: no language set. It’s maybe because no dictionaries are "
+"installed."
+msgstr ""
+
+#: gspell/resources/checker-dialog.ui:7
+msgid "Check Spelling"
+msgstr "Čállindárkkisteapmi"
+
+#: gspell/resources/checker-dialog.ui:36
+msgid "Misspelled word:"
+msgstr "Vealahuvvon sátni:"
+
+#: gspell/resources/checker-dialog.ui:49
+msgid "word"
+msgstr "sátni"
+
+#: gspell/resources/checker-dialog.ui:66
+msgid "Change _to:"
+msgstr "Molsso _dasa:"
+
+#: gspell/resources/checker-dialog.ui:91
+msgid "Check _Word"
+msgstr ""
+
+#: gspell/resources/checker-dialog.ui:120
+msgid "_Suggestions:"
+msgstr "_Evttohusat:"
+
+#: gspell/resources/checker-dialog.ui:133
+msgid "_Ignore"
+msgstr "_Badjelgeahča"
+
+#: gspell/resources/checker-dialog.ui:146
+msgid "Ignore _All"
+msgstr "Badjelgeahčča _Visot"
+
+#: gspell/resources/checker-dialog.ui:159
+msgid "Cha_nge"
+msgstr "Rievdadus"
+
+#: gspell/resources/checker-dialog.ui:174
+msgid "Change A_ll"
+msgstr "Rievdat Visot"
+
+#: gspell/resources/checker-dialog.ui:191
+msgid "User dictionary:"
+msgstr "Geavaheaddji sátnegirji:"
+
+#: gspell/resources/checker-dialog.ui:203
+msgid "Add w_ord"
+msgstr "Lasit sáni"
+
+#: gspell/resources/language-dialog.ui:7
+msgid "Set Language"
+msgstr "Bija giela"
+
+#: gspell/resources/language-dialog.ui:20
+msgid "Select the spell checking _language."
+msgstr "Vállje čállindárkkistan _giela."
+
+#: gspell/resources/language-dialog.ui:61
+msgid "_Cancel"
+msgstr "_Gaskkalduhte"
+
+#: gspell/resources/language-dialog.ui:68
+msgid "_Select"
+msgstr "_Vállje"

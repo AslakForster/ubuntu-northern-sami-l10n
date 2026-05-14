@@ -1,0 +1,1380 @@
+# Northern Sami translation for aptdaemon
+# Copyright (c) 2012 Rosetta Contributors and Canonical Ltd 2012
+# This file is distributed under the same license as the aptdaemon package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2012.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: aptdaemon\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-12-06 21:13+0000\n"
+"PO-Revision-Date: 2026-03-24 04:39+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:28+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+"Language: se\n"
+
+#: ../data/org.debian.apt.policy.in.h:1 ../aptdaemon/console.py:569
+msgid "Remove downloaded package files"
+msgstr "Sihko viežžan pakkafiillaid"
+
+#: ../data/org.debian.apt.policy.in.h:2
+msgid "To clean downloaded package files, you need to authenticate."
+msgstr "Viežžan pakkafiillaid sihkut, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:3
+msgid "Change software configuration"
+msgstr "Rievdat prográmma hábmenaga"
+
+#: ../data/org.debian.apt.policy.in.h:4
+msgid "To change software settings, you need to authenticate."
+msgstr "Prográmma hábmenaga rievdadit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:5
+msgid "Change software repository"
+msgstr "Rievdat prográmma áššehisvuođaid"
+
+#: ../data/org.debian.apt.policy.in.h:6
+msgid "To change software repository settings, you need to authenticate."
+msgstr "Prográmma áššehisvuođaid rievdadit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:7
+msgid "Install package file"
+msgstr "Sajáiduhttit pakkafiilla"
+
+#: ../data/org.debian.apt.policy.in.h:8
+msgid "To install this package, you need to authenticate."
+msgstr "Dán pakka sajáiduhttit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:9
+msgid "Update package information"
+msgstr "Ođasmahttit pakkadieđuid"
+
+#: ../data/org.debian.apt.policy.in.h:10
+msgid "To update the software catalog, you need to authenticate."
+msgstr "Prográmma katalogga ođasmahttit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:11
+msgid "Install or remove packages"
+msgstr "Sajáiduhttit dahje váldit eret pakkaid"
+
+#: ../data/org.debian.apt.policy.in.h:12
+msgid "To install or remove software, you need to authenticate."
+msgstr ""
+"Prográmmaid sajáiduhttit dahje váldit eret, don galggat autentiseret."
+
+#. This priviledge will be requested when installing a package
+#. from a high trusted repository that can be explicitely whitelisted.
+#. 
+#. The defaults for this action are the same as
+#. "org.debian.apt.install-or-remove-packages".
+#. 
+#. The admin can override them to e.g. allow passwordless installs for
+#. leightweight applications like unity-webapps or for packages
+#. comming from high trust repositories (like internal repositories)
+#. 
+#: ../data/org.debian.apt.policy.in.h:23
+msgid "Install software from a high-trust whitelisted repository."
+msgstr "Sajáiduhttit prográmmaid allaluohttámuš lista čujuhusas."
+
+#: ../data/org.debian.apt.policy.in.h:24
+msgid "To install software, you need to authenticate."
+msgstr "Prográmmaid sajáiduhttit, don galggat autentiseret."
+
+#. This privilege allows to call AddRepository, UpdateCache(Partially)
+#. and InstallPackages in a row and only authenticating once.
+#. 
+#. The client has to authenticate for this privilege before calling
+#. the aptdaemon methods.
+#: ../data/org.debian.apt.policy.in.h:30
+msgid "Add a new repository and install packages from it"
+msgstr "Lasit ođđa áššehisvuođa ja sajáiduhttit pakkaid das"
+
+#: ../data/org.debian.apt.policy.in.h:31
+msgid "To install software from a new source, you need to authenticate."
+msgstr "Prográmmaid sajáiduhttit ođđa gáldus, don galggat autentiseret."
+
+#. This privilege allows to call AddRepository, UpdateCache(Partially)
+#. and InstallPackages in a row and only authenticating once.
+#. 
+#. The client has to authenticate for this privilege before calling
+#. the aptdaemon methods.
+#. 
+#. The only difference to install-packages-from-new-repo is the wording
+#. of the message. It is required by Ubuntu's Software-Center.
+#: ../data/org.debian.apt.policy.in.h:40
+msgid ""
+"Add a new repository of purchased software and install packages from it"
+msgstr "Lasit ođđa oastinprográmma áššehisvuođa ja sajáiduhttit pakkaid das"
+
+#: ../data/org.debian.apt.policy.in.h:41
+msgid "To install purchased software, you need to authenticate."
+msgstr "Oastinprográmmaid sajáiduhttit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:42
+msgid "Upgrade packages"
+msgstr "Ođasmahttit pakkaid"
+
+#: ../data/org.debian.apt.policy.in.h:43
+msgid "To install updated software, you need to authenticate."
+msgstr "Ođasmahtton prográmmaid sajáiduhttit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:44
+msgid "Cancel the task of another user"
+msgstr "Gaskkalduhtit eará geavaheaddji barggu"
+
+#: ../data/org.debian.apt.policy.in.h:45
+msgid "To cancel someone else's software changes, you need to authenticate."
+msgstr ""
+"Eará olbmo prográmma rievdamii gaskkalduhtit, don galggat autentiseret."
+
+#: ../data/org.debian.apt.policy.in.h:46
+msgid "Set a proxy for software downloads"
+msgstr "Ásahit prográmma viežžami proseksa"
+
+#: ../data/org.debian.apt.policy.in.h:47
+msgid ""
+"To use a proxy server for downloading software, you need to authenticate."
+msgstr ""
+"Proseksa servera geavahit prográmmaid viežžamii, don galggat autentiseret."
+
+#: ../aptdaemon/console.py:186
+msgid "ERROR"
+msgstr "MEATTÁHUS"
+
+#: ../aptdaemon/console.py:220
+#, python-format
+msgid "Downloaded %(cur)sB of %(total)sB at %(rate)sB/s"
+msgstr "Viežžojuvvon %(cur)sB %(total)sB:is %(rate)sB/s"
+
+#: ../aptdaemon/console.py:226
+#, python-format
+msgid "Downloaded %(cur)sB of %(total)sB"
+msgstr "Viežžojuvvon %(cur)sB %(total)sB:is"
+
+#: ../aptdaemon/console.py:356 ../aptdaemon/console.py:361
+msgid "ERROR:"
+msgstr "MEATTÁHUS:"
+
+#: ../aptdaemon/console.py:357
+msgid "You are not allowed to perform this action."
+msgstr "Ii leat lohpi dahkat dán doaimma."
+
+#: ../aptdaemon/console.py:377 ../aptdaemon/console.py:505
+msgid "Queuing"
+msgstr "Vuoordámuš"
+
+#: ../aptdaemon/console.py:385 ../aptdaemon/enums.py:510
+msgid "Resolving dependencies"
+msgstr "Gaskavuođaid reŋgestallan"
+
+#. TRANSLATORS: %s is the number of packages
+#: ../aptdaemon/console.py:427
+#, python-format
+msgid "The following NEW package will be installed (%(count)s):"
+msgid_plural "The following NEW packages will be installed (%(count)s):"
+msgstr[0] "Dát OĐĐA pakka sajáiduhttá (%(count)s):"
+msgstr[1] "Dát OĐĐA pakkat sajáiduhttet (%(count)s):"
+
+#. TRANSLATORS: %s is the number of packages
+#: ../aptdaemon/console.py:435
+#, python-format
+msgid "The following package will be upgraded (%(count)s):"
+msgid_plural "The following packages will be upgraded (%(count)s):"
+msgstr[0] "Dát pakka ođasmahttá (%(count)s):"
+msgstr[1] "Dát pakkat ođasmahttet (%(count)s):"
+
+#. TRANSLATORS: %s is the number of packages
+#: ../aptdaemon/console.py:443
+#, python-format
+msgid "The following package will be REMOVED (%(count)s):"
+msgid_plural "The following packages will be REMOVED (%(count)s):"
+msgstr[0] "Dát pakka VÁLDÁ ERET (%(count)s):"
+msgstr[1] "Dát pakkat VÁLDET ERET (%(count)s):"
+
+#. TRANSLATORS: %s is the number of packages
+#: ../aptdaemon/console.py:452
+#, python-format
+msgid "The following package will be DOWNGRADED (%(count)s):"
+msgid_plural "The following packages will be DOWNGRADED (%(count)s):"
+msgstr[0] "Dát pakka VULOSMAHTÁ (%(count)s):"
+msgstr[1] "Dát pakkat VULOSMAHTET (%(count)s):"
+
+#. TRANSLATORS: %s is the number of packages
+#: ../aptdaemon/console.py:460
+#, python-format
+msgid "The following package will be reinstalled (%(count)s):"
+msgid_plural "The following packages will be reinstalled (%(count)s):"
+msgstr[0] "Dát pakka ođđasit sajáiduhttá (%(count)s):"
+msgstr[1] "Dát pakkat ođđasit sajáiduhttet (%(count)s):"
+
+#: ../aptdaemon/console.py:467
+#, python-format
+msgid "The following package has been kept back (%(count)s):"
+msgid_plural "The following packages have been kept back (%(count)s):"
+msgstr[0] "Dát pakka lea bohttán (%(count)s):"
+msgstr[1] "Dát pakkat leat bohttán (%(count)s):"
+
+#: ../aptdaemon/console.py:475
+#, python-format
+msgid "Need to get %sB of archives."
+msgstr "Dárbbašuvvo %sB arkiiivvaid viežžat."
+
+#: ../aptdaemon/console.py:478
+#, python-format
+msgid "After this operation, %sB of additional disk space will be used."
+msgstr "Dán doaimma maŋŋá, %sB lassá giehtačilgeorru geavahuvvo."
+
+#: ../aptdaemon/console.py:482
+#, python-format
+msgid "After this operation, %sB of additional disk space will be freed."
+msgstr "Dán doaimma maŋŋá, %sB giehtačilgeorru friddja."
+
+#: ../aptdaemon/console.py:490 ../aptdaemon/console.py:492
+msgid "Do you want to continue [Y/n]?"
+msgstr "Hálidat go don joatkit [Y/n]?"
+
+#: ../aptdaemon/console.py:513
+msgid ""
+"To operate on more than one package put the package names in quotation "
+"marks:\n"
+"aptdcon --install \"foo bar\""
+msgstr ""
+"Go áiggut bargat eanet go okta pakkain, čále pakkanamahusaid guovddážiid\n"
+"sisa:\n"
+"aptdcon --install \"foo bar\""
+
+#: ../aptdaemon/console.py:519
+msgid "Refresh the cache"
+msgstr "Ođasmahttit cache"
+
+#: ../aptdaemon/console.py:522
+msgid ""
+"Try to resolve broken dependencies. Potentially dangerous operation since it "
+"could try to remove many packages."
+msgstr ""
+"Geahččal reŋgestallat billistuvvon gaskavuođaid. Sáhttá leat váralaš go "
+"sáhttá geahččalit váldit ollu pakkaid eret."
+
+#: ../aptdaemon/console.py:527
+msgid "Try to finish a previous incompleted installation"
+msgstr "Geahččal nohkkat ovddit nohkeheapme sajáiduhttima"
+
+#: ../aptdaemon/console.py:531 ../aptdaemon/console.py:544
+msgid "Install the given packages"
+msgstr "Sajáiduhttit addojuvvon pakkat"
+
+#: ../aptdaemon/console.py:534
+msgid "Reinstall the given packages"
+msgstr "Ođđasit sajáiduhttit addojuvvon pakkat"
+
+#: ../aptdaemon/console.py:537
+msgid "Remove the given packages"
+msgstr "Váldde eret addojuvvon pakkat"
+
+#: ../aptdaemon/console.py:540
+msgid "Remove the given packages including configuration files"
+msgstr "Váldde eret addojuvvon pakkat (mielddis hábmenfiillat)"
+
+#: ../aptdaemon/console.py:547
+msgid "Downgrade the given packages"
+msgstr "Vulosmahte addojuvvon pakkat"
+
+#: ../aptdaemon/console.py:550
+msgid "Deprecated: Please use --safe-upgrade"
+msgstr "Doallojuvvon: Geahča --safe-upgrade"
+
+#: ../aptdaemon/console.py:554
+msgid "Upgrade the system in a safe way"
+msgstr "Ođasmahte vuogádaga turvvalaččat"
+
+#: ../aptdaemon/console.py:557
+msgid "Upgrade the system, possibly installing and removing packages"
+msgstr "Ođasmahte vuogádaga, sáhttá sajáiduhttit ja váldit eret pakkaid"
+
+#: ../aptdaemon/console.py:561
+msgid "Add new repository from the given deb-line"
+msgstr "Lasit ođđa áššehisvuođa addojuvvon deb-rivttes"
+
+#: ../aptdaemon/console.py:565
+msgid ""
+"Specify an alternative sources.list.d file to which repositories should be "
+"added."
+msgstr "Mearrit nuppi sources.list.d fiilla masa áššehisvuođat lasihuvvojit."
+
+#: ../aptdaemon/console.py:572
+msgid ""
+"Reconfigure installed packages. Optionally the minimum priority of questions "
+"can be specified"
+msgstr ""
+"Ođđasit hábme sajáiduvvon pakkaid. Sáhttá mearrit gažaldagaid vuolimus "
+"vuordámuša."
+
+#: ../aptdaemon/console.py:577
+msgid "The minimum debconf priority of question to be displayed"
+msgstr "Debconf-gažaldaga vuolimus vuordámuš mii čájehuvvo"
+
+#: ../aptdaemon/console.py:581
+msgid "Do not attach to the apt terminal"
+msgstr "Ále čatna apt-terminálii"
+
+#: ../aptdaemon/console.py:585
+msgid "Allow packages from unauthenticated sources"
+msgstr "Lohke pakkaid autentiserkeahtes gálduin"
+
+#: ../aptdaemon/console.py:589
+msgid ""
+"Show additional information about the packages. Currently only the version "
+"number"
+msgstr "Čájet lassedieđuid pakkain. Dál dušše versuvnnanummir"
+
+#: ../aptdaemon/console.py:597 ../aptdaemon/enums.py:515
+msgid "Waiting for authentication"
+msgstr "Vuordá autentiseren"
+
+#: ../aptdaemon/core.py:2034
+msgid "Do not shutdown the daemon because of inactivity"
+msgstr "Ále heaittih daemona doaimmaheapmi dihte"
+
+#: ../aptdaemon/core.py:2039
+msgid "Do not load any plugins"
+msgstr "Ále viečča nu gohčoduvvon plugiinnat"
+
+#: ../aptdaemon/core.py:2043
+msgid "Show internal processing information"
+msgstr "Čájet sisdoaimma dieđuid"
+
+#: ../aptdaemon/core.py:2048
+msgid "Quit and replace an already running daemon"
+msgstr "Heaitti ja buhtte jo doaibmi daemona"
+
+#: ../aptdaemon/core.py:2053
+msgid "Listen on the DBus session bus (Only required for testing"
+msgstr "Guldal DBus-šiehtadusbussas (Dušše geahččami várás)"
+
+#: ../aptdaemon/core.py:2057
+msgid "Perform operations in the given chroot"
+msgstr "Dahke doaimmat addojuvvon chroot:s"
+
+#: ../aptdaemon/core.py:2062
+msgid "Store profile stats in the specified file"
+msgstr "Vurke profiilla stáhtastihkka mearriduvvon fiillas"
+
+#: ../aptdaemon/core.py:2067
+msgid "Do not make any changes to the system (Only of use to developers)"
+msgstr "Ále dahke maidege rievdadusaid vuogádahkii (Dušše ovdánahttiide)"
+
+#: ../aptdaemon/enums.py:328
+msgid "Installed file"
+msgstr "Sajáiduvvon fiila"
+
+#: ../aptdaemon/enums.py:329
+msgid "Installed packages"
+msgstr "Sajáiduvvon pakkat"
+
+#: ../aptdaemon/enums.py:330
+msgid "Updated cache"
+msgstr "Ođasmahtton cache"
+
+#: ../aptdaemon/enums.py:331
+msgid "Search done"
+msgstr "Ohcan geargan"
+
+#: ../aptdaemon/enums.py:332
+msgid "Removed packages"
+msgstr "Eretojuvvon pakkat"
+
+#: ../aptdaemon/enums.py:333
+msgid "Updated packages"
+msgstr "Ođasmahtton pakkat"
+
+#: ../aptdaemon/enums.py:334
+msgid "Upgraded system"
+msgstr "Ođasmahtton vuogádat"
+
+#: ../aptdaemon/enums.py:335
+msgid "Applied changes"
+msgstr "Geavahuvvon rievdadusat"
+
+#: ../aptdaemon/enums.py:336
+msgid "Repaired incomplete installation"
+msgstr "Divvun nohkeheapme sajáiduhttin"
+
+#: ../aptdaemon/enums.py:337
+msgid "Repaired broken dependencies"
+msgstr "Divvun billistuvvon gaskavuođat"
+
+#: ../aptdaemon/enums.py:338
+msgid "Added software source"
+msgstr "Lasis prográmma gáldu"
+
+#: ../aptdaemon/enums.py:339
+msgid "Enabled component of the distribution"
+msgstr "Aktiveren jagihis komponeanta"
+
+#: ../aptdaemon/enums.py:340
+msgid "Removed downloaded package files"
+msgstr "Sihkon viežžan pakkafiillat"
+
+#: ../aptdaemon/enums.py:341
+msgid "Reconfigured installed packages"
+msgstr "Ođđasit hábmen sajáiduvvon pakkat"
+
+#: ../aptdaemon/enums.py:345
+msgid "Successful"
+msgstr "Lihkostuvai"
+
+#: ../aptdaemon/enums.py:346
+msgid "Canceled"
+msgstr "Gaskkalduvvon"
+
+#: ../aptdaemon/enums.py:347 ../aptdaemon/enums.py:552
+msgid "Failed"
+msgstr "Filtii"
+
+#: ../aptdaemon/enums.py:350
+msgid "Installing file"
+msgstr "Sajáiduhttin fiilla"
+
+#: ../aptdaemon/enums.py:351
+msgid "Installing packages"
+msgstr "Sajáiduhttin pakkaid"
+
+#: ../aptdaemon/enums.py:352
+msgid "Updating cache"
+msgstr "Ođasmahttin cache"
+
+#: ../aptdaemon/enums.py:353
+msgid "Removing packages"
+msgstr "Váldit eret pakkaid"
+
+#: ../aptdaemon/enums.py:354
+msgid "Updating packages"
+msgstr "Ođasmahttin pakkaid"
+
+#: ../aptdaemon/enums.py:355
+msgid "Upgrading system"
+msgstr "Ođasmahttin vuogádaga"
+
+#: ../aptdaemon/enums.py:356 ../aptdaemon/enums.py:511
+msgid "Applying changes"
+msgstr "Geavahit rievdadusaid"
+
+#: ../aptdaemon/enums.py:357
+msgid "Repairing incomplete installation"
+msgstr "Divvun nohkeheapme sajáiduhttima"
+
+#: ../aptdaemon/enums.py:358
+msgid "Repairing installed software"
+msgstr "Divvun sajáiduvvon prográmmaid"
+
+#: ../aptdaemon/enums.py:359
+msgid "Adding software source"
+msgstr "Lasit prográmma gáldu"
+
+#: ../aptdaemon/enums.py:360
+msgid "Enabling component of the distribution"
+msgstr "Aktivere jagihis komponeantta"
+
+#: ../aptdaemon/enums.py:361
+msgid "Removing downloaded package files"
+msgstr "Sihko viežžan pakkafiillaid"
+
+#: ../aptdaemon/enums.py:362
+msgid "Reconfiguring installed packages"
+msgstr "Ođđasit hábmen sajáiduvvon pakkaid"
+
+#: ../aptdaemon/enums.py:363 ../aptdaemon/enums.py:500
+msgid "Searching"
+msgstr "Ohcamin"
+
+#: ../aptdaemon/enums.py:367
+msgid "Installation of the package file failed"
+msgstr "Pakkafiilla sajáiduhttin filtii"
+
+#: ../aptdaemon/enums.py:368
+msgid "Installation of software failed"
+msgstr "Prográmmaid sajáiduhttin filtii"
+
+#: ../aptdaemon/enums.py:369
+msgid "Refreshing the software list failed"
+msgstr "Prográmma listtu ođasmahttin filtii"
+
+#: ../aptdaemon/enums.py:370
+msgid "Removing software failed"
+msgstr "Prográmmaid eretváldin filtii"
+
+#: ../aptdaemon/enums.py:371
+msgid "Updating software failed"
+msgstr "Prográmmaid ođasmahttin filtii"
+
+#: ../aptdaemon/enums.py:372
+msgid "Upgrading the system failed"
+msgstr "Vuogádaga ođasmahttin filtii"
+
+#: ../aptdaemon/enums.py:373
+msgid "Applying software changes failed"
+msgstr "Prográmma rievdadusaid geavahit filtii"
+
+#: ../aptdaemon/enums.py:374
+msgid "Repairing incomplete installation failed"
+msgstr "Nohkeheapme sajáiduhttima divvun filtii"
+
+#: ../aptdaemon/enums.py:376
+msgid "Repairing broken dependencies failed"
+msgstr "Billistuvvon gaskavuođaid divvun filtii"
+
+#: ../aptdaemon/enums.py:377
+msgid "Adding software source failed"
+msgstr "Prográmma gáldu lasit filtii"
+
+#: ../aptdaemon/enums.py:378
+msgid "Enabling component of the distribution failed"
+msgstr "Jagihis komponeantta aktivere filtii"
+
+#: ../aptdaemon/enums.py:380 ../aptdaemon/enums.py:381
+msgid "Removing downloaded package files failed"
+msgstr "Viežžan pakkafiillaid sihko filtii"
+
+#: ../aptdaemon/enums.py:382
+msgid "Search failed"
+msgstr "Ohcan filtii"
+
+#: ../aptdaemon/enums.py:383
+msgid "Adding license key"
+msgstr "Lasit liseanssačoavddaga"
+
+#: ../aptdaemon/enums.py:387 ../aptdaemon/enums.py:388
+msgid "Check your Internet connection."
+msgstr "Dárkkaste Interneahttagaskavuođa."
+
+#: ../aptdaemon/enums.py:389
+msgid ""
+"Check if you are using third party repositories. If so disable them, since "
+"they are a common source of problems.\n"
+"Furthermore run the following command in a Terminal: apt-get install -f"
+msgstr ""
+"Dárkkaste jos geavahat goalmmáid oasáid áššehisvuođaid. Jos nu lea, "
+"deaktivere daid, go dat leat dábálaš\n"
+"váttisvuođaid gáldu.\n"
+"Lasit jođihe čuovvovaš gohččuma Terminálas: apt-get install -f"
+
+#: ../aptdaemon/enums.py:394
+msgid "The selected file may not be a GPG key file or it might be corrupt."
+msgstr ""
+"Válljejuvvon fiila ii sáhttá leat GPG-čoavddafiila dahje sáhttá leat "
+"billistuvvon."
+
+#: ../aptdaemon/enums.py:396
+msgid ""
+"The selected key couldn't be removed. Check that you provided a valid "
+"fingerprint."
+msgstr ""
+"Válljejuvvon čoavddaga ii sáhttán váldit eret. Dárkkaste ahte addet doarvái "
+"doaibmanguovddáža."
+
+#: ../aptdaemon/enums.py:398
+msgid ""
+"Check if you are currently running another software management tool, e.g. "
+"Synaptic or aptitude. Only one tool is allowed to make changes at a time."
+msgstr ""
+"Dárkkaste jos lea dego Synaptic dahje aptitude jo doaibmamin. Dušše okta "
+"reaidu sáhttá rievdadusaid dahkat seammá áigge."
+
+#: ../aptdaemon/enums.py:401
+msgid ""
+"This is a serious problem. Try again later. If this problem appears again, "
+"please report an error to the developers."
+msgstr ""
+"Dát lea váralaš váttisvuohta. Geahččal maŋŋálaga. Jos dát váttisvuohta "
+"čájeha fas, de dieđih meattáhusa ovdánahttiide."
+
+#: ../aptdaemon/enums.py:404
+msgid ""
+"Check the spelling of the package name, and that the appropriate repository "
+"is enabled."
+msgstr ""
+"Dárkkaste pakkanama čállinvilla ja ahte doarvái áššehisvuohta lea aktiveren."
+
+#: ../aptdaemon/enums.py:406
+msgid "There isn't any need for an update."
+msgstr "Eai dárbbašuvvo ođasmahttimat."
+
+#: ../aptdaemon/enums.py:407
+msgid "There isn't any need for an installation"
+msgstr "Eai dárbbašuvvo sajáiduhttimat."
+
+#: ../aptdaemon/enums.py:409
+msgid "There isn't any need for a removal."
+msgstr "Eai dárbbašuvvo eretváldimat."
+
+#: ../aptdaemon/enums.py:410
+msgid ""
+"You requested to remove a package which is an essential part of your system."
+msgstr "Don ceavzit váldit eret pakka mii lea vuogádaga deháleamos oassi."
+
+#: ../aptdaemon/enums.py:413
+msgid ""
+"The connection to the daemon was lost. Most likely the background daemon "
+"crashed."
+msgstr "Gaskavuohta daemonii gádjui. Vissásit duogášdaemon lea gahččan."
+
+#: ../aptdaemon/enums.py:415
+msgid "The installation or removal of a software package failed."
+msgstr "Prográmmapakka sajáiduhttin dahje eretváldin filtii."
+
+#: ../aptdaemon/enums.py:417
+msgid "The requested feature is not supported."
+msgstr "Ceavzán doaibma ii leat doaibmán."
+
+#: ../aptdaemon/enums.py:418
+msgid ""
+"There seems to be a programming error in aptdaemon, the software that allows "
+"you to install/remove software and to perform other package management "
+"related tasks."
+msgstr ""
+"Oaidnu lea prográmmafeaila aptdaemonis, mii lea prográmma mii lea veahkkin "
+"sajáiduhttit/váldit eret prográmmaid ja dahkat eará pakkadoaimmaid."
+
+#: ../aptdaemon/enums.py:422
+msgid ""
+"This error could be caused by required additional software packages which "
+"are missing or not installable. Furthermore there could be a conflict "
+"between software packages which are not allowed to be installed at the same "
+"time."
+msgstr ""
+"Dát meattáhus sáhttá lea dárbbu lasiprográmmain mat váilut dahje eai sáhte "
+"sajáiduhttit. Lasit sáhttá lea konflihkta prográmmabajilgeassimis mat eai "
+"leat lohpi sajáiduhttit seammás."
+
+#: ../aptdaemon/enums.py:428
+msgid "This requires installing packages from unauthenticated sources."
+msgstr "Dát dáhttá sajáiduhttit pakkaid autentiserkeahtes gálduin."
+
+#: ../aptdaemon/enums.py:430
+msgid ""
+"The installation could have failed because of an error in the corresponding "
+"software package or it was cancelled in an unfriendly way. You have to "
+"repair this before you can install or remove any further software."
+msgstr ""
+"Sajáiduhttin sáhttá leat filtan meattáhusa dihte ovddasteaddji "
+"prográmmapakkas dahje dat gaskkalduvvon ii dorvvolaččat. Don fertet divvut "
+"dán ovdal go sáhtát sajáiduhttit dahje váldit eret eará prográmmaid."
+
+#: ../aptdaemon/enums.py:436
+msgid ""
+"Please copy the file to your local computer and check the file permissions."
+msgstr "Málle fiilla iežat dihtoris ja dárkkaste fiillaoigevuođaid."
+
+#: ../aptdaemon/enums.py:439
+msgid ""
+"The installation of a package which violates the quality standards isn't "
+"allowed. This could cause serious problems on your computer. Please contact "
+"the person or organisation who provided this package file and include the "
+"details beneath."
+msgstr ""
+"Sajáiduhttin pakka mii rikko kvalitehtastandárdaid ii leat lohpi. Dát sáhttá "
+"dahkat váralaš váttisvuođaid iežat dihtoris. Váldde oktavuođa olbmo dahje "
+"organisašuvdnii mii attii dán pakkafiilla ja lasit vuollegeahččama."
+
+#: ../aptdaemon/enums.py:446
+msgid ""
+"The downloaded license key which is required to run this piece of software "
+"is not valid or could not be installed correctly.\n"
+"See the details for more information."
+msgstr ""
+"Viežžojuvvon liseanssačoavdda mii dárbbašuvvo dán prográmma jođihit ii leat "
+"doarvái dahje ii sáhttán sajáiduhttit riekta.\n"
+"Geahča bienaid lassedieđuid várás."
+
+#: ../aptdaemon/enums.py:452
+msgid "All available upgrades have already been installed."
+msgstr "Buot olli ođasmattamat leat juo sajáiduvvon."
+
+#: ../aptdaemon/enums.py:454
+msgid ""
+"The license key which allows you to use this piece of software could not be "
+"downloaded. Please check your network connection."
+msgstr ""
+"Liseanssačoavdda mii lea veahkkin geavahit dán prográmma ii sáhttán viežžat. "
+"Dárkkaste gaskavuođa."
+
+#: ../aptdaemon/enums.py:458
+msgid "You don't have the required privileges to perform this action."
+msgstr "Eai leat dárbbu oigevuođat dán doaimma dahkat."
+
+#: ../aptdaemon/enums.py:460
+msgid ""
+"You either provided a wrong password or cancelled the authorization.\n"
+"Furthermore there could also be a technical reason for this error if you "
+"haven't seen a password dialog: your desktop environment doesn't provide a "
+"PolicyKit session agent."
+msgstr ""
+"Don addet boasttubeaivvá dahje gaskkalduhtet doaibmaváldi.\n"
+"Lasit sáhttá leat teknihkalaš meattáhus jos ii leat oaidnán "
+"beaivvášfievrrideami: du beassánvuorráseapmi ii addi PolicyKit-"
+"šiehtadusagieđahalli."
+
+#: ../aptdaemon/enums.py:468
+msgid "Failed to download package files"
+msgstr "Pakkafiillaid viežžamin filtii"
+
+#: ../aptdaemon/enums.py:469
+msgid "Failed to download repository information"
+msgstr "Áššehisvuođaid dieđuid viežžamin filtii"
+
+#: ../aptdaemon/enums.py:471
+msgid "Package dependencies cannot be resolved"
+msgstr "Pakkagaskavuođaid ii sáhte reŋgestallat"
+
+#: ../aptdaemon/enums.py:472
+msgid "The package system is broken"
+msgstr "Pakkavuogádat lea billistuvvon"
+
+#: ../aptdaemon/enums.py:473
+msgid "Key was not installed"
+msgstr "Čoavdda ii sajáiduvvon"
+
+#: ../aptdaemon/enums.py:474
+msgid "Key was not removed"
+msgstr "Čoavdda ii eretojuvvon"
+
+#: ../aptdaemon/enums.py:475
+msgid "Failed to lock the package manager"
+msgstr "Pakkahálddašeaddji låsse filtii"
+
+#: ../aptdaemon/enums.py:476
+msgid "Failed to load the package list"
+msgstr "Pakkalisttu viežžamin filtii"
+
+#: ../aptdaemon/enums.py:477
+msgid "Package does not exist"
+msgstr "Pakka ii leat doaimmas"
+
+#: ../aptdaemon/enums.py:478
+msgid "Package is already up to date"
+msgstr "Pakka lea juo ođasmahtton"
+
+#: ../aptdaemon/enums.py:479
+msgid "Package is already installed"
+msgstr "Pakka lea juo sajáiduvvon"
+
+#: ../aptdaemon/enums.py:480
+msgid "Package isn't installed"
+msgstr "Pakka ii leat sajáiduvvon"
+
+#: ../aptdaemon/enums.py:481
+msgid "Failed to remove essential system package"
+msgstr "Deháleamos vuogádatpakka eretváldin filtii"
+
+#: ../aptdaemon/enums.py:483
+msgid "Task cannot be monitored or controlled"
+msgstr "Barggu ii sáhte čuvvot dahje stivret"
+
+#: ../aptdaemon/enums.py:484
+msgid "Package operation failed"
+msgstr "Pakkadoaibma filtii"
+
+#: ../aptdaemon/enums.py:485
+msgid "Requires installation of untrusted packages"
+msgstr "Dárbbaša sajáiduhttima loahppakeahtes pakkaid"
+
+#: ../aptdaemon/enums.py:487
+msgid "Previous installation hasn't been completed"
+msgstr "Ovddit sajáiduhttin ii leat nohkkan"
+
+#: ../aptdaemon/enums.py:488
+msgid "The package is of bad quality"
+msgstr "Pakka kvalitehta lea heittot"
+
+#: ../aptdaemon/enums.py:489
+msgid "Package file could not be opened"
+msgstr "Pakkafiilla ii sáhttán rahpat"
+
+#: ../aptdaemon/enums.py:490
+msgid "Not supported feature"
+msgstr "Doaibma ii doaibmá"
+
+#: ../aptdaemon/enums.py:491
+msgid "Failed to download the license key"
+msgstr "Liseanssačoavddaga viežžamin filtii"
+
+#: ../aptdaemon/enums.py:492
+msgid "Failed to install the license key"
+msgstr "Liseanssačoavddaga sajáiduhttimin filtii"
+
+#: ../aptdaemon/enums.py:493
+msgid "The system is already up to date"
+msgstr "Vuogádat lea juo ođasmahtton"
+
+#: ../aptdaemon/enums.py:494
+msgid "You could not be authorized"
+msgstr "Ii sáhttán doaibmaválddahuvvot"
+
+#: ../aptdaemon/enums.py:495
+msgid "You are not allowed to perform this action"
+msgstr "Ii leat lohpi dahkat dán doaimma"
+
+#: ../aptdaemon/enums.py:496
+msgid "An unhandlable error occured"
+msgstr "Meattáhus mii ii sáhte doalvut dáhpáhuvai"
+
+#: ../aptdaemon/enums.py:499
+msgid "Waiting for service to start"
+msgstr "Vuordá bálvalusa álggaheami"
+
+#: ../aptdaemon/enums.py:501
+msgid "Waiting"
+msgstr "Vuordimin"
+
+#: ../aptdaemon/enums.py:502
+msgid "Waiting for required medium"
+msgstr "Vuordá dárbbu mediana"
+
+#: ../aptdaemon/enums.py:503
+msgid "Waiting for other software managers to quit"
+msgstr "Vuordá eará prográmmaid stivrejeddjiid heaittihit"
+
+#: ../aptdaemon/enums.py:504
+msgid "Waiting for configuration file prompt"
+msgstr "Vuordá hábmenfiilla geažádus"
+
+#: ../aptdaemon/enums.py:506
+msgid "Running task"
+msgstr "Doaibmi bargu"
+
+#: ../aptdaemon/enums.py:507
+msgid "Downloading"
+msgstr "Viežžamat"
+
+#: ../aptdaemon/enums.py:508
+msgid "Querying software sources"
+msgstr "Jearahallan prográmma gálduid"
+
+#: ../aptdaemon/enums.py:509
+msgid "Cleaning up"
+msgstr "Buvttadeapmi"
+
+#: ../aptdaemon/enums.py:512
+msgid "Finished"
+msgstr "Geargan"
+
+#: ../aptdaemon/enums.py:513
+msgid "Cancelling"
+msgstr "Gaskkalduhttojuvvon"
+
+#: ../aptdaemon/enums.py:514
+msgid "Loading software list"
+msgstr "Vieččamin prográmma listtu"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:519
+#, python-format
+msgid "Installing %s"
+msgstr "Sajáiduhttimin %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:521
+#, python-format
+msgid "Configuring %s"
+msgstr "Hábmemin %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:523
+#, python-format
+msgid "Removing %s"
+msgstr "Váldimin eret %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:525
+#, python-format
+msgid "Completely removing %s"
+msgstr "Ollásit váldimin eret %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:527
+#, python-format
+msgid "Noting disappearance of %s"
+msgstr "Merkemin %s gádjuma"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:529
+#, python-format
+msgid "Running post-installation trigger %s"
+msgstr "Jođihemin sajáiduhttima maŋŋá gohččuma %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:531
+#, python-format
+msgid "Upgrading %s"
+msgstr "Ođasmahttimin %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:533
+#, python-format
+msgid "Unpacking %s"
+msgstr "Ráhkan %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:535
+#, python-format
+msgid "Preparing installation of %s"
+msgstr "Várremin %s sajáiduhttima"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:537
+#, python-format
+msgid "Preparing configuration of %s"
+msgstr "Várremin %s hábmenaga"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:539
+#, python-format
+msgid "Preparing removal of %s"
+msgstr "Várremin %s eretváldima"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:541
+#, python-format
+msgid "Preparing complete removal of %s"
+msgstr "Várremin %s ollásit eretváldima"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:543
+#, python-format
+msgid "Installed %s"
+msgstr "Sajáiduvvon %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:545
+#, python-format
+msgid "Completely removed %s"
+msgstr "Ollásit eretojuvvon %s"
+
+#. TRANSLATORS: %s is the name of a package
+#: ../aptdaemon/enums.py:547
+#, python-format
+msgid "Removed %s"
+msgstr "Eretojuvvon %s"
+
+#: ../aptdaemon/enums.py:550
+msgid "Done"
+msgstr "Geargan"
+
+#: ../aptdaemon/enums.py:551
+msgid "Authentication failed"
+msgstr "Autentiseren filtii"
+
+#: ../aptdaemon/enums.py:553
+msgid "Fetching"
+msgstr "Viežžamin"
+
+#: ../aptdaemon/enums.py:554
+msgid "Idle"
+msgstr "Ealjoheapmi"
+
+#: ../aptdaemon/enums.py:555
+msgid "Network isn't available"
+msgstr "Netrovdna ii leat olli"
+
+#: ../aptdaemon/enums.py:687
+#, python-format
+msgid "Processing %s"
+msgstr "Bargamin %s"
+
+#: ../aptdaemon/gtk3widgets.py:311
+#, python-format
+msgid "Downloaded %sB of %sB at %sB/s"
+msgstr "Viežžojuvvon %sB %sB:is %sB/s"
+
+#: ../aptdaemon/gtk3widgets.py:316 ../aptdaemon/gtk3widgets.py:518
+#, python-format
+msgid "Downloaded %sB of %sB"
+msgstr "Viežžojuvvon %sB %sB:is"
+
+#: ../aptdaemon/gtk3widgets.py:328
+msgid "Details"
+msgstr "Bienat"
+
+#: ../aptdaemon/gtk3widgets.py:482
+msgid "File"
+msgstr "Fiila"
+
+#. TRANSLATORS: header of the progress download column
+#: ../aptdaemon/gtk3widgets.py:487
+msgid "%"
+msgstr "%"
+
+#: ../aptdaemon/gtk3widgets.py:523
+#, python-format
+msgid "Downloaded %sB"
+msgstr "Viežžojuvvon %sB"
+
+#: ../aptdaemon/gtk3widgets.py:526
+msgid "Downloaded"
+msgstr "Viežžojuvvon"
+
+#. TRANSLATORS: %s represents the name of a CD or DVD
+#: ../aptdaemon/gtk3widgets.py:861
+#, python-format
+msgid "CD/DVD '%s' is required"
+msgstr "CD/DVD '%s' dárbbašuvvo"
+
+#. TRANSLATORS: %s is the name of the CD/DVD drive
+#: ../aptdaemon/gtk3widgets.py:863
+#, python-format
+msgid ""
+"Please insert the above CD/DVD into the drive '%s' to install software "
+"packages from it."
+msgstr ""
+"Lasit bajemus CD/DVD čájehuvvon draivii '%s' vai sáhtát sajáiduhttit "
+"prográmmaid das."
+
+#: ../aptdaemon/gtk3widgets.py:867 ../aptdaemon/gtk3widgets.py:888
+msgid "C_ontinue"
+msgstr "J_oatkit"
+
+#: ../aptdaemon/gtk3widgets.py:939
+msgid "Install"
+msgstr "Sajáiduhte"
+
+#: ../aptdaemon/gtk3widgets.py:940
+msgid "Reinstall"
+msgstr "Ođđasit sajáiduhttit"
+
+#: ../aptdaemon/gtk3widgets.py:941
+msgid "Remove"
+msgstr "Váldde eret"
+
+#: ../aptdaemon/gtk3widgets.py:942
+msgid "Purge"
+msgstr "Sihko"
+
+#: ../aptdaemon/gtk3widgets.py:943
+msgid "Upgrade"
+msgstr "Ođasmahte"
+
+#: ../aptdaemon/gtk3widgets.py:944
+msgid "Downgrade"
+msgstr "Vulos"
+
+#: ../aptdaemon/gtk3widgets.py:945
+msgid "Skip upgrade"
+msgstr "Ále ođasmahte"
+
+#. If there is only one type of changes (e.g. only installs) expand the
+#. tree
+#. FIXME: adapt the title and message accordingly
+#. FIXME: Should we have different modes? Only show dependencies, only
+#. initial packages or both?
+#: ../aptdaemon/gtk3widgets.py:956
+msgid "Please take a look at the list of changes below."
+msgstr "Geahča vuollegeahččama rievdadusaid listtu."
+
+#: ../aptdaemon/gtk3widgets.py:964
+msgid "Additional software has to be installed"
+msgstr "Lasseprográmmat fertejit sajáiduhttit"
+
+#: ../aptdaemon/gtk3widgets.py:966
+msgid "Additional software has to be re-installed"
+msgstr "Lasseprográmmat fertejit ođđasit sajáiduhttit"
+
+#: ../aptdaemon/gtk3widgets.py:968
+msgid "Additional software has to be removed"
+msgstr "Lasseprográmmat fertejit váldit eret"
+
+#: ../aptdaemon/gtk3widgets.py:970
+msgid "Additional software has to be purged"
+msgstr "Lasseprográmmat fertejit sihkot"
+
+#: ../aptdaemon/gtk3widgets.py:972
+msgid "Additional software has to be upgraded"
+msgstr "Lasseprográmmat fertejit ođasmahttit"
+
+#: ../aptdaemon/gtk3widgets.py:974
+msgid "Additional software has to be downgraded"
+msgstr "Lasseprográmmat fertejit vulosmahttit"
+
+#: ../aptdaemon/gtk3widgets.py:976
+msgid "Updates will be skipped"
+msgstr "Ođasmattamat gaskkalduvvojit"
+
+#: ../aptdaemon/gtk3widgets.py:984
+msgid "Additional changes are required"
+msgstr "Lassárievdadusat dárbbašuvvojit"
+
+#: ../aptdaemon/gtk3widgets.py:989
+#, python-format
+msgid "%sB will be downloaded in total."
+msgstr "%sB viežžojuvvo oktiibuot."
+
+#: ../aptdaemon/gtk3widgets.py:993
+#, python-format
+msgid "%sB of disk space will be freed."
+msgstr "%sB giehtačilgeorru friddja."
+
+#: ../aptdaemon/gtk3widgets.py:997
+#, python-format
+msgid "%sB more disk space will be used."
+msgstr "%sB lassá giehtačilgeorru geavahuvvo."
+
+#. TRANSLATORS: %s is a file path
+#: ../aptdaemon/gtk3widgets.py:1069
+#, python-format
+msgid ""
+"Replace your changes in '%s' with a later version of the configuration file?"
+msgstr "Buhtte du rievdadusaid '%s'-s maŋit hábmenfiilla versuvnnain?"
+
+#: ../aptdaemon/gtk3widgets.py:1071
+msgid ""
+"If you don't know why the file is there already, it is usually safe to "
+"replace it."
+msgstr ""
+"Jos it dieđe manne fiila lea juo doppe, lea dábálaččat dorvvolaš buhttet dan."
+
+#: ../aptdaemon/gtk3widgets.py:1080
+msgid "_Changes"
+msgstr "R_ievdadusat"
+
+#: ../aptdaemon/gtk3widgets.py:1083
+msgid "_Keep"
+msgstr "_Doalvu"
+
+#: ../aptdaemon/gtk3widgets.py:1084
+msgid "_Replace"
+msgstr "_Buhtte"
+
+#: ../aptdaemon/gtk3widgets.py:1187
+msgid "_Details"
+msgstr "_Bienat"
+
+#. TRANSLATORS: %s is the name of a package manager
+#: ../aptdaemon/lock.py:189
+#, python-format
+msgid "Waiting for %s to exit"
+msgstr "Vuordá %s heaittihit"
+
+#. TRANSLATORS: %s is a list of package names
+#: ../aptdaemon/progress.py:168
+#, python-format
+msgid "Downloading %(files)s"
+msgid_plural "Downloading %(files)s"
+msgstr[0] "Viežžamin %(files)s"
+msgstr[1] "Viežžamin %(files)s"
+
+#. TRANSLATORS: the string is used as a fallback if we cannot
+#. get the URI of a local repository
+#: ../aptdaemon/progress.py:280 ../aptdaemon/progress.py:319
+msgid "local repository"
+msgstr "báikkálaš áššehisvuohta"
+
+#. TRANSLATORS: %s is a list of repository names
+#: ../aptdaemon/progress.py:283
+#, python-format
+msgid "Downloading from %s"
+msgid_plural "Downloading from %s"
+msgstr[0] "Viežžamin %s:s"
+msgstr[1] "Viežžamin %s:s"
+
+#. TRANSLATORS: repo is the name of a repository
+#: ../aptdaemon/progress.py:323
+#, python-format
+msgid "Structure of %s"
+msgstr "Ráhkadeapmi %s"
+
+#. TRANSLATORS: repo is the name of a repository
+#: ../aptdaemon/progress.py:326
+#, python-format
+msgid "Description of %s"
+msgstr "Govvádus %s"
+
+#. TRANSLATORS: repo is the name of a repository
+#: ../aptdaemon/progress.py:329
+#, python-format
+msgid "Description signature of %s"
+msgstr "Govvádusa vuolláičála %s"
+
+#: ../aptdaemon/progress.py:334
+#, python-format
+msgid "Available packages from %s"
+msgstr "Olli pakkat %s:s"
+
+#: ../aptdaemon/progress.py:338
+#, python-format
+msgid "Available sources from %s"
+msgstr "Olli gáldut %s:s"
+
+#. TRANSLATORS: repo is the name of a repository
+#: ../aptdaemon/progress.py:341
+#, python-format
+msgid "Available translations from %s"
+msgstr "Olli jorgalusat %s:s"
+
+#: ../aptdaemon/progress.py:358
+#, python-format
+msgid "Translations for %s (%s) from %s"
+msgstr "Jorgalusat %s:ii (%s) %s:s"
+
+#. TRANSLATORS: %s is the name of a language. The second one is
+#. the name of the repository
+#: ../aptdaemon/progress.py:362
+#, python-format
+msgid "Translations for %s from %s"
+msgstr "Jorgalusat %s:ii %s:s"
+
+#. TRANSLATORS: %s is the code of a language, e.g. ru_RU.
+#. The second one is the name of the repository
+#: ../aptdaemon/progress.py:367
+#, python-format
+msgid "Translations (%s) from %s"
+msgstr "Jorgalusat (%s) %s:s"
+
+#: ../aptdaemon/worker/aptworker.py:372 ../aptdaemon/worker/aptworker.py:587
+#: ../aptdaemon/worker/aptworker.py:664 ../aptdaemon/worker/aptworker.py:709
+#, python-format
+msgid "Package %s isn't available"
+msgstr "Pakka %s ii leat olli"
+
+#: ../aptdaemon/worker/aptworker.py:377 ../aptdaemon/worker/aptworker.py:591
+#: ../aptdaemon/worker/aptworker.py:668 ../aptdaemon/worker/aptworker.py:713
+#, python-format
+msgid "Package %s isn't installed"
+msgstr "Pakka %s ii leat sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:381
+#, python-format
+msgid "The version %s of %s isn't installed"
+msgstr "Versuvdna %s %s:s ii leat sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:396
+#, python-format
+msgid "Package %s is already installed"
+msgstr "Pakka %s lea juo sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:403 ../aptdaemon/worker/aptworker.py:736
+#, python-format
+msgid "The version %s of %s isn't available."
+msgstr "Versuvdna %s %s:s ii leat olli."
+
+#: ../aptdaemon/worker/aptworker.py:595
+#, python-format
+msgid "Package %s cannot be removed."
+msgstr "Pakka %s ii sáhte váldit eret."
+
+#: ../aptdaemon/worker/aptworker.py:599
+#, python-format
+msgid "The version %s of %s is not installed"
+msgstr "Versuvdna %s %s:s ii leat sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:676
+#, python-format
+msgid "The former version %s of %s is already installed"
+msgstr "Ovddit versuvdna %s %s:s lea juo sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:681 ../aptdaemon/worker/aptworker.py:729
+#, python-format
+msgid "The version %s of %s is already installed"
+msgstr "Versuvdna %s %s:s lea juo sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:688
+#, python-format
+msgid "The version %s of %s isn't available"
+msgstr "Versuvdna %s %s:s ii leat olli"
+
+#: ../aptdaemon/worker/aptworker.py:692
+#, python-format
+msgid "You need to specify a version to downgrade %s to"
+msgstr "Don fertet mearrit versuvnna mii vulosmahtá %s"
+
+#: ../aptdaemon/worker/aptworker.py:722
+#, python-format
+msgid "The later version %s of %s is already installed"
+msgstr "Maŋit versuvdna %s %s:s lea juo sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:758
+#, python-format
+msgid "The package %s isn't available in the %s release."
+msgstr "Pakka %s ii leat olli %s almmuhusas."
+
+#: ../aptdaemon/worker/aptworker.py:946
+#, python-format
+msgid "Package %s cannot be removed"
+msgstr "Pakka %s ii sáhte váldit eret"
+
+#: ../aptdaemon/worker/aptworker.py:1048
+msgid ""
+"The package doesn't provide a valid Installed-Size control field. See Debian "
+"Policy 5.6.20."
+msgstr ""
+"Pakka ii attán doarvái Installed-Size-stivrenbeaivvi. Geahča Debian Policy "
+"5.6.20."
+
+#: ../aptdaemon/worker/aptworker.py:1187
+msgid "The license key is empty"
+msgstr "Liseanssačoavdda lea guorus"
+
+#: ../aptdaemon/worker/aptworker.py:1203
+msgid "The license key is not allowed to contain executable code."
+msgstr "Liseanssačoavdda ii leat lohpi sisdoallat doaibmakoda."
+
+#: ../aptdaemon/worker/aptworker.py:1212
+#, python-format
+msgid "The license key path %s is invalid"
+msgstr "Liseanssačoavddaga geaidnu %s ii leat doarvái"
+
+#: ../aptdaemon/worker/aptworker.py:1216
+#, python-format
+msgid "The license key already exists: %s"
+msgstr "Liseanssačoavdda lea juo doaimmas: %s"
+
+#: ../aptdaemon/worker/aptworker.py:1221
+#, python-format
+msgid ""
+"The location of the license key is unsecure since it contains symbolic "
+"links. The path %s maps to %s"
+msgstr ""
+"Liseanssačoavddaga sajádat ii leat dorvvolaš go dat sisdoallá symbolalaš "
+"liŋkkaid. Geaidnu %s čatnasa %s:ii"
+
+#: ../aptdaemon/worker/aptworker.py:1229
+#, python-format
+msgid "The directory where to install the key to doesn't exist yet: %s"
+msgstr "Kataloga gosa čoavdda galgá sajáiduhttit ii leat doaimmas vel: %s"
+
+#: ../aptdaemon/worker/aptworker.py:1240
+#, python-format
+msgid "Failed to write key file to: %s"
+msgstr "Čoavddafiilla čállin filtii: %s"
+
+#: ../aptdaemon/worker/aptworker.py:1275
+msgid "The following packages have unmet dependencies:"
+msgstr "Čuovvovaš pakkaid gaskavuođat eai leat imaš:"
+
+#: ../aptdaemon/worker/aptworker.py:1328
+msgid "but it is a virtual package"
+msgstr "muhto dat lea virtuálapakka"
+
+#: ../aptdaemon/worker/aptworker.py:1331
+msgid "but it is not installed"
+msgstr "muhto ii leat sajáiduvvon"
+
+#: ../aptdaemon/worker/aptworker.py:1333
+msgid "but it is not going to be installed"
+msgstr "muhto ii leat sajáiduhttime"
+
+#. TRANSLATORS: %s is a version number
+#: ../aptdaemon/worker/aptworker.py:1337
+#, python-format
+msgid "but %s is installed"
+msgstr "muhto %s lea sajáiduvvon"
+
+#. TRANSLATORS: %s is a version number
+#: ../aptdaemon/worker/aptworker.py:1341
+#, python-format
+msgid "but %s is to be installed"
+msgstr "muhto %s lea sajáiduhttime"

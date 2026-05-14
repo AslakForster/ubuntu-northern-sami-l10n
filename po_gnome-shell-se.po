@@ -1,0 +1,3824 @@
+# Northern Sami translation for gnome-shell
+# Copyright (c) 2021 Rosetta Contributors and Canonical Ltd 2021
+# This file is distributed under the same license as the gnome-shell package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-shell\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-04-16 20:45+0000\n"
+"PO-Revision-Date: 2026-03-21 14:03+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:20+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+
+#: data/50-gnome-shell-launchers.xml:6
+msgid "Launchers"
+msgstr "Gohččumat"
+
+#: data/50-gnome-shell-launchers.xml:10
+msgid "Activate pinned app 1"
+msgstr "Aktiveren čuohppejuvvon prográmma 1"
+
+#: data/50-gnome-shell-launchers.xml:14
+msgid "Activate pinned app 2"
+msgstr "Aktiveren čuohppejuvvon prográmma 2"
+
+#: data/50-gnome-shell-launchers.xml:18
+msgid "Activate pinned app 3"
+msgstr "Aktiveren čuohppejuvvon prográmma 3"
+
+#: data/50-gnome-shell-launchers.xml:22
+msgid "Activate pinned app 4"
+msgstr "Aktiveren čuohppejuvvon prográmma 4"
+
+#: data/50-gnome-shell-launchers.xml:26
+msgid "Activate pinned app 5"
+msgstr "Aktiveren čuohppejuvvon prográmma 5"
+
+#: data/50-gnome-shell-launchers.xml:30
+msgid "Activate pinned app 6"
+msgstr "Aktiveren čuohppejuvvon prográmma 6"
+
+#: data/50-gnome-shell-launchers.xml:34
+msgid "Activate pinned app 7"
+msgstr "Aktiveren čuohppejuvvon prográmma 7"
+
+#: data/50-gnome-shell-launchers.xml:38
+msgid "Activate pinned app 8"
+msgstr "Aktiveren čuohppejuvvon prográmma 8"
+
+#: data/50-gnome-shell-launchers.xml:42
+msgid "Activate pinned app 9"
+msgstr "Aktiveren čuohppejuvvon prográmma 9"
+
+#: data/50-gnome-shell-launchers.xml:46
+msgid "Open new window of pinned app 1"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 1"
+
+#: data/50-gnome-shell-launchers.xml:50
+msgid "Open new window of pinned app 2"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 2"
+
+#: data/50-gnome-shell-launchers.xml:54
+msgid "Open new window of pinned app 3"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 3"
+
+#: data/50-gnome-shell-launchers.xml:58
+msgid "Open new window of pinned app 4"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 4"
+
+#: data/50-gnome-shell-launchers.xml:62
+msgid "Open new window of pinned app 5"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 5"
+
+#: data/50-gnome-shell-launchers.xml:66
+msgid "Open new window of pinned app 6"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 6"
+
+#: data/50-gnome-shell-launchers.xml:70
+msgid "Open new window of pinned app 7"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 7"
+
+#: data/50-gnome-shell-launchers.xml:74
+msgid "Open new window of pinned app 8"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 8"
+
+#: data/50-gnome-shell-launchers.xml:78
+msgid "Open new window of pinned app 9"
+msgstr "Raba ođđa láse čuohppejuvvon prográmmas 9"
+
+#. Translators: name of the folder under ~/Pictures for screenshots.
+#: data/50-gnome-shell-screenshots.xml:6 js/ui/screenshot.js:2276
+msgid "Screenshots"
+msgstr "Šearpmašgovvageardit"
+
+#: data/50-gnome-shell-screenshots.xml:9
+#: data/org.gnome.shell.gschema.xml.in:287
+msgid "Take a screenshot interactively"
+msgstr "Váldde šearpmašgovva interaktiivvalaččat"
+
+#: data/50-gnome-shell-screenshots.xml:12
+#: data/org.gnome.shell.gschema.xml.in:299
+msgid "Take a screenshot"
+msgstr "Váldde šearpmašgovva"
+
+#: data/50-gnome-shell-screenshots.xml:15
+#: data/org.gnome.shell.gschema.xml.in:295
+msgid "Take a screenshot of a window"
+msgstr "Váldde šearpmašgovva lásesis"
+
+#: data/50-gnome-shell-screenshots.xml:18
+#: data/org.gnome.shell.gschema.xml.in:291
+msgid "Record a screencast interactively"
+msgstr "Váldde šearpmašfilbma interaktiivvalaččat"
+
+#: data/50-gnome-shell-system.xml:6 js/ui/messageTray.js:1300
+msgid "System"
+msgstr "Vuogádat"
+
+#: data/50-gnome-shell-system.xml:9
+msgid "Show the notification list"
+msgstr "Čájet dieđuslisttu"
+
+#: data/50-gnome-shell-system.xml:12
+msgid "Open the quick settings menu"
+msgstr "Raba johtilis heivehusat fálaldaga"
+
+#: data/50-gnome-shell-system.xml:15
+msgid "Focus the active notification"
+msgstr "Váldde fokusa aktiivalaš dieđusii"
+
+#: data/50-gnome-shell-system.xml:18
+msgid "Show the overview"
+msgstr "Čájet oahpasmahttima"
+
+#: data/50-gnome-shell-system.xml:21
+msgid "Show all apps"
+msgstr "Čájet buot prográmmaid"
+
+#: data/org.gnome.shell.gschema.xml.in:6
+msgid "Enable internal tools useful for developers and testers from Alt-F2"
+msgstr ""
+"Aktiveren sisabeali reaiddut mat leat hui avkin ovddideaddjiide ja "
+"geahččaleaddjiide Alt-F2:s"
+
+#: data/org.gnome.shell.gschema.xml.in:9
+msgid ""
+"Allows access to internal debugging and monitoring tools using the Alt-F2 "
+"dialog."
+msgstr ""
+"Máhcada beassama sisabeali meattáhusčohkkehus- ja seailunreaidduide Alt-F2 "
+"ságastallándujiin."
+
+#: data/org.gnome.shell.gschema.xml.in:16
+msgid "UUIDs of extensions to enable"
+msgstr "Viiddádusaid UUID-mearkkat main galgá aktiveret"
+
+#: data/org.gnome.shell.gschema.xml.in:17
+msgid ""
+"GNOME Shell extensions have a UUID property; this key lists extensions which "
+"should be loaded. Any extension that wants to be loaded needs to be in this "
+"list. You can also manipulate this list with the EnableExtension and "
+"DisableExtension D-Bus methods on org.gnome.Shell."
+msgstr ""
+"GNOME Shell viiddádusain lea UUID-iešvuohta; dát listu čujuhit viiddádusaid "
+"mat galget lohkkot. Juohke viiddádus mii háliida lohkkot galgá leat dás "
+"listtus. Don sáhtát maiddái rievdadit listtu EnableExtension ja "
+"DisableExtension D-Bus-metodain org.gnome.Shell:s."
+
+#: data/org.gnome.shell.gschema.xml.in:26
+msgid "UUIDs of extensions to force disabling"
+msgstr "UUID-mearkkat viiddádusain mat galget njuolggo geahččalit heaittihit"
+
+#: data/org.gnome.shell.gschema.xml.in:27
+msgid ""
+"GNOME Shell extensions have a UUID property; this key lists extensions which "
+"should be disabled, even if loaded as part of the current mode. You can also "
+"manipulate this list with the EnableExtension and DisableExtension D-Bus "
+"methods on org.gnome.Shell. This key takes precedence over the “enabled-"
+"extensions” setting."
+msgstr ""
+"GNOME Shell viiddádusain lea UUID-iešvuohta; dát listu čujuhit viiddádusaid "
+"mat galget heaittihit, vaikko dat leat lohkkon dálá moduulii gulahallan. Don "
+"sáhtát maiddái rievdadit listtu EnableExtension ja DisableExtension D-Bus-"
+"metodain org.gnome.Shell:s. Dát čuovga lea váldojuvvon ovdal “enabled-"
+"extensions”-heivehusa."
+
+#: data/org.gnome.shell.gschema.xml.in:37
+msgid "Disable user extensions"
+msgstr "Heaittit geavaheaddji viiddádusaid"
+
+#: data/org.gnome.shell.gschema.xml.in:38
+msgid ""
+"Disable all extensions the user has enabled without affecting the “enabled-"
+"extension” setting."
+msgstr ""
+"Heaittit buot viiddádusaid maid geavaheaddji lea aktiveren, go dat ii váikku "
+"“enabled-extensions”-heivehusii."
+
+#: data/org.gnome.shell.gschema.xml.in:45
+msgid "Allow extension installation"
+msgstr "Divtte viiddádusaid sajáidusa"
+
+#: data/org.gnome.shell.gschema.xml.in:46
+msgid ""
+"Allow users to install extensions in their home folder. If disabled, the "
+"InstallRemoteExtension D-Bus method will fail, and extensions are only "
+"loaded from system directories on startup. It does not affect extensions "
+"that are already loaded, so a change only takes full effect on the next "
+"login."
+msgstr ""
+"Divtte geavaheddjiid sajáiduhttit viiddádusaid iežaset ruovttumáhpas. Jos "
+"dát lea heaittihuvvon, InstallRemoteExtension D-Bus-metoda ii oro, ja "
+"viiddádusat lohkkojuvvojit dušše vuogádatmáhpas vuolggahusa siste. Dat ii "
+"váikku viiddádusaid mat leat juo lohkkon, nu ahte rievdat šadda buot háve "
+"vuossárga čáláni mielde."
+
+#: data/org.gnome.shell.gschema.xml.in:56
+msgid "Disables the validation of extension version compatibility"
+msgstr "Heaittit viiddádusaid veršuvdnakompatibilitáhta doarjaga"
+
+#: data/org.gnome.shell.gschema.xml.in:57
+msgid ""
+"GNOME Shell will only load extensions that claim to support the current "
+"running version. Enabling this option will disable this check and try to "
+"load all extensions regardless of the versions they claim to support."
+msgstr ""
+"GNOME Shell lohkke dušše viiddádusaid mat garrudahttet doarjalit dálá "
+"vuolggahusveršuvnna. Aktiveren dán heivehusa heaittiha dán dárkkistusa ja "
+"geahččala lohkkot buot viiddádusaid, fuomáškeahttá maid veršuvnnaid dat "
+"garrudahttet doarjalit."
+
+#: data/org.gnome.shell.gschema.xml.in:65
+msgid "List of desktop file IDs for favorite applications"
+msgstr "Lemmásprográmmaid desktop-fiillaid ID-lista"
+
+#: data/org.gnome.shell.gschema.xml.in:66
+msgid ""
+"The applications corresponding to these identifiers will be displayed in the "
+"favorites area."
+msgstr ""
+"Prográmmat mat čujuhit dán identifiseremii čájehuvvojit lemmásprográmmaid "
+"guorus."
+
+#: data/org.gnome.shell.gschema.xml.in:73
+msgid "History for command (Alt-F2) dialog"
+msgstr "Historjá gohččuma (Alt-F2) ságastallándujiin"
+
+#. Translators: looking glass is a debugger and inspector tool, see https://gitlab.gnome.org/GNOME/gnome-shell/-/blob/main/docs/looking-glass.md
+#: data/org.gnome.shell.gschema.xml.in:78
+msgid "History for the looking glass dialog"
+msgstr "Historjá looking glass ságastallándujiin"
+
+#: data/org.gnome.shell.gschema.xml.in:82
+msgid "Always show the “Log Out” action in the system menu"
+msgstr "Čájet álo “Olggosčáliheapmi” doaimma vuogádatfálaldagas"
+
+#: data/org.gnome.shell.gschema.xml.in:83
+msgid ""
+"This key overrides the automatic hiding of the “Log out” action in the "
+"system menu for logged-in situations where there is a single, local, non-"
+"system user and only a single available session type (e.g. GNOME on Wayland)."
+msgstr ""
+"Dát čuovga njuolgada automáhtalaš čiegaheami “Olggosčáliheapmi” doaimmas "
+"vuogádatfálaldagas dihte dakkár čálánin doaimmas go lea okta, báikkálaš, ii-"
+"vuogádatgeavaheaddji ja dušše okta sáhtášeaddji seansatipa (ovdab. GNOME "
+"Wayland:s)."
+
+#: data/org.gnome.shell.gschema.xml.in:92
+msgid ""
+"Whether to remember password for mounting encrypted or remote filesystems"
+msgstr ""
+"Jus galgá muittihit beassansáni go čuožžu kryptojuvvon dahje gáiddus "
+"fiilavuogádagaid"
+
+#: data/org.gnome.shell.gschema.xml.in:93
+msgid ""
+"The shell will request a password when an encrypted device or a remote "
+"filesystem is mounted. If the password can be saved for future use a "
+"“Remember Password” checkbox will be present. This key sets the default "
+"state of the checkbox."
+msgstr ""
+"Shell bivdá beassansáni go kryptojuvvon goargu dahje gáiddus fiilavuogádat "
+"čuožžojuvvo. Jos beassansátni sáhttá vurkejuvvot boahttevaš geavahussii, de "
+"“Muittih beassansáni” -ruitu čájehuvvo. Dát čuovga heiveha ruitu "
+"vuođđostáhtusa."
+
+#: data/org.gnome.shell.gschema.xml.in:102
+msgid "The last selected non-default power profile"
+msgstr "Manoheame válljejuvvon ii-vuovdil veahkeprofiila"
+
+#: data/org.gnome.shell.gschema.xml.in:103
+msgid ""
+"Some systems support more than two power profiles. In order to still support "
+"toggling between two profiles, this key records the last selected non-"
+"default profile."
+msgstr ""
+"Muhtun vuogádagat doarjalit eanet go guokte veahkeprofiilla. Vai "
+"vejolašvuohta goitge doarjalit molsosa guovtti profiilla gaskkas, dát čuovga "
+"váldá vuostá mannoheame válljejuvvon ii-vuovdil profiilla."
+
+#: data/org.gnome.shell.gschema.xml.in:111
+msgid "The last version the “Welcome to GNOME” dialog was shown for"
+msgstr ""
+"Manoheame veršuvdna mas “Bures boahtin GNOMEii” ságastallándut čájehuvvui"
+
+#: data/org.gnome.shell.gschema.xml.in:112
+msgid ""
+"This key determines for which version the “Welcome to GNOME” dialog was last "
+"shown. An empty string represents the oldest possible version, and a huge "
+"number will represent versions that do not exist yet. This huge number can "
+"be used to effectively disable the dialog."
+msgstr ""
+"Dát čuovga mearrida masa veršuvdnii “Bures boahtin GNOMEii” ságastallándut "
+"mannoheame čájehuvvui. Guoros sátni čujuha boarráseamos vejolaš veršuvdnii, "
+"ja stuorra nummar čujuha veršuvdnaid mat eai leat vel. Dán stuorra nummara "
+"sáhttá geavahit heaittihit ságastallándu njuolggo."
+
+#: data/org.gnome.shell.gschema.xml.in:145
+msgid "Layout of the app picker"
+msgstr "Prográmma válljejeaddji asetus"
+
+#: data/org.gnome.shell.gschema.xml.in:146
+msgid ""
+"Layout of the app picker. Each entry in the array is a page. Pages are "
+"stored in the order they appear in GNOME Shell. Each page contains an "
+"“application id” → 'data' pair. Currently, the following values are stored "
+"as 'data': • “position”: the position of the application icon in the page"
+msgstr ""
+"Prográmma válljejeaddji asetus. Juohke čállin listtus lea siiddu. Siiddut "
+"vurkejuvvojit dan oktavuođas go dat čájehuvvojit GNOME Shell:s. Juohke "
+"siiddu sisdoallá “prográmmaid-id” → 'data' -para. Dálá áigge čuovvovaš "
+"árvvut vurkejuvvojit 'data'-muorus: • “position”: prográmma ikona sadji "
+"siiddus"
+
+#: data/org.gnome.shell.gschema.xml.in:136
+msgid "Start the shell with the overview visible (if any)"
+msgstr "Álgga Shell oahpasmahttin čájehuvvon (jos lea)"
+
+#: data/org.gnome.shell.gschema.xml.in:137
+msgid ""
+"Determines the initial mode of the shell on startup/login, and therefore "
+"which startup animation is used."
+msgstr ""
+"Mearrida Shell álgmoduulii vuolggahusa/čáláni áigge, ja dasto mii "
+"vuolggahusanimašuvdna geavahuvvo."
+
+#: data/org.gnome.shell.gschema.xml.in:165
+#: data/org.gnome.shell.gschema.xml.in:172
+msgid "Keybinding to shift between overview states"
+msgstr "Boallobeavdi mii molssodit oahpasmahttimstáhtuid gaskka"
+
+#: data/org.gnome.shell.gschema.xml.in:166
+msgid "Keybinding to shift between session, window picker and app grid"
+msgstr ""
+"Boallobeavdi mii molssodit seansa, láse válljejeaddji ja prográmmaruonuid "
+"gaskka"
+
+#: data/org.gnome.shell.gschema.xml.in:173
+msgid "Keybinding to shift between app grid, window picker and session"
+msgstr ""
+"Boallobeavdi mii molssodit prográmmaruonuid, láse válljejeaddji ja seansa "
+"gaskka"
+
+#: data/org.gnome.shell.gschema.xml.in:179
+msgid "Keybinding to open the “Show Applications” view"
+msgstr "Boallobeavdi mii raba “Čájet prográmmaid” oainnu"
+
+#: data/org.gnome.shell.gschema.xml.in:180
+msgid ""
+"Keybinding to open the “Show Applications” view of the Activities Overview."
+msgstr ""
+"Boallobeavdi mii raba “Čájet prográmmaid” oainnu Doaimmaid oahpasmahttimis."
+
+#: data/org.gnome.shell.gschema.xml.in:187
+msgid "Keybinding to open the overview"
+msgstr "Boallobeavdi mii raba oahpasmahttima"
+
+#: data/org.gnome.shell.gschema.xml.in:188
+msgid "Keybinding to open the Activities Overview."
+msgstr "Boallobeavdi mii raba Doaimmaid oahpasmahttima."
+
+#: data/org.gnome.shell.gschema.xml.in:194
+msgid "Keybinding to toggle the visibility of the notification list"
+msgstr "Boallobeavdi mii molssodit dieđuslisttu oainnuhusa"
+
+#: data/org.gnome.shell.gschema.xml.in:195
+msgid "Keybinding to toggle the visibility of the notification list."
+msgstr "Boallobeavdi mii molssodit dieđuslisttu oainnuhusa."
+
+#: data/org.gnome.shell.gschema.xml.in:201
+msgid "Keybinding to toggle the quick settings menu"
+msgstr "Boallobeavdi mii molssodit johtilis heivehusat fálaldaga"
+
+#: data/org.gnome.shell.gschema.xml.in:202
+msgid "Keybinding to toggle the quick settings menu."
+msgstr "Boallobeavdi mii molssodit johtilis heivehusat fálaldaga."
+
+#: data/org.gnome.shell.gschema.xml.in:208
+msgid "Keybinding to focus the active notification"
+msgstr "Boallobeavdi mii váldá fokusa aktiivalaš dieđusii"
+
+#: data/org.gnome.shell.gschema.xml.in:209
+msgid "Keybinding to focus the active notification."
+msgstr "Boallobeavdi mii váldá fokusa aktiivalaš dieđusii."
+
+#: data/org.gnome.shell.gschema.xml.in:215
+msgid "Switch to application 1"
+msgstr "Molsso prográmmii 1"
+
+#: data/org.gnome.shell.gschema.xml.in:219
+msgid "Switch to application 2"
+msgstr "Molsso prográmmii 2"
+
+#: data/org.gnome.shell.gschema.xml.in:223
+msgid "Switch to application 3"
+msgstr "Molsso prográmmii 3"
+
+#: data/org.gnome.shell.gschema.xml.in:227
+msgid "Switch to application 4"
+msgstr "Molsso prográmmii 4"
+
+#: data/org.gnome.shell.gschema.xml.in:231
+msgid "Switch to application 5"
+msgstr "Molsso prográmmii 5"
+
+#: data/org.gnome.shell.gschema.xml.in:235
+msgid "Switch to application 6"
+msgstr "Molsso prográmmii 6"
+
+#: data/org.gnome.shell.gschema.xml.in:239
+msgid "Switch to application 7"
+msgstr "Molsso prográmmii 7"
+
+#: data/org.gnome.shell.gschema.xml.in:243
+msgid "Switch to application 8"
+msgstr "Molsso prográmmii 8"
+
+#: data/org.gnome.shell.gschema.xml.in:247
+msgid "Switch to application 9"
+msgstr "Molsso prográmmii 9"
+
+#: data/org.gnome.shell.gschema.xml.in:251
+msgid "Open a new instance of application 1"
+msgstr "Raba ođđa instánssa prográmmas 1"
+
+#: data/org.gnome.shell.gschema.xml.in:255
+msgid "Open a new instance of application 2"
+msgstr "Raba ođđa instánssa prográmmas 2"
+
+#: data/org.gnome.shell.gschema.xml.in:259
+msgid "Open a new instance of application 3"
+msgstr "Raba ođđa instánssa prográmmas 3"
+
+#: data/org.gnome.shell.gschema.xml.in:263
+msgid "Open a new instance of application 4"
+msgstr "Raba ođđa instánssa prográmmas 4"
+
+#: data/org.gnome.shell.gschema.xml.in:267
+msgid "Open a new instance of application 5"
+msgstr "Raba ođđa instánssa prográmmas 5"
+
+#: data/org.gnome.shell.gschema.xml.in:271
+msgid "Open a new instance of application 6"
+msgstr "Raba ođđa instánssa prográmmas 6"
+
+#: data/org.gnome.shell.gschema.xml.in:275
+msgid "Open a new instance of application 7"
+msgstr "Raba ođđa instánssa prográmmas 7"
+
+#: data/org.gnome.shell.gschema.xml.in:279
+msgid "Open a new instance of application 8"
+msgstr "Raba ođđa instánssa prográmmas 8"
+
+#: data/org.gnome.shell.gschema.xml.in:283
+msgid "Open a new instance of application 9"
+msgstr "Raba ođđa instánssa prográmmas 9"
+
+#: data/org.gnome.shell.gschema.xml.in:283
+msgid "Screen brightness up"
+msgstr "Šearpma čuovgafápmu lassán"
+
+#: data/org.gnome.shell.gschema.xml.in:287
+msgid "Screen brightness up on current monitor"
+msgstr "Šearpma čuovgafápmu lassán dálá monitoras"
+
+#: data/org.gnome.shell.gschema.xml.in:291
+msgid "Screen brightness down"
+msgstr "Šearpma čuovgafápmu unnit"
+
+#: data/org.gnome.shell.gschema.xml.in:295
+msgid "Screen brightness down on current monitor"
+msgstr "Šearpma čuovgafápmu unnit dálá monitoras"
+
+#: data/org.gnome.shell.gschema.xml.in:299
+msgid "Screen brightness cycle"
+msgstr "Šearpma čuovgafápmu gierdá"
+
+#: data/org.gnome.shell.gschema.xml.in:303
+msgid "Screen brightness cycle on current monitor"
+msgstr "Šearpma čuovgafápmu gierdá dálá monitoras"
+
+#: data/org.gnome.shell.gschema.xml.in:308
+#: data/org.gnome.shell.gschema.xml.in:335
+msgid "Limit switcher to current workspace."
+msgstr "Ráhko molsašteaddji dálá bargosadjái."
+
+#: data/org.gnome.shell.gschema.xml.in:309
+msgid ""
+"If true, only applications that have windows on the current workspace are "
+"shown in the switcher. Otherwise, all applications are included."
+msgstr ""
+"Jos lea duohta, dušše prográmmat main leat láset dálá bargosadjás "
+"čájehuvvojit molsašteaddjis. Muđui, buot prográmmat leat mielde."
+
+#: data/org.gnome.shell.gschema.xml.in:326
+msgid "The application icon mode."
+msgstr "Prográmma ikona moduila."
+
+#: data/org.gnome.shell.gschema.xml.in:327
+msgid ""
+"Configures how the windows are shown in the switcher. Valid possibilities "
+"are “thumbnail-only” (shows a thumbnail of the window), “app-icon-only” "
+"(shows only the application icon) or “both”."
+msgstr ""
+"Heiveha mo láset čájehuvvojit molsašteaddjis. Vejolašvuođat leat "
+"“čuohppagova-dušše” (čájeha láse čuohppagova), “prográmma-ikona-dušše” "
+"(čájeha dušše prográmma ikona) dahje “guovtti”."
+
+#: data/org.gnome.shell.gschema.xml.in:336
+msgid ""
+"If true, only windows from the current workspace are shown in the switcher. "
+"Otherwise, all windows are included."
+msgstr ""
+"Jos lea duohta, dušše láset dálá bargosadjás čájehuvvojit molsašteaddjis. "
+"Muđui, buot láset leat mielde."
+
+#: data/org.gnome.shell.gschema.xml.in:346
+msgid "Locations"
+msgstr "Čujuhusat"
+
+#: data/org.gnome.shell.gschema.xml.in:347
+msgid "The locations to show in world clocks"
+msgstr "Čujuhusat mat galget čájehuvvot máilmmi diibmuin"
+
+#: data/org.gnome.shell.gschema.xml.in:357
+msgid "Automatic location"
+msgstr "Automáhtalaš čujuhus"
+
+#: data/org.gnome.shell.gschema.xml.in:358
+msgid "Whether to fetch the current location or not"
+msgstr "Jus galgá viežžat dálá čujuhusa dahje ii"
+
+#: data/org.gnome.shell.gschema.xml.in:365
+msgid "Location"
+msgstr "Čujuhus"
+
+#: data/org.gnome.shell.gschema.xml.in:366
+msgid "The location for which to show a forecast"
+msgstr "Čujuhus man ovddas galgá čájehit dálkkaid"
+
+#. Keep in sync with subprojects/extensions-app
+#: data/org.gnome.Shell.Extensions.desktop.in.in:5
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:5
+#: subprojects/extensions-app/data/org.gnome.Extensions.desktop.in.in:4
+#: subprojects/extensions-app/data/ui/extensions-window.ui:57
+msgid "Extensions"
+msgstr "Viiddádusat"
+
+#: data/org.gnome.Shell.PortalHelper.desktop.in.in:3
+msgid "Network Login"
+msgstr "Fierbmečálán"
+
+#: data/X-GNOME-Shell-Utilities.directory.desktop.in:2
+msgid "Utilities"
+msgstr "Avvirat"
+
+#: js/dbusServices/extensions/extensionPrefsDialog.js:71
+msgid "Extension Error"
+msgstr "Viiddádusmeattáhus"
+
+#. Translators: %s is an extension name
+#: js/dbusServices/extensions/extensionPrefsDialog.js:104
+#, javascript-format
+msgid "Unable to display the settings for “%s”."
+msgstr "Ii sáhte čájehit heivehusaid “%s” ovddas."
+
+#. Translators: Link label in the phrase "Information about this
+#. problem may be available on the extension website"
+#: js/dbusServices/extensions/extensionPrefsDialog.js:110
+msgid "extension website"
+msgstr "viiddádus neahttasiidu"
+
+#. Translators: %s is "extension website"
+#: js/dbusServices/extensions/extensionPrefsDialog.js:114
+#, javascript-format
+msgid "Information about this problem may be available on the %s."
+msgstr "Dieđut dán váttis sáhttá leat oažžuma %s:s."
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:21
+msgid "Error Details"
+msgstr "Meattáhusdieđut"
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:26
+msgid "Copy Error"
+msgstr "Máŋge meattáhusa"
+
+#: js/gdm/authd.js:216
+msgid "Please, type the new passphrase again"
+msgstr "Ođđasit, čále ođđa beassanšlája"
+
+#: js/gdm/authd.js:218
+msgid "Please, type the new PIN again"
+msgstr "Ođđasit, čále ođđa PIN-koda"
+
+#: js/gdm/authd.js:222
+msgid "The provided passphrases do not match, please try again"
+msgstr "Adnon beassanšlájat eat loahpá, geahččal ođđasit"
+
+#: js/gdm/authd.js:224
+msgid "The provided PIN numbers do not match, please try again"
+msgstr "Adnon PIN-kodat eat loahpá, geahččal ođđasit"
+
+#: js/gdm/authd.js:310
+msgid "Select the broker"
+msgstr "Vállje broker"
+
+#: js/gdm/authd.js:324
+msgid "Select the authentication mode"
+msgstr "Vállje identifiserenmoduila"
+
+#: js/gdm/authd.js:562 js/gdm/authPrompt.js:367 js/gdm/util.js:69
+#: js/ui/components/networkAgent.js:215 js/ui/components/networkAgent.js:235
+#: js/ui/components/networkAgent.js:267 js/ui/components/networkAgent.js:300
+#: js/ui/components/networkAgent.js:339 js/ui/components/networkAgent.js:352
+#: js/ui/components/polkitAgent.js:288 js/ui/shellMountOperation.js:334
+msgid "Password"
+msgstr "Beassansátni"
+
+#: js/gdm/authd.js:565
+msgid "Input value"
+msgstr "Čállinárvu"
+
+#. FIXME: Add another role for validating them
+#: js/gdm/authd.js:569 js/gdm/authd.js:573
+msgid "Input numbers"
+msgstr "Čále nummárat"
+
+#: js/misc/timeLimitsManager.js:1145
+msgid "Screen Time Limit Reached"
+msgstr "Šearpma áigemearri lea ollon"
+
+#: js/gdm/authPrompt.js:66
+msgid ""
+"Daily limit for screen time on this device has been reached. Resume tomorrow."
+msgstr ""
+"Beaivválaš áigemearri šearbmageavahusas dán goargus lea ollon. Jatkis ihttin."
+
+#. Translators: this is for ignoring a screen time limit for parental controls
+#: js/gdm/authPrompt.js:74
+msgid "Ignore"
+msgstr "Játte"
+
+#: js/gdm/authPrompt.js:184 js/gdm/loginDialog.js:467 js/gdm/webLogin.js:246
+#: js/ui/audioDeviceSelection.js:66 js/ui/components/networkAgent.js:115
+#: js/ui/components/polkitAgent.js:146 js/ui/endSessionDialog.js:438
+#: js/ui/extensionDownloader.js:289 js/ui/shellMountOperation.js:384
+#: js/ui/shellMountOperation.js:394
+msgid "Cancel"
+msgstr "Gaskkalduhte"
+
+#: js/gdm/authNotification.js:28 js/gdm/authPrompt.js:826
+msgid "Login Failed"
+msgstr "Čálán ii lihkostuvvan"
+
+#: js/gdm/authPrompt.js:827
+msgid "Please try again"
+msgstr "Geahččal ođđasit"
+
+#: js/gdm/loginDialog.js:327
+msgid "Choose Session"
+msgstr "Vállje seansa"
+
+#: js/ui/status/accessibility.js:36
+msgid "Accessibility"
+msgstr "Álkkibut geavaheapmi"
+
+#. Translators: is running for <username>
+#: js/gdm/loginDialog.js:425
+#, javascript-format
+msgid ""
+"Remote login is not possible because a remote session is already running for "
+"%s. To login remotely, you must log out from the remote session or force "
+"stop it."
+msgstr ""
+"Gáiddusčálán ii leat vejolaš, go gáiddusseansa lea jo doaimmas %s ovddas. "
+"Vai čálán gáiddus, don galgá olggosčálihit gáiddusseansain dahje njuolggo "
+"heaittihit dan."
+
+#. Translators: is running for <username>
+#: js/gdm/loginDialog.js:428
+#, javascript-format
+msgid ""
+"Login is not possible because a remote session is already running for %s. To "
+"login, you must log out from the remote session or force stop it."
+msgstr ""
+"Čálán ii leat vejolaš, go gáiddusseansa lea jo doaimmas %s ovddas. Vai "
+"čálán, don galgá olggosčálihit gáiddusseansain dahje njuolggo heaittihit dan."
+
+#. Translators: is running for <username>
+#: js/gdm/loginDialog.js:431
+#, javascript-format
+msgid ""
+"Remote login is not possible because a local session is already running for "
+"%s. To login remotely, you must log out from the local session or force stop "
+"it."
+msgstr ""
+"Gáiddusčálán ii leat vejolaš, go báikkálaš seansa lea jo doaimmas %s ovddas. "
+"Vai čálán gáiddus, don galgá olggosčálihit báikkálaš seansain dahje njuolggo "
+"heaittihit dan."
+
+#. Translators: is running for <username>
+#: js/gdm/loginDialog.js:434
+#, javascript-format
+msgid ""
+"Login is not possible because a session is already running for %s. To login, "
+"you must log out from the session or force stop it."
+msgstr ""
+"Čálán ii leat vejolaš, go seansa lea jo doaimmas %s ovddas. Vai čálán, don "
+"galgá olggosčálihit seansain dahje njuolggo heaittihit dan."
+
+#: js/gdm/loginDialog.js:443
+msgid "Session Already Running"
+msgstr "Seansa lea jo doaimmas"
+
+#: js/gdm/loginDialog.js:500
+msgid ""
+"Force stopping will quit any running apps and processes, and could result in "
+"data loss"
+msgstr ""
+"Njuolggo heaittihan heaittiha buot doaimmas leat prográmmaid ja proseassaid, "
+"ja sáhttá mielddisbuktit diehtojávohaga"
+
+#: js/gdm/loginDialog.js:475
+msgid "Force Stop"
+msgstr "Njuolggo heaittit"
+
+#: js/gdm/loginDialog.js:549
+msgid "Not listed?"
+msgstr "Eai leat listtus?"
+
+#: js/gdm/loginDialog.js:625 js/ui/unlockDialog.js:601
+msgid "Login Options"
+msgstr "Čáláneavttut"
+
+#: js/gdm/loginDialog.js:641
+msgid "Session"
+msgstr "Seansa"
+
+#. Translators: this message is shown below the username entry field
+#. to clue the user in on how to login to the local network realm
+#: js/gdm/loginDialog.js:1089
+#, javascript-format
+msgid "(e.g., user or %s)"
+msgstr "(ovdab., geavaheaddji dahje %s)"
+
+#: js/gdm/loginDialog.js:1094 js/ui/components/networkAgent.js:259
+#: js/ui/components/networkAgent.js:294 js/ui/components/networkAgent.js:328
+msgid "Username"
+msgstr "Geavaheaddjenamma"
+
+#: js/gdm/loginDialog.js:1269
+msgid "Login Attempt Timed Out"
+msgstr "Čálángeahččalus áiggi biddjojuvvui"
+
+#: js/gdm/loginDialog.js:1270
+msgid "Login took too long, please try again"
+msgstr "Čálán válddii olu áiggi, geahččal ođđasit"
+
+#: js/gdm/loginDialog.js:1522
+msgid "Login Window"
+msgstr "Čálánláse"
+
+#: js/gdm/util.js:79
+msgid "Smartcard"
+msgstr "Smartkárta"
+
+#: js/gdm/util.js:89
+msgid "Fingerprint"
+msgstr "Suorbmaguolgga"
+
+#: js/gdm/util.js:664
+msgid "Authentication error"
+msgstr "Identifiserenmeattáhus"
+
+#. Translators: this message is shown below the password entry field
+#. to indicate the user can swipe their finger on the fingerprint reader
+#: js/gdm/util.js:1253
+msgid "(or swipe finger across reader)"
+msgstr "(dahje čáhke suorbmaga lohkki badjel)"
+
+#. Translators: this message is shown below the password entry field
+#. to indicate the user can place their finger on the fingerprint reader instead
+#: js/gdm/util.js:1258
+msgid "(or place finger on reader)"
+msgstr "(dahje bidje suorbmaga lohkkái)"
+
+#: js/gdm/webLogin.js:148
+msgid "Login code: "
+msgstr "Čálánkoda: "
+
+#: js/gdm/webLogin.js:253 js/ui/padOsd.js:225
+msgid "Done"
+msgstr "Geargan"
+
+#: js/misc/breakManager.js:770
+msgid "Break complete sound"
+msgstr "Dálki geargan jietna"
+
+#: js/misc/breakManager.js:980
+#, javascript-format
+msgid "%d second"
+msgid_plural "%d seconds"
+msgstr[0] "%d sekunda"
+msgstr[1] "%d sekundda"
+
+#: js/misc/breakManager.js:986
+#, javascript-format
+msgid "%d minute"
+msgid_plural "%d minutes"
+msgstr[0] "%d minuhtta"
+msgstr[1] "%d minuhtta"
+
+#: js/misc/breakManager.js:992
+#, javascript-format
+msgid "%d hour"
+msgid_plural "%d hours"
+msgstr[0] "%d diibmu"
+msgstr[1] "%d diimmu"
+
+#: js/misc/breakManager.js:998
+#, javascript-format
+msgid "%d day"
+msgid_plural "%d days"
+msgstr[0] "%d beaivi"
+msgstr[1] "%d beaivvi"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1081
+#, javascript-format
+msgid "It will be time for a break in %s"
+msgid_plural "It will be time for a break in %s"
+msgstr[0] "Lea áigi dálkii %s siste"
+msgstr[1] "Lea áigi dálkii %s siste"
+
+#: js/misc/breakManager.js:1089
+msgid "Movement Break Soon"
+msgstr "Sirdin dálki boahtá"
+
+#: js/misc/breakManager.js:1092
+msgid "Eyesight Break Soon"
+msgstr "Čalbmi dálki boahtá"
+
+#: js/misc/breakManager.js:1095
+msgid "Break Soon"
+msgstr "Dálki boahtá"
+
+#: js/misc/breakManager.js:1140
+msgid "Movement Break in Progress"
+msgstr "Sirdin dálki doaimmas"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1143
+#, javascript-format
+msgid "Continue moving around for %s"
+msgid_plural "Continue moving around for %s"
+msgstr[0] "Jatkis sirdima %s"
+msgstr[1] "Jatkis sirdima %s"
+
+#: js/misc/breakManager.js:1149
+msgid "Eyesight Break in Progress"
+msgstr "Čalbmi dálki doaimmas"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1152
+#, javascript-format
+msgid "Continue looking away for %s"
+msgid_plural "Continue looking away for %s"
+msgstr[0] "Jatkis geahččaleami eret %s"
+msgstr[1] "Jatkis geahččaleami eret %s"
+
+#: js/misc/breakManager.js:1158
+msgid "Break in Progress"
+msgstr "Dálki doaimmas"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1161
+#, javascript-format
+msgid "%s left in your break"
+msgid_plural "%s left in your break"
+msgstr[0] "%s báhcán dálkis"
+msgstr[1] "%s báhcán dálkis"
+
+#: js/misc/breakManager.js:1200
+msgid "Time for a Movement Break"
+msgstr "Áigi sirdin dálkái"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1203
+#, javascript-format
+msgid "Take a break from the device and move around for %s"
+msgid_plural "Take a break from the device and move around for %s"
+msgstr[0] "Váldde dálki goargus ja sirdde %s"
+msgstr[1] "Váldde dálki goargus ja sirdde %s"
+
+#: js/misc/breakManager.js:1209
+msgid "Time for an Eyesight Break"
+msgstr "Áigi čalbmi dálkái"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1212
+#, javascript-format
+msgid ""
+"Take a break from the screen. Look at least 6 meters away for at least %s"
+msgid_plural ""
+"Take a break from the screen. Look at least 6 meters away for at least %s"
+msgstr[0] ""
+"Váldde dálki šearbmagovvosis. Geahččal vehá 6 mehtera gitta dan %s"
+msgstr[1] ""
+"Váldde dálki šearbmagovvosis. Geahččal vehá 6 mehtera gitta dan %s"
+
+#: js/misc/breakManager.js:1218
+msgid "Time for a Break"
+msgstr "Áigi dálkái"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1221
+#, javascript-format
+msgid "It’s time to take a break. Get away from the device for %s!"
+msgid_plural "It’s time to take a break. Get away from the device for %s!"
+msgstr[0] "Lea áigi váldit dálki. Mana eret goargus %s!"
+msgstr[1] "Lea áigi váldit dálki. Mana eret goargus %s!"
+
+#. %s will be replaced with a string that describes a time interval, such as “2 minutes”, “40 seconds” or “1 hour”
+#: js/misc/breakManager.js:1245
+#, javascript-format
+msgid "You were due to take a break %s ago"
+msgid_plural "You were due to take a break %s ago"
+msgstr[0] "Don galggašit váldit dálki %s maŋis"
+msgstr[1] "Don galggašit váldit dálki %s maŋis"
+
+#: js/misc/breakManager.js:1251
+msgid "Break Overdue"
+msgstr "Dálki lea ráhkaduvvon"
+
+#: js/misc/breakManager.js:1267
+#, javascript-format
+msgid "There is %s remaining in your break"
+msgid_plural "There are %s remaining in your break"
+msgstr[0] "Lea %s báhcán dálkis"
+msgstr[1] "Leat %s báhcán dálkis"
+
+#: js/misc/breakManager.js:1273
+msgid "Break Interrupted"
+msgstr "Dálki gohččojuvvui"
+
+#. Translators: As in "Delay the break"
+#: js/misc/breakManager.js:1351
+msgid "Delay"
+msgstr "Bidje vuosttážii"
+
+#: js/ui/welcomeDialog.js:63
+msgid "Skip"
+msgstr "Gahčča"
+
+#. Translators: As in "Take the break"
+#: js/misc/breakManager.js:1395
+msgid "Take"
+msgstr "Váldde"
+
+#. Translators: This is a notification to warn the user that a
+#. screen time break will start shortly.
+#: js/misc/breakManager.js:1458
+#, javascript-format
+msgid "Break in %d second"
+msgid_plural "Break in %d seconds"
+msgstr[0] "Dálki %d sekunda siste"
+msgstr[1] "Dálki %d sekundda siste"
+
+#: js/ui/status/brightness.js:34
+msgid "Brightness"
+msgstr "Čuovgafápmu"
+
+#. Translators: The name of the power-off action in search
+#: js/misc/systemActions.js:91
+msgctxt "search-result"
+msgid "Power Off"
+msgstr "Jaddat"
+
+#. Translators: A list of keywords that match the power-off action, separated by semicolons
+#: js/misc/systemActions.js:94
+msgid "power off;poweroff;shutdown;halt;stop"
+msgstr "jaddat;jaddan;heaitit;heaitin;seaillut"
+
+#. Translators: The name of the restart action in search
+#: js/misc/systemActions.js:99
+msgctxt "search-result"
+msgid "Restart"
+msgstr "Álggat ođđasit"
+
+#. Translators: A list of keywords that match the restart action, separated by semicolons
+#: js/misc/systemActions.js:102
+msgid "reboot;restart;"
+msgstr "reboot;restart;álggat ođđasit;"
+
+#. Translators: The name of the lock screen action in search
+#: js/misc/systemActions.js:107
+msgctxt "search-result"
+msgid "Lock Screen"
+msgstr "Lohkkat šearpma"
+
+#. Translators: A list of keywords that match the lock screen action, separated by semicolons
+#: js/misc/systemActions.js:110
+msgid "lock screen"
+msgstr "lohkkat šearpma"
+
+#. Translators: The name of the logout action in search
+#: js/misc/systemActions.js:115
+msgctxt "search-result"
+msgid "Log Out"
+msgstr "Olggosčáliheapmi"
+
+#. Translators: A list of keywords that match the logout action, separated by semicolons
+#: js/misc/systemActions.js:118
+msgid "logout;log out;sign off"
+msgstr "olggosčáliheapmi;olggosčálihit;olggosčálán"
+
+#. Translators: The name of the suspend action in search
+#: js/misc/systemActions.js:123
+msgctxt "search-result"
+msgid "Suspend"
+msgstr "Vuoigŋanmodus"
+
+#. Translators: A list of keywords that match the suspend action, separated by semicolons
+#: js/misc/systemActions.js:126
+msgid "suspend;sleep"
+msgstr "vuoigŋan;vuoiŋŋasteapmi"
+
+#. Translators: The name of the switch user action in search
+#: js/misc/systemActions.js:131
+msgctxt "search-result"
+msgid "Switch User"
+msgstr "Molsso geavaheaddji"
+
+#. Translators: A list of keywords that match the switch user action, separated by semicolons
+#: js/misc/systemActions.js:134
+msgid "switch user"
+msgstr "molsso geavaheaddji"
+
+#. Translators: A list of keywords that match the lock orientation action, separated by semicolons
+#: js/misc/systemActions.js:141
+msgid "lock orientation;unlock orientation;screen;rotation"
+msgstr "lohkkat suorggádusa;luovut suorggádusa;šearbma;rotášeapmi"
+
+#. Translators: The name of the screenshot UI action in search
+#: js/misc/systemActions.js:146
+msgctxt "search-result"
+msgid "Take a Screenshot"
+msgstr "Váldde šearpmašgovva"
+
+#. Translators: A list of keywords that match the screenshot UI action, separated by semicolons
+#: js/misc/systemActions.js:149
+msgid "screenshot;screencast;snip;capture;record"
+msgstr "šearpmašgovva;šearpmašfilbma;gahččat;fáste;váldde"
+
+#: js/misc/systemActions.js:277
+msgctxt "search-result"
+msgid "Unlock Screen Rotation"
+msgstr "Luovut šearpma rotášeami"
+
+#: js/misc/systemActions.js:278
+msgctxt "search-result"
+msgid "Lock Screen Rotation"
+msgstr "Lohkkat šearpma rotášeami"
+
+#: js/misc/timeLimitsManager.js:342
+msgid "GNOME needs to save screen time data"
+msgstr "GNOME ferte vurket šearpmaáigedieđuid"
+
+#: js/misc/timeLimitsManager.js:1392
+msgid "Screen Time Limit is almost up"
+msgstr "Šearpma áigemearri lea vehá báhcán"
+
+#: js/misc/timeLimitsManager.js:1394
+#, javascript-format
+msgid "The computer will lock in %d second."
+msgid_plural "The computer will lock in %d seconds."
+msgstr[0] "Dihtor lohkka %d sekunda siste."
+msgstr[1] "Dihtor lohkka %d sekundda siste."
+
+#: js/misc/timeLimitsManager.js:1124
+#, javascript-format
+msgid "Screen Time Limit in %d Minute"
+msgid_plural "Screen Time Limit in %d Minutes"
+msgstr[0] "Šearpma áigemearri %d minuhtta siste"
+msgstr[1] "Šearpma áigemearri %d minuhtta siste"
+
+#: js/misc/timeLimitsManager.js:1131
+msgid "Your screen time limit is approaching"
+msgstr "Du šearpma áigemearri lea boahtimin"
+
+#: js/misc/timeLimitsManager.js:1146
+msgid "It’s time to stop using the device"
+msgstr "Lea áigi heaittihit goargu geavahit"
+
+#: js/misc/util.js:129 js/misc/util.js:146
+msgid "Command not found"
+msgstr "Ii gávdnan gohččuma"
+
+#: js/misc/util.js:196
+#, javascript-format
+msgid "Execution of “%s” failed:"
+msgstr "“%s” čađahapmi ii lihkostuvvan:"
+
+#: js/misc/dateUtils.js:69
+msgid "Just now"
+msgstr "Dál dakkár"
+
+#: js/misc/dateUtils.js:72
+#, javascript-format
+msgid "%d minute ago"
+msgid_plural "%d minutes ago"
+msgstr[0] "%d minuhtta áigi"
+msgstr[1] "%d minuhtta áigi"
+
+#: js/misc/dateUtils.js:79
+#, javascript-format
+msgid "%d hour ago"
+msgid_plural "%d hours ago"
+msgstr[0] "%d diibmu áigi"
+msgstr[1] "%d diimmu áigi"
+
+#: js/misc/dateUtils.js:85 js/ui/dateMenu.js:186
+msgid "Yesterday"
+msgstr "Ikte"
+
+#: js/misc/dateUtils.js:88
+#, javascript-format
+msgid "%d day ago"
+msgid_plural "%d days ago"
+msgstr[0] "%d beaivi áigi"
+msgstr[1] "%d beaivvi áigi"
+
+#: js/misc/dateUtils.js:95
+#, javascript-format
+msgid "%d week ago"
+msgid_plural "%d weeks ago"
+msgstr[0] "%d vahkku áigi"
+msgstr[1] "%d vahku áigi"
+
+#: js/misc/dateUtils.js:102
+#, javascript-format
+msgid "%d month ago"
+msgid_plural "%d months ago"
+msgstr[0] "%d mánotbadji áigi"
+msgstr[1] "%d mánotbadji áigi"
+
+#: js/misc/dateUtils.js:108
+#, javascript-format
+msgid "%d year ago"
+msgid_plural "%d years ago"
+msgstr[0] "%d jahki áigi"
+msgstr[1] "%d jagi áigi"
+
+#. Translators: Time in 24h format
+#: js/misc/dateUtils.js:155
+msgid "%H:%M"
+msgstr "%H.%M"
+
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 24h format. i.e. "Yesterday, 14:30"
+#: js/misc/dateUtils.js:161
+#, no-c-format
+msgid "Yesterday, %H:%M"
+msgstr "Ikte, %H.%M"
+
+#. Translators: this is the week day name followed by a time
+#. string in 24h format. i.e. "Monday, 14:30"
+#: js/misc/dateUtils.js:167
+#, no-c-format
+msgid "%A, %H:%M"
+msgstr "%A, %H.%M"
+
+#. Translators: this is the month name and day number
+#. followed by a time string in 24h format.
+#. i.e. "May 25, 14:30"
+#: js/misc/dateUtils.js:173
+#, no-c-format
+msgid "%B %-d, %H:%M"
+msgstr "%B %-d, %H.%M"
+
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 24h format.
+#. i.e. "May 25 2012, 14:30"
+#: js/misc/dateUtils.js:179
+#, no-c-format
+msgid "%B %-d %Y, %H:%M"
+msgstr "%B %-d %Y, %H.%M"
+
+#. Show only the time if date is on today
+#. eslint-disable-line no-lonely-if
+#. Translators: Time in 12h format
+#: js/misc/dateUtils.js:184
+msgid "%l:%M %p"
+msgstr "%l.%M %p"
+
+#. Translators: this is the word "Yesterday" followed by a
+#. time string in 12h format. i.e. "Yesterday, 2:30 pm"
+#: js/misc/dateUtils.js:190
+#, no-c-format
+msgid "Yesterday, %l:%M %p"
+msgstr "Ikte, %l.%M %p"
+
+#. Translators: this is the week day name followed by a time
+#. string in 12h format. i.e. "Monday, 2:30 pm"
+#: js/misc/dateUtils.js:196
+#, no-c-format
+msgid "%A, %l:%M %p"
+msgstr "%A, %l.%M %p"
+
+#. Translators: this is the month name and day number
+#. followed by a time string in 12h format.
+#. i.e. "May 25, 2:30 pm"
+#: js/misc/dateUtils.js:202
+#, no-c-format
+msgid "%B %-d, %l:%M %p"
+msgstr "%B %-d, %l.%M %p"
+
+#. Translators: this is the month name, day number, year
+#. number followed by a time string in 12h format.
+#. i.e. "May 25 2012, 2:30 pm"
+#: js/misc/dateUtils.js:208
+#, no-c-format
+msgid "%B %-d %Y, %l:%M %p"
+msgstr "%B %-d %Y, %l.%M %p"
+
+#: js/portalHelper/main.js:98
+msgid "Your connection seems to be secure"
+msgstr "Du čadahus lea dábálaččat ráfálaš"
+
+#: js/portalHelper/main.js:104
+msgid ""
+"Your connection to this hotspot login is not secure. Passwords or other "
+"information you enter on this page can be viewed by people nearby."
+msgstr ""
+"Du čadahus dán beassančájánis ii leat ráfálaš. Beassansánit dahje eará "
+"dieđut maid don čálát dán siiddus sáhttet oidnojuvvot lahka olbmuin."
+
+#: js/portalHelper/main.js:115
+msgid "Hotspot Login"
+msgstr "Beassančáján"
+
+#. No support for non-modal system dialogs, so ignore the option
+#. let modal = options['modal'] || true;
+#: js/ui/accessDialog.js:45 js/ui/inhibitShortcutsDialog.js:92
+msgid "Deny"
+msgstr "Hilggo"
+
+#: js/ui/accessDialog.js:46 js/ui/inhibitShortcutsDialog.js:101
+msgid "Allow"
+msgstr "Divtte"
+
+#: js/ui/appDisplay.js:1775
+msgid "Unnamed Folder"
+msgstr "Nammadamáhttun måhppa"
+
+#: js/ui/appFavorites.js:166
+#, javascript-format
+msgid "%s has been pinned to the dash."
+msgstr "%s lea čuohppojuvvon ceahkkái."
+
+#: js/ui/appFavorites.js:199
+#, javascript-format
+msgid "%s has been unpinned from the dash."
+msgstr "%s lea luovutuvvon ceahkkás."
+
+#: js/ui/main.js:293 js/ui/overview.js:54
+msgid "Undo"
+msgstr "Gáđa"
+
+#. Translators: This is the heading of a list of open windows
+#: js/ui/appMenu.js:51
+msgid "Open Windows"
+msgstr "Rabas láset"
+
+#: js/ui/appMenu.js:59
+msgid "New Window"
+msgstr "Ođđa láse"
+
+#: js/ui/appMenu.js:86
+msgid "App Details"
+msgstr "Prográmma dieđut"
+
+#: js/ui/appMenu.js:102
+msgid "Quit"
+msgstr "Heaittit"
+
+#: js/ui/appMenu.js:162 js/ui/dash.js:250
+msgid "Unpin"
+msgstr "Luovut čuohpema"
+
+#: js/ui/appMenu.js:163
+msgid "Pin to Dash"
+msgstr "Čuohppe ceahkkái"
+
+#: js/ui/appMenu.js:195
+msgid "Launch Using Integrated Graphics Card"
+msgstr "Álggat ovttastuvvon grafihkkakárttain"
+
+#: js/ui/appMenu.js:196
+msgid "Launch Using Discrete Graphics Card"
+msgstr "Álggat sierralot grafihkkakárttain"
+
+#: js/ui/audioDeviceSelection.js:46
+msgid "Select Audio Device"
+msgstr "Vállje ljudetgoargu"
+
+#: js/ui/audioDeviceSelection.js:61 js/ui/status/volume.js:83
+msgid "Sound Settings"
+msgstr "Jietnaheivehusat"
+
+#: js/ui/audioDeviceSelection.js:74
+msgid "Headphones"
+msgstr "Beallaluđat"
+
+#: js/ui/audioDeviceSelection.js:76
+msgid "Headset"
+msgstr "Beallaluđat mikrofonain"
+
+#: js/ui/audioDeviceSelection.js:78 js/ui/status/volume.js:358
+msgid "Microphone"
+msgstr "Mikrofuvdna"
+
+#: js/ui/backgroundMenu.js:15
+msgid "Change Background…"
+msgstr "Rievdat duogáša…"
+
+#: js/ui/backgroundMenu.js:17
+msgid "Display Settings"
+msgstr "Šearbmaheivehusat"
+
+#: js/ui/backgroundMenu.js:18
+msgid "Settings"
+msgstr "Heivehusat"
+
+#. Translators: Enter 0-6 (Sunday-Saturday) for non-work days. Examples: "0" (Sunday) "6" (Saturday) "06" (Sunday and Saturday).
+#: js/ui/calendar.js:39
+msgctxt "calendar-no-work"
+msgid "06"
+msgstr "06"
+
+#. Translators: Calendar grid abbreviation for Sunday.
+#. *
+#. * NOTE: These grid abbreviations are always shown together
+#. * and in order, e.g. "S M T W T F S".
+#. 
+#: js/ui/calendar.js:65
+msgctxt "grid sunday"
+msgid "S"
+msgstr "S"
+
+#. Translators: Calendar grid abbreviation for Monday
+#: js/ui/calendar.js:67
+msgctxt "grid monday"
+msgid "M"
+msgstr "M"
+
+#. Translators: Calendar grid abbreviation for Tuesday
+#: js/ui/calendar.js:69
+msgctxt "grid tuesday"
+msgid "T"
+msgstr "D"
+
+#. Translators: Calendar grid abbreviation for Wednesday
+#: js/ui/calendar.js:71
+msgctxt "grid wednesday"
+msgid "W"
+msgstr "G"
+
+#. Translators: Calendar grid abbreviation for Thursday
+#: js/ui/calendar.js:73
+msgctxt "grid thursday"
+msgid "T"
+msgstr "D"
+
+#. Translators: Calendar grid abbreviation for Friday
+#: js/ui/calendar.js:75
+msgctxt "grid friday"
+msgid "F"
+msgstr "B"
+
+#. Translators: Calendar grid abbreviation for Saturday
+#: js/ui/calendar.js:77
+msgctxt "grid saturday"
+msgid "S"
+msgstr "L"
+
+#. *
+#. * Translators: The header displaying just the month name
+#. * standalone, when this is a month of the current year.
+#. * "%OB" is the new format specifier introduced in glibc 2.27,
+#. * in most cases you should not change it.
+#. 
+#: js/ui/calendar.js:428
+msgid "%OB"
+msgstr "%OB"
+
+#. *
+#. * Translators: The header displaying the month name and the year
+#. * number, when this is a month of a different year.  You can
+#. * reorder the format specifiers or add other modifications
+#. * according to the requirements of your language.
+#. * "%OB" is the new format specifier introduced in glibc 2.27,
+#. * in most cases you should not use the old "%B" here unless you
+#. * absolutely know what you are doing.
+#. 
+#: js/ui/calendar.js:438
+msgid "%OB %Y"
+msgstr "%OB %Y"
+
+#: js/ui/calendar.js:500
+msgid "Previous month"
+msgstr "Mannan mánu"
+
+#: js/ui/calendar.js:518
+msgid "Next month"
+msgstr "Boahtte mánu"
+
+#: js/ui/calendar.js:669
+#, no-javascript-format
+msgctxt "date day number format"
+msgid "%d"
+msgstr "%d"
+
+#: js/ui/calendar.js:728
+msgid "Week %V"
+msgstr "Vahkku %V"
+
+#: js/ui/calendar.js:920
+msgid "No Notifications"
+msgstr "Eai dieđusat"
+
+#: js/ui/calendar.js:997
+msgid "Clear"
+msgstr "Sálke"
+
+#: js/ui/calendar.js:1001
+msgctxt "action"
+msgid "Clear all notifications"
+msgstr "Sálke buot dieđusat"
+
+#. Translators: %s is an application name
+#: js/ui/closeDialog.js:42
+#, javascript-format
+msgid "“%s” Is Not Responding"
+msgstr "“%s” ii vástide"
+
+#: js/ui/closeDialog.js:43
+msgid ""
+"You may choose to wait a short while for it to continue or force the app to "
+"quit entirely"
+msgstr ""
+"Don sáhtát válljet vuordit unnán áiggi vai dat joatká dahje njuolggo "
+"heaittihit prográmma"
+
+#: js/ui/closeDialog.js:73
+msgid "Force Quit"
+msgstr "Njuolggo heaittit"
+
+#: js/ui/closeDialog.js:78
+msgid "Wait"
+msgstr "Vuordde"
+
+#: js/ui/components/automountManager.js:84
+msgid "External drive connected"
+msgstr "Olggobeal giehtačeahki čadnojuvvon"
+
+#: js/ui/components/automountManager.js:96
+msgid "External drive disconnected"
+msgstr "Olggobeal giehtačeahki čadnon ii"
+
+#: js/ui/components/automountManager.js:210
+msgid "Unable to unlock volume"
+msgstr "Ii sáhte luovut galbma"
+
+#: js/ui/components/automountManager.js:211
+msgid "The installed udisks version does not support the PIM setting"
+msgstr "Sajáiduvvon udisks veršuvdna ii doarjal PIM-heivehusa"
+
+#. Translators: %s is the name of a partition on a external drive
+#: js/ui/components/autorunManager.js:189
+#, javascript-format
+msgid "“%s” connected"
+msgstr "“%s” čadnojuvvon"
+
+#: js/ui/components/autorunManager.js:190
+msgid "Disk can now be used"
+msgstr "Skearru sáhttá dál geavahuvvot"
+
+#: js/ui/components/autorunManager.js:200
+#, javascript-format
+msgid "Open with %s"
+msgstr "Raba %s:ain"
+
+#: js/ui/components/networkAgent.js:96
+msgid ""
+"Alternatively you can connect by pushing the “WPS” button on your router"
+msgstr "Muđuid don sáhtát čadnot go coahkke “WPS” boalu du routeras"
+
+#: js/ui/components/networkAgent.js:109 js/ui/status/bluetooth.js:246
+#: js/ui/status/network.js:362 js/ui/status/network.js:446
+msgid "Connect"
+msgstr "Laktašeamen"
+
+#: js/ui/components/networkAgent.js:224
+msgid "Key"
+msgstr "Čuovga"
+
+#: js/ui/components/networkAgent.js:275 js/ui/components/networkAgent.js:314
+msgid "Private key password"
+msgstr "Priváhtta čuovga beassansátni"
+
+#: js/ui/components/networkAgent.js:308
+msgid "Identity"
+msgstr "Identitehta"
+
+#: js/ui/components/networkAgent.js:334
+msgid "Service"
+msgstr "Bálvalus"
+
+#: js/ui/components/networkAgent.js:372 js/ui/components/networkAgent.js:408
+#: js/ui/components/networkAgent.js:746 js/ui/components/networkAgent.js:767
+msgid "Authentication required"
+msgstr "Identifiseren dárbbašuvvo"
+
+#: js/ui/components/networkAgent.js:372 js/ui/components/networkAgent.js:746
+#, javascript-format
+msgid ""
+"Passwords or encryption keys are required to access the wireless network “%s”"
+msgstr ""
+"Beassansánit dahje kryptojuvvot čuovggat dárbbašuvvojit beassat fierbmi “%s”"
+
+#: js/ui/components/networkAgent.js:377 js/ui/components/networkAgent.js:751
+msgid "Wired 802.1X authentication"
+msgstr "Mearkkaheapmi 802.1X"
+
+#: js/ui/components/networkAgent.js:380
+msgid "Network name"
+msgstr "Fierbmenamma"
+
+#: js/ui/components/networkAgent.js:388 js/ui/components/networkAgent.js:755
+msgid "DSL authentication"
+msgstr "DSL-identifiseren"
+
+#: js/ui/components/networkAgent.js:395 js/ui/components/networkAgent.js:760
+msgid "PIN code required"
+msgstr "PIN-koda dárbbašuvvo"
+
+#: js/ui/components/networkAgent.js:396 js/ui/components/networkAgent.js:761
+msgid "PIN code is needed for the mobile broadband device"
+msgstr "PIN-koda dárbbašuvvo mobiilla giehtačeahkii"
+
+#: js/ui/components/networkAgent.js:398
+msgid "PIN"
+msgstr "PIN"
+
+#: js/ui/components/networkAgent.js:408 js/ui/components/networkAgent.js:751
+#: js/ui/components/networkAgent.js:755 js/ui/components/networkAgent.js:767
+#: js/ui/components/networkAgent.js:771
+#, javascript-format
+msgid "A password is required to connect to “%s”"
+msgstr "Beassansátni dárbbašuvvo čadnot “%s”"
+
+#: js/ui/components/networkAgent.js:771
+msgid "VPN password"
+msgstr "VPN-beassansátni"
+
+#: js/ui/components/polkitAgent.js:46
+msgid "Authentication Required"
+msgstr "Identifiseren dárbbašuvvo"
+
+#: js/ui/components/polkitAgent.js:86
+msgid "Administrator"
+msgstr "Hálddášeddjiin"
+
+#: js/ui/components/polkitAgent.js:151
+msgid "Authenticate"
+msgstr "Identifisere"
+
+#. Translators: "that didn't work" refers to the fact that the
+#. * requested authentication was not gained; this can happen
+#. * because of an authentication error (like invalid password),
+#. * for instance.
+#: js/ui/components/polkitAgent.js:265 js/ui/shellMountOperation.js:417
+msgid "Sorry, that didn’t work. Please try again."
+msgstr "Ahte lea, dat ii doaimma. Geahččal ođđasit."
+
+#: js/ui/ctrlAltTab.js:25 js/ui/overviewControls.js:418
+msgid "Windows"
+msgstr "Láset"
+
+#: js/ui/dash.js:206 js/ui/dash.js:252
+msgid "Show Apps"
+msgstr "Čájet prográmmaid"
+
+#. Translators: this is the name of the dock/favorites area on
+#. the bottom of the overview
+#: js/ui/dash.js:410
+msgid "Dash"
+msgstr "Ceahkke"
+
+#. Translators: This is the date format to use when the calendar popup is
+#. * shown - it is shown just below the time in the top bar (e.g.,
+#. * "Tue 9:29 AM").  The string itself should become a full date, e.g.,
+#. * "February 17 2015".
+#. 
+#: js/ui/dateMenu.js:101
+msgid "%B %-d %Y"
+msgstr "%B %-d %Y"
+
+#. Translators: This is the accessible name of the date button shown
+#. * below the time in the shell; it should combine the weekday and the
+#. * date, e.g. "Tuesday February 17 2015".
+#. 
+#: js/ui/dateMenu.js:108
+msgid "%A %B %e %Y"
+msgstr "%A %B %e %Y"
+
+#. Translators: Shown on calendar heading when selected day occurs on current year
+#: js/ui/dateMenu.js:175
+msgctxt "calendar heading"
+msgid "%B %-d"
+msgstr "%B %-d"
+
+#. Translators: Shown on calendar heading when selected day occurs on different year
+#: js/ui/dateMenu.js:178
+msgctxt "calendar heading"
+msgid "%B %-d %Y"
+msgstr "%B %-d %Y"
+
+#: js/ui/dateMenu.js:184
+msgid "Today"
+msgstr "Otne"
+
+#: js/ui/dateMenu.js:188
+msgid "Tomorrow"
+msgstr "Ihttin"
+
+#. Translators: Shown in calendar event list for all day events
+#. * Keep it short, best if you can use less then 10 characters
+#. 
+#: js/ui/dateMenu.js:219
+msgctxt "event list time"
+msgid "All Day"
+msgstr "Olles beaivi"
+
+#. Translators: Shown in calendar event list as the start/end of events
+#. * that only show day and month
+#. 
+#: js/ui/dateMenu.js:241
+msgid "%m/%d"
+msgstr "%m/%d"
+
+#: js/ui/dateMenu.js:292
+msgid "No Events"
+msgstr "Eai dáhpáhussat"
+
+#: js/ui/dateMenu.js:412
+msgid "Add World Clocks…"
+msgstr "Lasit máilmmi diibmuid…"
+
+#: js/ui/dateMenu.js:415
+msgid "World Clocks"
+msgstr "Máilmmi diibmut"
+
+#: js/ui/dateMenu.js:706
+msgid "Loading…"
+msgstr "Viežžamat…"
+
+#: js/ui/dateMenu.js:714
+msgid "Go Online for Weather Information"
+msgstr "Mana neahttii dálkkadieđuid ovddas"
+
+#: js/ui/dateMenu.js:716
+msgid "Weather Information Unavailable"
+msgstr "Dálkkadieđut eai leat oažžumis"
+
+#: js/ui/dateMenu.js:728
+msgid "Weather"
+msgstr "Dálkedieđáhus"
+
+#: js/ui/dateMenu.js:728
+msgid "Select Weather Location…"
+msgstr "Vállje dálkkasčujuhusa…"
+
+#: js/ui/endSessionDialog.js:48
+#, javascript-format
+msgctxt "title"
+msgid "Log Out %s"
+msgstr "Olggosčáliheapmi %s"
+
+#: js/ui/endSessionDialog.js:49
+msgctxt "title"
+msgid "Log Out"
+msgstr "Olggosčáliheapmi"
+
+#: js/ui/endSessionDialog.js:51
+#, javascript-format
+msgid "%s will be logged out automatically in %d second"
+msgid_plural "%s will be logged out automatically in %d seconds"
+msgstr[0] "%s olggosčálihuvvo automáhtalaččat %d sekunda siste"
+msgstr[1] "%s olggosčálihuvvo automáhtalaččat %d sekundda siste"
+
+#: js/ui/endSessionDialog.js:57
+#, javascript-format
+msgid "You will be logged out automatically in %d second"
+msgid_plural "You will be logged out automatically in %d seconds"
+msgstr[0] "Don olggosčálihuvvo automáhtalaččat %d sekunda siste"
+msgstr[1] "Don olggosčálihuvvo automáhtalaččat %d sekundda siste"
+
+#: js/ui/endSessionDialog.js:65
+msgctxt "button"
+msgid "Log Out"
+msgstr "Olggosčáliheapmi"
+
+#: js/ui/endSessionDialog.js:71 js/ui/status/system.js:176
+msgctxt "title"
+msgid "Power Off"
+msgstr "Jaddat"
+
+#: js/ui/endSessionDialog.js:72
+msgctxt "title"
+msgid "Install Updates & Power Off"
+msgstr "Sajáiduhte ođastusat & jaddat"
+
+#: js/ui/endSessionDialog.js:74
+#, javascript-format
+msgid "The system will power off automatically in %d second"
+msgid_plural "The system will power off automatically in %d seconds"
+msgstr[0] "Vuogádat jaddá automáhtalaččat %d sekunda siste"
+msgstr[1] "Vuogádat jaddá automáhtalaččat %d sekundda siste"
+
+#: js/ui/endSessionDialog.js:79 js/ui/endSessionDialog.js:98
+msgctxt "checkbox"
+msgid "Install pending software updates"
+msgstr "Sajáiduhte vuordime ođastusat"
+
+#: js/ui/endSessionDialog.js:83
+msgctxt "button"
+msgid "Power Off"
+msgstr "Jaddat"
+
+#: js/ui/endSessionDialog.js:90
+msgctxt "title"
+msgid "Restart"
+msgstr "Álggat ođđasit"
+
+#: js/ui/endSessionDialog.js:91
+msgctxt "title"
+msgid "Install Updates & Restart"
+msgstr "Sajáiduhte ođastusat & álggat ođđasit"
+
+#: js/ui/endSessionDialog.js:93
+#, javascript-format
+msgid "The system will restart automatically in %d second"
+msgid_plural "The system will restart automatically in %d seconds"
+msgstr[0] "Vuogádat álgá ođđasit automáhtalaččat %d sekunda siste"
+msgstr[1] "Vuogádat álgá ođđasit automáhtalaččat %d sekundda siste"
+
+#: js/ui/endSessionDialog.js:102
+msgctxt "button"
+msgid "Restart"
+msgstr "Álggat ođđasit"
+
+#: js/ui/endSessionDialog.js:110
+msgctxt "title"
+msgid "Restart & Install Updates"
+msgstr "Álggat ođđasit & sajáiduhte ođastusat"
+
+#: js/ui/endSessionDialog.js:112
+#, javascript-format
+msgid ""
+"The system will automatically restart and install updates in %d second"
+msgid_plural ""
+"The system will automatically restart and install updates in %d seconds"
+msgstr[0] ""
+"Vuogádat álgá ođđasit ja sajáiduhttá ođastusat automáhtalaččat %d sekunda "
+"siste"
+msgstr[1] ""
+"Vuogádat álgá ođđasit ja sajáiduhttá ođastusat automáhtalaččat %d sekundda "
+"siste"
+
+#: js/ui/endSessionDialog.js:120 js/ui/endSessionDialog.js:141
+msgctxt "button"
+msgid "Restart & Install"
+msgstr "Álggat ođđasit & sajáiduhte"
+
+#: js/ui/endSessionDialog.js:122
+msgctxt "button"
+msgid "Install & Power Off"
+msgstr "Sajáiduhte & jaddat"
+
+#: js/ui/endSessionDialog.js:123
+msgctxt "checkbox"
+msgid "Power off after updates are installed"
+msgstr "Jaddat go ođastusat leat sajáiduvvon"
+
+#: js/ui/endSessionDialog.js:283
+msgid "Low battery power: please plug in before installing updates"
+msgstr ""
+"Batteriija veahkki lea unni: čatnasa láddenáhkii ovdal go sajáiduhttá "
+"ođastusat"
+
+#: js/ui/endSessionDialog.js:293
+msgid "Some applications are busy or have unsaved work"
+msgstr "Muhtun prográmmat leat doaimmas dahje leat vurkehemiin barggus"
+
+#: js/ui/endSessionDialog.js:298
+msgid "Other users are logged in"
+msgstr "Eará geavaheaddjit leat čálánin"
+
+#: js/ui/endSessionDialog.js:468
+msgctxt "button"
+msgid "Boot Options"
+msgstr "Vuolggahaneavttuid"
+
+#. Translators: Remote here refers to a remote session, like a ssh login
+#: js/ui/endSessionDialog.js:673
+#, javascript-format
+msgid "%s (remote)"
+msgstr "%s (gáiddus)"
+
+#. Translators: Console here refers to a tty like a VT console
+#: js/ui/endSessionDialog.js:676
+#, javascript-format
+msgid "%s (console)"
+msgstr "%s (konsolla)"
+
+#: js/ui/extensionDownloader.js:49
+msgid ""
+"This is an extension enabled by your current mode, you can’t install "
+"manually any update in that session."
+msgstr ""
+"Dát lea viiddádus mii lea aktiveren dálá moduulain, don ii sáhte "
+"sajáiduhttit manuálalaččat ođastusat dán seansain."
+
+#: js/ui/extensionDownloader.js:50
+#, javascript-format
+msgid "Can't install “%s”:"
+msgstr "Ii sáhte sajáiduhttit “%s”:"
+
+#: js/ui/extensionDownloader.js:293
+msgid "Install"
+msgstr "Sajáiduhte"
+
+#: js/ui/extensionDownloader.js:299
+msgid "Install Extension"
+msgstr "Sajáiduhte viiddádusa"
+
+#: js/ui/extensionDownloader.js:300
+#, javascript-format
+msgid "Download and install “%s” from extensions.gnome.org?"
+msgstr "Viežža ja sajáiduhte “%s” extensions.gnome.org:s?"
+
+#: js/ui/extensionSystem.js:355
+msgid "Extension Updates Available"
+msgstr "Viiddádusaid ođastusat leat oažžumis"
+
+#: js/ui/extensionSystem.js:356
+msgid "Extension updates are ready to be installed"
+msgstr "Viiddádusaid ođastusat leat geargán sajáiduhttit"
+
+#: js/ui/inhibitShortcutsDialog.js:70
+msgid "Allow inhibiting shortcuts"
+msgstr "Divtte gaskkalduhttit oanehisbálddagaid"
+
+#. Translators: %s is an application name like "Settings"
+#: js/ui/inhibitShortcutsDialog.js:73
+#, javascript-format
+msgid "The app %s wants to inhibit shortcuts"
+msgstr "Prográmma %s hálida gaskkalduhttit oanehisbálddagaid"
+
+#: js/ui/inhibitShortcutsDialog.js:74
+msgid "An app wants to inhibit shortcuts"
+msgstr "Prográmma hálida gaskkalduhttit oanehisbálddagaid"
+
+#. Translators: %s is a keyboard shortcut like "Super+x"
+#: js/ui/inhibitShortcutsDialog.js:81
+#, javascript-format
+msgid "You can restore shortcuts by pressing %s"
+msgstr "Don sáhtát ođđasit oanehisbálddagaid go coahkke %s"
+
+#: js/ui/kbdA11yDialog.js:34
+msgid "Slow Keys Turned On"
+msgstr "Njoammil boallut aktiveren"
+
+#: js/ui/kbdA11yDialog.js:35
+msgid "Slow Keys Turned Off"
+msgstr "Njoammil boallut heaittihuvvon"
+
+#: js/ui/kbdA11yDialog.js:36
+msgid ""
+"You just held down the Shift key for 8 seconds. This is the shortcut for the "
+"Slow Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Don leat dušše doallán Shift-boalu 8 sekunda. Dát lea oanehisbálddagat "
+"njoammil boalluid ovddas, mii váikkuha mo du boallobeavdi bargá."
+
+#: js/ui/kbdA11yDialog.js:42
+msgid "Sticky Keys Turned On"
+msgstr "Gieđahallan boallut aktiveren"
+
+#: js/ui/kbdA11yDialog.js:43
+msgid "Sticky Keys Turned Off"
+msgstr "Gieđahallan boallut heaittihuvvon"
+
+#: js/ui/kbdA11yDialog.js:45
+msgid ""
+"You just pressed the Shift key 5 times in a row. This is the shortcut for "
+"the Sticky Keys feature, which affects the way your keyboard works."
+msgstr ""
+"Don leat dušše coahkken Shift-boalu 5 geardde. Dát lea oanehisbálddagat "
+"gieđahallan boalluid ovddas, mii váikkuha mo du boallobeavdi bargá."
+
+#: js/ui/kbdA11yDialog.js:47
+msgid ""
+"You just pressed two keys at once, or pressed the Shift key 5 times in a "
+"row. This turns off the Sticky Keys feature, which affects the way your "
+"keyboard works."
+msgstr ""
+"Don leat dušše coahkken guokte boalu oktan, dahje coahkken Shift-boalu 5 "
+"geardde. Dát heaittiha gieđahallan boalluid, mii váikkuha mo du boallobeavdi "
+"bargá."
+
+#: js/ui/kbdA11yDialog.js:57
+msgid "Leave On"
+msgstr "Játte alde"
+
+#: js/ui/kbdA11yDialog.js:57
+msgid "Turn On"
+msgstr "Aktiveren"
+
+#: js/ui/kbdA11yDialog.js:67 js/ui/status/network.js:457
+msgid "Turn Off"
+msgstr "Jaddat"
+
+#: js/ui/kbdA11yDialog.js:67
+msgid "Leave Off"
+msgstr "Játte ii alde"
+
+#: js/ui/keyboard.js:181 js/ui/status/keyboard.js:899
+msgid "Keyboard Settings"
+msgstr "Boallobeavdiheivehusat"
+
+#: js/ui/lookingGlass.js:724
+msgid "No extensions installed"
+msgstr "Eai leat viiddádusat sajáiduvvon"
+
+#. Translators: argument is an extension UUID.
+#: js/ui/lookingGlass.js:805
+#, javascript-format
+msgid "%s has not emitted any errors"
+msgstr "%s ii leat almmuhan meattáhusaid"
+
+#: js/ui/lookingGlass.js:791
+msgid "Hide Errors"
+msgstr "Čiega meattáhusat"
+
+#: js/ui/lookingGlass.js:795 js/ui/lookingGlass.js:872
+msgid "Show Errors"
+msgstr "Čájet meattáhusat"
+
+#: js/ui/lookingGlass.js:804
+msgid "Active"
+msgstr "Alde"
+
+#: js/ui/lookingGlass.js:807
+msgid "Inactive"
+msgstr "Ii alde"
+
+#: js/ui/lookingGlass.js:809
+msgid "Error"
+msgstr "Meattáhus"
+
+#: js/ui/lookingGlass.js:811
+msgid "Out of date"
+msgstr "Boahtte áigái"
+
+#: js/ui/lookingGlass.js:813
+msgid "Downloading"
+msgstr "Viežžamat"
+
+#: js/ui/lookingGlass.js:815
+msgid "Deactivating"
+msgstr "Heaittihuvvamin"
+
+#: js/ui/lookingGlass.js:817
+msgid "Activating"
+msgstr "Aktiveren"
+
+#: js/ui/lookingGlass.js:850
+msgid "View Source"
+msgstr "Geahča gálddu"
+
+#: js/ui/lookingGlass.js:861
+msgid "Web Page"
+msgstr "Webbasiidu"
+
+#: js/ui/main.js:289
+msgid "System was put in unsafe mode"
+msgstr "Vuogádat bidjui turvvatmeahttun moduulii"
+
+#: js/ui/main.js:290
+msgid "Apps now have unrestricted access"
+msgstr "Prográmmain lea dál ráđđeameahttun beassan"
+
+#: js/ui/main.js:350
+msgid "Logged in as a privileged user"
+msgstr "Čálánin sierralot geavaheaddjin"
+
+#: js/ui/main.js:351
+msgid ""
+"Running a session as a privileged user should be avoided for security "
+"reasons. If possible, you should log in as a normal user."
+msgstr ""
+"Seansa jođiheapmi sierralot geavaheaddjin galggašii váltát turvvat sivaid "
+"dihte. Jos vejolaš, don galggašit čálán dábálaš geavaheaddjin."
+
+#: js/ui/main.js:409 js/ui/main.js:411
+msgid "Startup sound"
+msgstr "Vuolggahusjietna"
+
+#: js/ui/main.js:399
+msgid "Screen Lock disabled"
+msgstr "Šearpma lohkkan heaittihuvvon"
+
+#: js/ui/main.js:448
+msgid "Screen Locking requires the GNOME display manager"
+msgstr "Šearpma lohkkan dárbbaša GNOME šearbma hálddašeaddji"
+
+#. Translators: this is the string displayed in the header when a message
+#. source doesn't have a name
+#: js/ui/messageList.js:400
+msgid "Unknown App"
+msgstr "Amas prográmma"
+
+#: js/ui/messageTray.js:328 js/ui/messageTray.js:330
+msgid "Notification sound"
+msgstr "Dieđusjietna"
+
+#: js/ui/mpris.js:198
+msgid "Unknown artist"
+msgstr "Amas artistta"
+
+#: js/ui/mpris.js:208
+msgid "Unknown title"
+msgstr "Amas namahus"
+
+#. Translators: this is the text displayed
+#. in the search entry when no search is
+#. active; it should not exceed ~30
+#. characters.
+#: js/ui/overviewControls.js:342
+msgid "Type to search"
+msgstr "Čále ohcat"
+
+#: js/ui/overviewControls.js:406
+msgid "Apps"
+msgstr "Prográmmat"
+
+#. Translators: This is the main view to select
+#. activities. See also note for "Activities" string.
+#: js/ui/overview.js:67
+msgid "Overview"
+msgstr "Oahpasmahttin"
+
+#: js/ui/padOsd.js:100
+msgid "New shortcut…"
+msgstr "Ođđa oanehisbálddagat…"
+
+#: js/ui/padOsd.js:153
+msgid "App defined"
+msgstr "Prográmma mearridan"
+
+#: js/ui/padOsd.js:154
+msgid "Show on-screen help"
+msgstr "Čájet veahki šearbmagovvosis"
+
+#: js/ui/padOsd.js:155
+msgid "Switch monitor"
+msgstr "Molsso monitora"
+
+#: js/ui/padOsd.js:156
+msgid "Assign keystroke"
+msgstr "Juoge boalut"
+
+#: js/ui/padOsd.js:728
+msgid "Edit…"
+msgstr "Rievdat…"
+
+#: js/ui/padOsd.js:775
+msgid "None"
+msgstr "Ii mihkkiige"
+
+#: js/ui/padOsd.js:846
+msgid "Press a button to configure"
+msgstr "Coahkke boalu heivehit"
+
+#: js/ui/padOsd.js:847
+msgid "Press Esc to exit"
+msgstr "Coahkke Esc ovddas"
+
+#: js/ui/padOsd.js:850
+msgid "Press any key to exit"
+msgstr "Coahkke mihkkege boalu ovddas"
+
+#. Translators: If there is no suitable word for "Activities"
+#. in your language, you can use the word for "Overview".
+#: js/ui/panel.js:425
+msgid "Activities"
+msgstr "Doaimmat"
+
+#: js/ui/panel.js:506
+msgctxt "System menu in the top bar"
+msgid "System"
+msgstr "Vuogádat"
+
+#: js/ui/panel.js:680
+msgid "Top Bar"
+msgstr "Badje bárra"
+
+#: js/ui/quickSettings.js:187
+msgid "Open menu"
+msgstr "Raba fálaldaga"
+
+#: js/ui/runDialog.js:63
+msgid "Run a Command"
+msgstr "Čađa gohččuma"
+
+#: js/ui/runDialog.js:78
+msgid "Press ESC to close"
+msgstr "Coahkke Esc gidit"
+
+#: js/ui/screenShield.js:279
+msgid "GNOME needs to lock the screen"
+msgstr "GNOME ferte lohkkat šearpma"
+
+#. Translators: notification source name for screenshots and recordings.
+#: js/ui/screenshot.js:40
+msgid "Screen Capture"
+msgstr "Šearpma fásteheapmi"
+
+#: js/ui/screenshot.js:1254
+msgid "Selection"
+msgstr "Válljema"
+
+#: js/ui/screenshot.js:1264
+msgid "Area Selection"
+msgstr "Guovllu válljem"
+
+#: js/ui/screenshot.js:1269
+msgid "Screen"
+msgstr "Šearbma"
+
+#: js/ui/screenshot.js:1279
+msgid "Screen Selection"
+msgstr "Šearpma válljem"
+
+#: js/ui/screenshot.js:1284
+msgid "Window"
+msgstr "Láse"
+
+#: js/ui/screenshot.js:1294
+msgid "Window Selection"
+msgstr "Láse válljem"
+
+#. Translators: entry in the window right click menu.
+#: js/ui/screenshot.js:1319 js/ui/status/system.js:113 js/ui/windowMenu.js:30
+msgid "Take Screenshot"
+msgstr "Váldde šearpmašgovva"
+
+#: js/ui/screenshot.js:1335
+msgid "Record Screen"
+msgstr "Váldde šearpmašfilbma"
+
+#. Translators: since this string refers to an action,
+#. it needs to be phrased as a verb.
+#: js/ui/screenshot.js:1352
+msgid "Capture"
+msgstr "Fáste"
+
+#: js/ui/screenshot.js:1374
+msgid "Show Pointer"
+msgstr "Čájet čájeheaddji"
+
+#. Translators: this is the folder where recorded
+#. screencasts are stored.
+#: js/ui/screenshot.js:1998
+msgid "Screencasts"
+msgstr "Šearpmašfilbmat"
+
+#. Translators: this is a filename used for screencast
+#. * recording, where "%d" and "%t" date and time, e.g.
+#. * "Screencast From 07-17-2013 10:00:46 PM"
+#: js/ui/screenshot.js:2021
+#, no-c-format
+msgid "Screencast From %d %t"
+msgstr "Šearpmašfilbma %d %t"
+
+#. Translators: notification title.
+#: js/ui/screenshot.js:2049
+msgid "Screencast recorded"
+msgstr "Šearpmašfilbma vurkejuvvui"
+
+#. Translators: notification title.
+#: js/ui/screenshot.js:2062
+msgid "Screencast failed to start"
+msgstr "Šearpmašfilbma ii álggahan"
+
+#. Translators: notification title.
+#: js/ui/screenshot.js:2068
+msgid "Screencast ended: Out of disk space"
+msgstr "Šearpmašfilbma nohkkii: skearru lea dievas"
+
+#. We can encourage user to try again on service crashes since the
+#. recorder will auto-blocklist the pipeline that crashed.
+#. Translators: notification title.
+#: js/ui/screenshot.js:2074
+msgid "Screencast ended unexpectedly, please try again"
+msgstr "Šearpmašfilbma nohkkii vuorrováikkuhis, geahččal ođđasit"
+
+#. Translators: notification title.
+#: js/ui/screenshot.js:2077
+msgid "Screencast ended unexpectedly"
+msgstr "Šearpmašfilbma nohkkii vuorrováikkuhis"
+
+#. Translators: notification body when a screencast was recorded.
+#: js/ui/screenshot.js:2108
+msgid "Click here to view the video"
+msgstr "Coahkke dás geahččat video"
+
+#. Translators: button on the screencast notification.
+#. Translators: button on the screenshot notification.
+#: js/ui/screenshot.js:2102 js/ui/screenshot.js:2345
+msgid "Show in Files"
+msgstr "Čájet fiillain"
+
+#. Translators: this is the name of the file that the screenshot is
+#. saved to. The placeholder is a timestamp, e.g. "2017-05-21 12-24-03".
+#: js/ui/screenshot.js:2305
+#, javascript-format
+msgid "Screenshot From %s"
+msgstr "Šearpmašgovva %s"
+
+#. Translators: notification title.
+#: js/ui/screenshot.js:2335
+msgid "Screenshot captured"
+msgstr "Šearpmašgovva fástejuvvui"
+
+#. Translators: notification body when a screenshot was captured.
+#: js/ui/screenshot.js:2351
+msgid "You can paste the image from the clipboard"
+msgstr "Don sáhtát liibmet govva giehtagárres"
+
+#: js/ui/screenshot.js:2393 js/ui/screenshot.js:2557
+msgid "Screenshot taken"
+msgstr "Šearpmašgovva váldojuvvui"
+
+#: js/ui/search.js:880
+msgid "Searching"
+msgstr "Ohcamat"
+
+#: js/ui/search.js:883
+msgid "No results"
+msgstr "Eai bohtosat"
+
+#: js/ui/search.js:997
+#, javascript-format
+msgid "%d more"
+msgid_plural "%d more"
+msgstr[0] "%d eanet"
+msgstr[1] "%d eanet"
+
+#: js/ui/searchController.js:89
+#: subprojects/extensions-app/data/ui/extensions-window.ui:73
+msgid "Search"
+msgstr "Oza"
+
+#: js/ui/shellEntry.js:23
+msgid "Copy"
+msgstr "Máŋge"
+
+#: js/ui/shellEntry.js:28
+msgid "Paste"
+msgstr "Liibme"
+
+#: js/ui/shellEntry.js:80
+msgid "Show Text"
+msgstr "Čájet teavstta"
+
+#: js/ui/shellEntry.js:82
+msgid "Hide Text"
+msgstr "Čiega teavstta"
+
+#: js/ui/shellEntry.js:174
+msgid "Caps lock is on"
+msgstr "Caps lock lea alde"
+
+#: js/ui/shellMountOperation.js:288
+msgid "Hidden Volume"
+msgstr "Čiegus galbma"
+
+#: js/ui/shellMountOperation.js:291
+msgid "Windows System Volume"
+msgstr "Windows vuogádat galbma"
+
+#: js/ui/shellMountOperation.js:294
+msgid "Uses Keyfiles"
+msgstr "Geavaha čuovgafiillaid"
+
+#. Translators: %s is the Disks application
+#: js/ui/shellMountOperation.js:300
+#, javascript-format
+msgid ""
+"To unlock a volume that uses keyfiles, use the <i>%s</i> utility instead"
+msgstr ""
+"Vai luovut galbma mii geavaha čuovgafiillaid, geavat <i>%s</i> avvira"
+
+#: js/ui/shellMountOperation.js:304
+msgid ""
+"You need an external utility like <i>Disks</i> to unlock a volume that uses "
+"keyfiles"
+msgstr ""
+"Don dárbbašat olggobeal avvira nugo <i>Skearrut</i> vai luovut galbma mii "
+"geavaha čuovgafiillaid"
+
+#: js/ui/shellMountOperation.js:314
+msgid "PIM Number"
+msgstr "PIM-nummár"
+
+#: js/ui/shellMountOperation.js:373
+msgid "Remember Password"
+msgstr "Muittih beassansáni"
+
+#: js/ui/shellMountOperation.js:388
+msgid "Unlock"
+msgstr "Luovut"
+
+#. Translators: %s is the Disks application
+#: js/ui/shellMountOperation.js:402
+#, javascript-format
+msgid "Open %s"
+msgstr "Raba %s"
+
+#: js/ui/shellMountOperation.js:436
+msgid "The PIM must be a number or empty"
+msgstr "PIM ferte leat nummár dahje guoros"
+
+#: js/ui/status/accessibility.js:46
+msgid "High Contrast"
+msgstr "Alla kontrasta"
+
+#: js/ui/status/accessibility.js:49
+msgid "Zoom"
+msgstr "Stuoridit/unnidit"
+
+#: js/ui/status/accessibility.js:56
+msgid "Screen Reader"
+msgstr "Šearpma lohkki"
+
+#: js/ui/status/accessibility.js:60
+msgid "Screen Keyboard"
+msgstr "Šearbma boallobeavdi"
+
+#: js/ui/status/accessibility.js:64
+msgid "Visual Alerts"
+msgstr "Visuála dieđusat"
+
+#: js/ui/status/accessibility.js:68
+msgid "Sticky Keys"
+msgstr "Gieđahallan boallut"
+
+#: js/ui/status/accessibility.js:72
+msgid "Slow Keys"
+msgstr "Njoammil boallut"
+
+#: js/ui/status/accessibility.js:76
+msgid "Bounce Keys"
+msgstr "Girdin boallut"
+
+#: js/ui/status/accessibility.js:80
+msgid "Mouse Keys"
+msgstr "Sáhpánboallut"
+
+#: js/ui/status/accessibility.js:85
+msgid "Accessibility Settings"
+msgstr "Álkkibut geavaheapmi heivehusat"
+
+#: js/ui/status/accessibility.js:142
+msgid "Large Text"
+msgstr "Stuora teaksta"
+
+#: js/ui/status/autoRotate.js:14
+msgid "Auto Rotate"
+msgstr "Automáhtalaš rotášeapmi"
+
+#: js/ui/status/backgroundApps.js:156
+msgctxt "title"
+msgid "Background Apps"
+msgstr "Duohkebeaivváš prográmmat"
+
+#: js/ui/status/backgroundApps.js:171
+msgid "Apps known to be running without a window"
+msgstr "Prográmmat mat dovddahuvvojit doaimmas láse haga"
+
+#: js/ui/status/backgroundApps.js:182
+msgid "App Settings"
+msgstr "Prográmma heivehusat"
+
+#: js/ui/status/backgroundApps.js:239
+msgid "No Background Apps"
+msgstr "Eai leat duohkebeaivváš prográmmat"
+
+#: js/ui/status/backgroundApps.js:241
+#, javascript-format
+msgid "%d Background App"
+msgid_plural "%d Background Apps"
+msgstr[0] "%d duohkebeaivváš prográmma"
+msgstr[1] "%d duohkebeaivváš prográmma"
+
+#: js/ui/status/backlight.js:40
+msgid "Keyboard Brightness"
+msgstr "Boallobeavdi čuovgafápmu"
+
+#: js/ui/status/backlight.js:80
+msgid "Off"
+msgstr "Ii alde"
+
+#: js/ui/status/backlight.js:81
+msgid "Low"
+msgstr "Unni"
+
+#: js/ui/status/backlight.js:82
+msgid "High"
+msgstr "Alla"
+
+#: js/ui/status/backlight.js:148 js/ui/status/keyboard.js:881
+msgid "Keyboard"
+msgstr "Boallobeavdi"
+
+#: js/ui/status/backlight.js:164
+msgid "Open keyboard brightness menu"
+msgstr "Raba boallobeavdi čuovgafápmu fálaldaga"
+
+#: js/ui/status/bluetooth.js:246 js/ui/status/network.js:362
+msgid "Disconnect"
+msgstr "Čatná eret"
+
+#. Translators: %s is a device name like "MyPhone"
+#: js/ui/status/network.js:356
+#, javascript-format
+msgid "Disconnect %s"
+msgstr "Čatná eret %s"
+
+#. Translators: %s is a device name like "MyPhone"
+#: js/ui/status/network.js:358
+#, javascript-format
+msgid "Connect to %s"
+msgstr "Čatná %s"
+
+#: js/ui/status/bluetooth.js:263 js/ui/status/bluetooth.js:265
+msgid "Bluetooth"
+msgstr "Alitbátni (Bluetooth)"
+
+#: js/ui/status/bluetooth.js:278
+msgid "Open Bluetooth menu"
+msgstr "Raba Bluetooth fálaldaga"
+
+#: js/ui/status/bluetooth.js:288 js/ui/status/network.js:1912
+msgid "Bluetooth Settings"
+msgstr "Bluetooth heivehusat"
+
+#: js/ui/status/bluetooth.js:335
+msgid "No available or connected devices"
+msgstr "Eai oažžumis dahje čadnon goarggut"
+
+#: js/ui/status/bluetooth.js:336
+msgid "Turn on Bluetooth to connect to devices"
+msgstr "Aktiveren Bluetooth vai čatná goargguid"
+
+#. Translators: This is the number of connected bluetooth devices
+#: js/ui/status/bluetooth.js:390
+#, javascript-format
+msgid "%d Connected"
+msgid_plural "%d Connected"
+msgstr[0] "%d čadnon"
+msgstr[1] "%d čadnon"
+
+#: js/ui/status/brightness.js:42
+msgid "Open brightness menu"
+msgstr "Raba čuovgafápmu fálaldaga"
+
+#: js/ui/status/darkMode.js:13
+msgid "Dark Style"
+msgstr "Sevdnjis stiila"
+
+#: js/ui/calendar.js:976
+msgid "Do Not Disturb"
+msgstr "Allet gaskkalduhte"
+
+#: js/ui/status/dwellClick.js:15
+msgid "Single Click"
+msgstr "Okta coahkkaleapmi"
+
+#: js/ui/status/dwellClick.js:20
+msgid "Double Click"
+msgstr "Duppalcoahkkaleapmi"
+
+#: js/ui/status/dwellClick.js:25
+msgid "Drag"
+msgstr "Girdi"
+
+#: js/ui/status/dwellClick.js:30
+msgid "Secondary Click"
+msgstr "Nubbingeođđi coahkkaleapmi"
+
+#: js/ui/status/dwellClick.js:39
+msgid "Dwell Click"
+msgstr "Vuođđo coahkkaleapmi"
+
+#: js/ui/status/keyboard.js:898
+msgid "Show Keyboard Layout"
+msgstr "Čájet boallobeavdi asetusa"
+
+#: js/ui/status/location.js:339
+msgid "Allow location access"
+msgstr "Divtte čujuhusa beassama"
+
+#. Translators: %s is an application name
+#: js/ui/status/location.js:341
+#, javascript-format
+msgid "The app %s wants to access your location"
+msgstr "Prográmma %s hálida beassat du čujuhussii"
+
+#: js/ui/status/location.js:349
+msgid "Location access can be changed at any time from the privacy settings"
+msgstr "Čujuhusa beassan sáhttá rievdaduvvot álo priváhtaheivehusain"
+
+#: js/ui/status/location.js:359
+msgid "Deny Access"
+msgstr "Hilggo beassama"
+
+#: js/ui/status/location.js:364
+msgid "Grant Access"
+msgstr "Atte beassama"
+
+#: js/ui/status/network.js:64
+msgid "<unknown>"
+msgstr "<amas>"
+
+#: js/ui/status/network.js:1061
+msgid "Secure"
+msgstr "Ráfálaš"
+
+#: js/ui/status/network.js:1061
+msgid "Not secure"
+msgstr "Ii ráfálaš"
+
+#: js/ui/status/network.js:1062
+#, javascript-format
+msgid "Signal strength %s%%"
+msgstr "Signála návodat %s%%"
+
+#. translators: The first placeholder is the network name, the second and indication whether it is secure, and the last the signal strength indication
+#: js/ui/status/network.js:1064
+#, javascript-format
+msgid "%s, %s, %s"
+msgstr "%s, %s, %s"
+
+#. Translators: %s is a network identifier
+#: js/ui/status/network.js:1167
+#, javascript-format
+msgid "%s Hotspot"
+msgstr "%s beassančáján"
+
+#: js/ui/status/network.js:1438
+#, javascript-format
+msgid "%d connected"
+msgid_plural "%d connected"
+msgstr[0] "%d čadnon"
+msgstr[1] "%d čadnon"
+
+#: js/ui/status/network.js:1536 js/ui/status/network.js:1552
+msgid "VPN"
+msgstr "VPN"
+
+#: js/ui/status/network.js:1546
+msgid "Open VPN menu"
+msgstr "Raba VPN fálaldaga"
+
+#: js/ui/status/network.js:1537
+msgid "VPN Settings"
+msgstr "VPN heivehusat"
+
+#: js/ui/status/network.js:1797
+msgid "Wi–Fi"
+msgstr "Wi–Fi"
+
+#: js/ui/status/network.js:1808
+msgid "Open Wi–Fi menu"
+msgstr "Raba Wi–Fi fálaldaga"
+
+#: js/ui/status/network.js:1799
+msgid "All Networks"
+msgstr "Buot fierbmet"
+
+#: js/ui/status/network.js:1896
+msgid "Wired Connections"
+msgstr "Mearkkaheapmi čadnon"
+
+#: js/ui/status/network.js:1908
+msgid "Open wired connections menu"
+msgstr "Raba mearkkaheapmi čadnon fálaldaga"
+
+#: js/ui/status/network.js:1897
+msgid "Wired Settings"
+msgstr "Mearkkaheapmi heivehusat"
+
+#: js/ui/status/network.js:1911
+msgid "Bluetooth Tethers"
+msgstr "Bluetooth čadnon"
+
+#: js/ui/status/network.js:1924
+msgid "Open Bluetooth tethers menu"
+msgstr "Raba Bluetooth čadnon fálaldaga"
+
+#. Translators: "Tether" from "Bluetooth Tether"
+#: js/ui/status/network.js:1918
+msgid "Tether"
+msgstr "Čatná"
+
+#: js/ui/status/network.js:1931
+msgid "Mobile Connections"
+msgstr "Mobiilla čadnon"
+
+#: js/ui/status/network.js:1945
+msgid "Open mobile connections menu"
+msgstr "Raba mobiilla čadnon fálaldaga"
+
+#: js/ui/status/network.js:1933
+msgid "Mobile Broadband Settings"
+msgstr "Mobiilla giehtačeahki heivehusat"
+
+#. Translators: "Mobile" from "Mobile Broadband"
+#: js/ui/status/network.js:1942
+msgid "Mobile"
+msgstr "Mobiilla"
+
+#: js/ui/status/network.js:1990
+msgid "Sign in to Network"
+msgstr "Čálán fierbmái"
+
+#: js/ui/status/network.js:2163
+msgid "Connection failed"
+msgstr "Čadnon ii lihkostuvvan"
+
+#: js/ui/status/network.js:2164
+msgid "Activation of network connection failed"
+msgstr "Fierbmečadnon aktiveren ii lihkostuvvan"
+
+#: js/ui/status/nightLight.js:21
+msgid "Night Light"
+msgstr "Idjačuovga"
+
+#: js/ui/status/powerProfiles.js:21
+msgctxt "Power profile"
+msgid "Performance"
+msgstr "Doaibmavuohta"
+
+#: js/ui/status/powerProfiles.js:26
+msgctxt "Power profile"
+msgid "Balanced"
+msgstr "Tasavuohta"
+
+#: js/ui/status/powerProfiles.js:31
+msgctxt "Power profile"
+msgid "Power Saver"
+msgstr "Veahkkeávkkástus"
+
+#: js/ui/status/powerProfiles.js:35
+msgctxt "Power profile"
+msgid "Custom"
+msgstr "Sierralot"
+
+#: js/ui/status/powerProfiles.js:45
+msgctxt "Quick settings button title"
+msgid "Power Mode"
+msgstr "Veahkkemoduila"
+
+#: js/ui/status/powerProfiles.js:46
+msgid "Open power profiles menu"
+msgstr "Raba veahkeprofiillaid fálaldaga"
+
+#: js/ui/status/powerProfiles.js:77
+msgctxt "Quick settings menu header"
+msgid "Power Mode"
+msgstr "Veahkkemoduila"
+
+#: js/ui/status/powerProfiles.js:73
+msgid "Power Settings"
+msgstr "Veahkkeheivehusat"
+
+#: js/ui/status/remoteAccess.js:76
+msgid "Stop Screencast"
+msgstr "Heaittit šearpmašfilbma"
+
+#: js/ui/status/remoteAccess.js:146
+msgid "Stop Screen Sharing"
+msgstr "Heaittit šearpma juohkima"
+
+#: js/ui/status/rfkill.js:101
+msgid "Airplane Mode"
+msgstr "Girdimoduila"
+
+#: js/ui/status/system.js:170
+msgid "Power Off Menu"
+msgstr "Jaddanfálaldat"
+
+#: js/ui/status/system.js:178
+msgid "Suspend"
+msgstr "Vuoigŋanmodus"
+
+#: js/ui/status/system.js:183
+msgid "Restart…"
+msgstr "Álggat ođđasit…"
+
+#: js/ui/status/system.js:188
+msgid "Power Off…"
+msgstr "Jaddat…"
+
+#: js/ui/status/system.js:195
+#: subprojects/extensions-app/data/ui/extensions-window.ui:124
+msgid "Log Out…"
+msgstr "Olggosčáliheapmi…"
+
+#: js/ui/status/system.js:200
+msgid "Switch User…"
+msgstr "Molsso geavaheaddji…"
+
+#: js/ui/status/system.js:244
+msgctxt "action"
+msgid "Lock Screen"
+msgstr "Lohkkat šearpma"
+
+#: js/ui/status/thunderbolt.js:310
+msgid "Unknown Thunderbolt device"
+msgstr "Amas Thunderbolt goargu"
+
+#: js/ui/status/thunderbolt.js:311
+msgid ""
+"New device has been detected while you were away. Please disconnect and "
+"reconnect the device to start using it."
+msgstr ""
+"Ođđa goargu lea gávdnon go don it leat. Čatná eret ja ođđasit vai álggat "
+"geavahit dan."
+
+#: js/ui/status/thunderbolt.js:314
+msgid "Unauthorized Thunderbolt device"
+msgstr "Iešválddiheapme Thunderbolt goargu"
+
+#: js/ui/status/thunderbolt.js:316
+msgid ""
+"New device has been detected and needs to be authorized by an administrator"
+msgstr "Ođđa goargu lea gávdnon ja dárbbaša hálddášeddjiin doarjaga"
+
+#: js/ui/status/thunderbolt.js:321
+msgid "Thunderbolt authorization error"
+msgstr "Thunderbolt doarjagameattáhus"
+
+#: js/ui/status/thunderbolt.js:322
+#, javascript-format
+msgid "Could not authorize the Thunderbolt device: %s"
+msgstr "Ii sáhte doarjalit Thunderbolt goargu: %s"
+
+#: js/ui/status/volume.js:220
+msgid "Volume changed"
+msgstr "Jietnadássi rievdaduvvui"
+
+#: js/ui/status/volume.js:233
+msgid "Unmute"
+msgstr "Heaittit jiena"
+
+#: js/ui/status/volume.js:233
+msgid "Mute"
+msgstr "Jiena heaittit"
+
+#: js/ui/status/volume.js:288
+msgid "Volume"
+msgstr "Jietnadássi"
+
+#: js/ui/status/volume.js:304
+msgid "Sound Output"
+msgstr "Jietna olggos"
+
+#: js/ui/status/volume.js:310
+msgid "Open sound output menu"
+msgstr "Raba jietna olggos fálaldaga"
+
+#: js/ui/status/volume.js:376
+msgid "Sound Input"
+msgstr "Jietna sis"
+
+#: js/ui/status/volume.js:386
+msgid "Open sound input menu"
+msgstr "Raba jietna sis fálaldaga"
+
+#. Translators: this is for display mirroring i.e. cloning.
+#. * Try to keep it under around 15 characters.
+#. 
+#: js/ui/switchMonitor.js:22
+msgid "Mirror"
+msgstr "Speadjal"
+
+#. Translators: this is for the desktop spanning displays.
+#. * Try to keep it under around 15 characters.
+#. 
+#: js/ui/switchMonitor.js:31
+msgid "Join Displays"
+msgstr "Ovttastahtte šearpmaid"
+
+#. Translators: this is for using only external displays.
+#. * Try to keep it under around 15 characters.
+#. 
+#: js/ui/switchMonitor.js:41
+msgid "External Only"
+msgstr "Dušše olggobeal"
+
+#. Translators: this is for using only the laptop display.
+#. * Try to keep it under around 15 characters.
+#. 
+#: js/ui/switchMonitor.js:49
+msgid "Built-in Only"
+msgstr "Dušše sisdoallojuvvon"
+
+#. Translators: This is a time format for a date in
+#. long format
+#: js/ui/unlockDialog.js:381
+msgid "%A %B %-d"
+msgstr "%A %B %-d"
+
+#: js/ui/unlockDialog.js:387
+msgid "Swipe up to unlock"
+msgstr "Sveipa badjel luovut"
+
+#: js/ui/unlockDialog.js:388
+msgid "Click or press a key to unlock"
+msgstr "Coahkke dahje coahkke boalu luovut"
+
+#: js/ui/unlockDialog.js:572
+msgid "Unlock Window"
+msgstr "Luovutláse"
+
+#: js/ui/unlockDialog.js:588
+msgid "Log in as another user"
+msgstr "Čálán eará geavaheaddjin"
+
+#: js/ui/welcomeDialog.js:49
+#, javascript-format
+msgid "GNOME %s"
+msgstr "GNOME %s"
+
+#: js/ui/welcomeDialog.js:53
+#, javascript-format
+msgid "Welcome to %s"
+msgstr "Bures boahtin %s"
+
+#: js/ui/welcomeDialog.js:52
+msgid "If you want to learn your way around, check out the tour"
+msgstr "Jus hálidat oahppat birra, geahča čájáhusa"
+
+#: js/ui/welcomeDialog.js:68
+msgid "Take Tour"
+msgstr "Váldde čájáhusa"
+
+#: js/ui/windowAttentionHandler.js:20
+#, javascript-format
+msgid "“%s” is ready"
+msgstr "“%s” lea geargan"
+
+#. Translators: This string should be shorter than 30 characters
+#: js/ui/windowManager.js:69
+msgid "Keep these display settings?"
+msgstr "Doalát dán šearbmaheivehusaid?"
+
+#: js/ui/windowManager.js:79
+msgid "Revert Settings"
+msgstr "Máhcet heivehusaid"
+
+#: js/ui/windowManager.js:84
+msgid "Keep Changes"
+msgstr "Doalát rievdamiid"
+
+#: js/ui/windowManager.js:104
+#, javascript-format
+msgid "Settings changes will revert in %d second"
+msgid_plural "Settings changes will revert in %d seconds"
+msgstr[0] "Heivehusaid rievdan máhca %d sekunda siste"
+msgstr[1] "Heivehusaid rievdan máhca %d sekundda siste"
+
+#. Translators: This represents the size of a window. The first number is
+#. * the width of the window and the second is the height.
+#: js/ui/windowManager.js:496
+#, javascript-format
+msgid "%d × %d"
+msgstr "%d × %d"
+
+#. Translators: entry in the window right click menu.
+#: js/ui/windowMenu.js:27
+msgctxt "window-menu"
+msgid "Take Screenshot"
+msgstr "Váldde šearpmašgovva"
+
+#: js/ui/windowMenu.js:42
+msgid "Hide"
+msgstr "Čiega"
+
+#: js/ui/windowMenu.js:49
+msgid "Restore"
+msgstr "Ođđasit"
+
+#: js/ui/windowMenu.js:53
+msgid "Maximize"
+msgstr "Stuoridit"
+
+#: js/ui/windowMenu.js:60
+msgid "Move"
+msgstr "Sirdde"
+
+#: js/ui/windowMenu.js:80
+msgid "Resize"
+msgstr "Rievdat sturrodaga"
+
+#: js/ui/windowMenu.js:106
+msgid "Always on Top"
+msgstr "Álo badjel"
+
+#: js/ui/windowMenu.js:125
+msgid "Always on Visible Workspace"
+msgstr "Álo čájehuvvon bargosadjás"
+
+#: js/ui/windowMenu.js:139
+msgid "Move to Workspace Left"
+msgstr "Sirdde gurut bargosadjái"
+
+#: js/ui/windowMenu.js:145
+msgid "Move to Workspace Right"
+msgstr "Sirdde olgeš bargosadjái"
+
+#: js/ui/windowMenu.js:151
+msgid "Move to Workspace Up"
+msgstr "Sirdde badjel bargosadjái"
+
+#: js/ui/windowMenu.js:157
+msgid "Move to Workspace Down"
+msgstr "Sirdde vuolle bargosadjái"
+
+#: js/ui/windowMenu.js:175
+msgid "Move to Monitor Up"
+msgstr "Sirdde badjel monitorii"
+
+#: js/ui/windowMenu.js:184
+msgid "Move to Monitor Down"
+msgstr "Sirdde vuolle monitorii"
+
+#: js/ui/windowMenu.js:193
+msgid "Move to Monitor Left"
+msgstr "Sirdde gurut monitorii"
+
+#: js/ui/windowMenu.js:202
+msgid "Move to Monitor Right"
+msgstr "Sirdde olgeš monitorii"
+
+#: js/ui/windowMenu.js:210
+msgid "Close"
+msgstr "Gidde"
+
+#: src/main.c:592 subprojects/extensions-tool/src/main.c:336
+msgid "Print version"
+msgstr "Čájet veršuvnna"
+
+#: src/main.c:598
+msgid "Mode used by GDM for login screen"
+msgstr "Moduila maid GDM geavaha čálánšearbmas"
+
+#: src/main.c:604
+msgid "Use a specific mode, e.g. “gdm” for login screen"
+msgstr "Geavat sierra moduila, ovdab. “gdm” čálánšearbmas"
+
+#: src/main.c:610
+msgid "List possible modes"
+msgstr "Listu vejolaš moduilaid"
+
+#: src/main.c:616
+msgid "Force animations to be enabled"
+msgstr "Njuolggo aktiveren animašuvnnaid"
+
+#: src/shell-app.c:253
+msgctxt "program"
+msgid "Unknown"
+msgstr "Amas"
+
+#: src/shell-app.c:504
+#, c-format
+msgid "Failed to launch “%s”"
+msgstr "Ii lihkostuvvan álggahit “%s”"
+
+#: src/shell-keyring-prompt.c:779
+msgid "Passwords do not match"
+msgstr "Beassansánit eai loahpá"
+
+#: src/shell-keyring-prompt.c:772
+msgid "Password cannot be blank"
+msgstr "Beassansátni ii sáhte leat guoros"
+
+#: src/shell-polkit-authentication-agent.c:344
+msgid "Authentication dialog was dismissed by the user"
+msgstr "Identifiseren ságastallándut heaittihuvvui geavaheaddji mielde"
+
+#: src/st/st-icon-theme.c:1865
+#, c-format
+msgid "Icon '%s' not present in theme %s"
+msgstr "Ikona '%s' ii gávdne temás %s"
+
+#: src/st/st-icon-theme.c:3454 src/st/st-icon-theme.c:3757
+msgid "Failed to load icon"
+msgstr "Ii lihkostuvvan lohkkot ikona"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:6
+msgid "Manage your GNOME Extensions"
+msgstr "Hálddaš du GNOME viiddádusaid"
+
+#. developer_name tag deprecated with Appstream 1.0
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:19
+msgid "The GNOME Project"
+msgstr "GNOME-prošeakta"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:51
+msgid ""
+"GNOME Extensions handles updating extensions, configuring extension "
+"preferences and removing or disabling unwanted extensions."
+msgstr ""
+"GNOME Viiddádusat hantere ođastusaid, heiveha viiddádusaid válljehusaid ja "
+"váldá eret dahje heaittiha dáiddukeahttá viiddádusaid."
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:70
+msgid "Main Window"
+msgstr "Váldoláse"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:74
+msgid "Available Updates"
+msgstr "Oažžumis ođastusat"
+
+#: subprojects/extensions-app/data/metainfo/org.gnome.Extensions.metainfo.xml.in:78
+msgid "Search View"
+msgstr "Ohcan oainnu"
+
+#: subprojects/extensions-app/data/org.gnome.Extensions.desktop.in.in:7
+msgid "Configure GNOME Shell Extensions"
+msgstr "Heiveha GNOME Shell viiddádusaid"
+
+#: subprojects/extensions-app/js/extensionManager.js:237
+#, javascript-format
+msgid ""
+"The installed version of this extension (%s) is incompatible with the "
+"current version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Sajáiduvvon veršuvdna dán viiddádusas (%s) ii leat kompatibila dálá GNOME "
+"veršuvnnain (%s). Viiddádus lea heaittihuvvon."
+
+#: subprojects/extensions-app/js/extensionManager.js:238
+#, javascript-format
+msgid ""
+"The installed version of this extension is incompatible with the current "
+"version of GNOME (%s). The extension has been disabled."
+msgstr ""
+"Sajáiduvvon veršuvdna dán viiddádusas ii leat kompatibila dálá GNOME "
+"veršuvnnain (%s). Viiddádus lea heaittihuvvon."
+
+#: subprojects/extensions-app/js/extensionManager.js:242
+msgid ""
+"An error has occurred in this extension. This could cause issues elsewhere "
+"in the system. It is recommended to turn the extension off until the error "
+"is resolved."
+msgstr ""
+"Meattáhus lea dáhpáhuvvan dán viiddádusas. Dát sáhttá mielddisbuktit "
+"vátnisvuođaid eará sajiin vuogádagas. Suosttaš lea heaittihit viiddádusa "
+"meattáhusa čoavdimii."
+
+#. translators: Details for an extension error
+#: subprojects/extensions-app/js/extensionManager.js:248
+msgid "Error details:"
+msgstr "Meattáhusdieđut:"
+
+#: subprojects/extensions-app/js/extensionRow.js:82
+#, javascript-format
+msgid "Version %s"
+msgstr "Veršuvdna %s"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:113
+#, javascript-format
+msgid "Remove “%s”?"
+msgstr "Váldde eret “%s”?"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:114
+msgid ""
+"If you remove the extension, you need to return to download it if you want "
+"to enable it again"
+msgstr ""
+"Jos don váldát eret viiddádusa, don ferte máhccát viežžat dan jus hálidat "
+"ođđasit aktiveret dan"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:117
+msgid "_Cancel"
+msgstr "_Gaskkalduhte"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:118
+msgid "_Remove"
+msgstr "_Váldde eret"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:158
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Christopher Forster https://launchpad.net/~christopherforster"
+
+#: subprojects/extensions-app/js/extensionsWindow.js:203
+#, javascript-format
+msgid "%d extension will be updated on next login."
+msgid_plural "%d extensions will be updated on next login."
+msgstr[0] "%d viiddádus ođastuvvo vuossárga čálánis."
+msgstr[1] "%d viiddádusa ođastuvvojit vuossárga čálánis."
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:61
+msgid "Updates Details"
+msgstr "Ođastusdieđut"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:71
+msgid ""
+"A new version of this extension is ready and will be loaded on next login."
+msgstr ""
+"Ođđa veršuvdna dán viiddádusas lea geargan ja lohkkojuvvo vuossárga čálánis."
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:107
+msgid "Extension Details"
+msgstr "Viiddádusdieđut"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:193
+msgid "_Website"
+msgstr "_Webbasiidu"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:220
+msgid "_Settings"
+msgstr "_Heivehusat"
+
+#: subprojects/extensions-app/data/ui/extension-row.ui:247
+msgid "_Remove…"
+msgstr "_Váldde eret…"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:6
+msgid "Keyboard Shortcuts"
+msgstr "Boallobeavdi oanehisbálddagat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:10
+msgid "About Extensions"
+msgstr "Birra viiddádusaid"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:64
+msgid "Main Menu"
+msgstr "Váldofálaldat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:106
+msgid "Search extensions"
+msgstr "Oza viiddádusaid"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:123
+msgid "_Log Out…"
+msgstr "_Olggosčáliheapmi…"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:134
+msgid "_Extensions"
+msgstr "_Viiddádusat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:143
+msgid "More Information"
+msgstr "Eanet dieđut"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:153
+msgid ""
+"Extensions can cause performance and stability issues. It is recommended to "
+"disable all extensions if you experience problems with your system."
+msgstr ""
+"Viiddádusat sáhttet mielddisbuktit doaibmavuođa ja stabilitetavátnisvuođaid. "
+"Suosttaš lea heaittihit buot viiddádusat jus don vásit vátnisvuođaid du "
+"vuogádagas."
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:180
+msgid "User Extensions"
+msgstr "Geavaheaddji viiddádusat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:200
+msgid "System Extensions"
+msgstr "Vuogádat viiddádusat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:235
+msgid "Search Results"
+msgstr "Ohcanbohtosat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:254
+msgid "No Results Found"
+msgstr "Eai bohtosat gávdnon"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:218
+msgid "Try a different search"
+msgstr "Geahččal eará ohcama"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:266
+msgid "No Installed Extensions"
+msgstr "Eai leat sajáiduvvon viiddádusat"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:267
+msgid ""
+"To find and add extensions, visit <a "
+"href=\"https://extensions.gnome.org\">extensions.gnome.org</a>."
+msgstr ""
+"Vai gávdna ja lasit viiddádusaid, geahča <a "
+"href=\"https://extensions.gnome.org\">extensions.gnome.org</a>."
+
+#: js/dbusServices/extensions/ui/extension-error-page.ui:15
+#: subprojects/extensions-app/data/ui/extensions-window.ui:277
+msgid "Something’s gone wrong"
+msgstr "Juoga manai meattás"
+
+#: subprojects/extensions-app/data/ui/extensions-window.ui:278
+msgid ""
+"We’re very sorry, but it was not possible to get the list of installed "
+"extensions. Make sure you are logged into GNOME and try again."
+msgstr ""
+"Mii leat hui morašlaččat, muhto ii lihkostuvvan oažžut listtu sajáiduvvon "
+"viiddádusain. Várre don leat čálánin GNOMEii ja geahččal ođđasit."
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:9
+msgctxt "shortcut window"
+msgid "General"
+msgstr "Dábálaš"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:12
+msgctxt "shortcut window"
+msgid "Open Menu"
+msgstr "Raba fálaldaga"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:18
+msgctxt "shortcut window"
+msgid "Toggle Search"
+msgstr "Molsso ohcama"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:24
+msgctxt "shortcut window"
+msgid "Show Shortcuts"
+msgstr "Čájet oanehisbálddagaid"
+
+#: subprojects/extensions-app/data/ui/help-overlay.ui:30
+msgctxt "shortcut window"
+msgid "Quit"
+msgstr "Heaittit"
+
+#. Translators: a file path to an extension directory
+#: subprojects/extensions-tool/src/command-create.c:284
+#, c-format
+msgid "The new extension was successfully created in %s.\n"
+msgstr "Ođđa viiddádus ráhkaduvvui lihkostuvvan %s.\n"
+
+#: subprojects/extensions-tool/src/command-create.c:376
+#, c-format
+msgid ""
+"Name should be a very short (ideally descriptive) string.\n"
+"Examples are: %s"
+msgstr ""
+"Namma galggašii leat hui oanehis (ideálalaččat čujuhuvvi) sátni.\n"
+"Ovdamearkkat leat: %s"
+
+#: subprojects/extensions-tool/src/command-create.c:382
+#: subprojects/extensions-tool/src/main.c:243
+msgid "Name"
+msgstr "Namma"
+
+#: subprojects/extensions-tool/src/command-create.c:396
+#, c-format
+msgid ""
+"Description is a single-sentence explanation of what your extension does.\n"
+"Examples are: %s"
+msgstr ""
+"Válddahus lea ovttaveardásaš čilgehus dan maid du viiddádus dáidá.\n"
+"Ovdamearkkat leat: %s"
+
+#: subprojects/extensions-tool/src/command-create.c:402
+#: subprojects/extensions-tool/src/main.c:246
+msgid "Description"
+msgstr "Válddahus"
+
+#: subprojects/extensions-tool/src/command-create.c:416
+#, c-format
+msgid ""
+"UUID is a globally-unique identifier for your extension.\n"
+"This should be in the format of an email address "
+"(clicktofocus@janedoe.example.com)\n"
+msgstr ""
+"UUID lea máilmmiviidosaš sierra identifiserem du viiddádusas.\n"
+"Dát galggašii leat e-poastačujuhusa hámas "
+"(clicktofocus@janedoe.example.com)\n"
+
+#: subprojects/extensions-tool/src/command-create.c:443
+#, c-format
+msgid "Choose one of the available templates:\n"
+msgstr "Vállje oktan oažžumis mállelisttus:\n"
+
+#: subprojects/extensions-tool/src/command-create.c:457
+msgid "Template"
+msgstr "Málle"
+
+#: subprojects/extensions-tool/src/command-create.c:515
+msgid "The unique identifier of the new extension"
+msgstr "Ođđa viiddádusa sierra identifiserem"
+
+#: subprojects/extensions-tool/src/command-create.c:518
+msgid "NAME"
+msgstr "NAMMA"
+
+#: subprojects/extensions-tool/src/command-create.c:519
+msgid "The user-visible name of the new extension"
+msgstr "Ođđa viiddádusa geavaheaddji oidnosaš namma"
+
+#: subprojects/extensions-tool/src/command-create.c:521
+msgid "DESCRIPTION"
+msgstr "VÁLDDÁHUS"
+
+#: subprojects/extensions-tool/src/command-create.c:523
+msgid "A short description of what the extension does"
+msgstr "Oanehis čilgehus dan maid viiddádus dáidá"
+
+#: subprojects/extensions-tool/src/command-create.c:525
+#: subprojects/extensions-tool/src/command-pack.c:455
+msgid "DOMAIN"
+msgstr "DOABA"
+
+#: subprojects/extensions-tool/src/command-create.c:527
+msgid "The gettext domain used by the extension"
+msgstr "Gettext-doaba mii viiddádus geavaha"
+
+#: subprojects/extensions-tool/src/command-create.c:529
+#: subprojects/extensions-tool/src/command-pack.c:448
+msgid "SCHEMA"
+msgstr "SCHEMA"
+
+#: subprojects/extensions-tool/src/command-create.c:531
+msgid "The GSettings schema used by the extension"
+msgstr "GSettings schema mii viiddádus geavaha"
+
+#: subprojects/extensions-tool/src/command-create.c:534
+msgid "TEMPLATE"
+msgstr "MÁLLE"
+
+#: subprojects/extensions-tool/src/command-create.c:535
+msgid "The template to use for the new extension"
+msgstr "Málle mii galgá geavahuvvot ođđa viiddádusas"
+
+#: subprojects/extensions-tool/src/command-create.c:538
+msgid "Include prefs.js template"
+msgstr "Lasit prefs.js málle"
+
+#: subprojects/extensions-tool/src/command-create.c:544
+msgid "Enter extension information interactively"
+msgstr "Čále viiddádusdieđuid interaktiivvalaččat"
+
+#: subprojects/extensions-tool/src/command-create.c:552
+msgid "Create a new extension"
+msgstr "Ráhkat ođđa viiddádusa"
+
+#: subprojects/extensions-tool/src/command-create.c:570
+#: subprojects/extensions-tool/src/command-list.c:190
+msgid "Unknown arguments"
+msgstr "Amas argumenttat"
+
+#: subprojects/extensions-tool/src/command-create.c:595
+msgid "UUID, name and description are required"
+msgstr "UUID, namma ja válddahus dárbbašuvvojit"
+
+#: subprojects/extensions-tool/src/command-disable.c:62
+#: subprojects/extensions-tool/src/command-enable.c:62
+#, c-format
+msgid "Extension “%s” does not exist\n"
+msgstr "Viiddádus “%s” ii gávdno\n"
+
+#: subprojects/extensions-tool/src/command-disable.c:98
+msgid "Disable an extension"
+msgstr "Heaittih viiddádusa"
+
+#: subprojects/extensions-tool/src/command-disable.c:116
+#: subprojects/extensions-tool/src/command-enable.c:116
+#: subprojects/extensions-tool/src/command-info.c:103
+#: subprojects/extensions-tool/src/command-prefs.c:105
+#: subprojects/extensions-tool/src/command-reset.c:76
+#: subprojects/extensions-tool/src/command-uninstall.c:104
+msgid "No UUID given"
+msgstr "Eai adnon UUID"
+
+#: subprojects/extensions-tool/src/command-disable.c:121
+#: subprojects/extensions-tool/src/command-enable.c:121
+#: subprojects/extensions-tool/src/command-info.c:108
+#: subprojects/extensions-tool/src/command-prefs.c:110
+#: subprojects/extensions-tool/src/command-reset.c:81
+#: subprojects/extensions-tool/src/command-uninstall.c:109
+msgid "More than one UUID given"
+msgstr "Eanet go okta UUID adnon"
+
+#: subprojects/extensions-tool/src/command-enable.c:98
+msgid "Enable an extension"
+msgstr "Aktiveren viiddádusa"
+
+#: subprojects/extensions-tool/src/command-info.c:50
+#: subprojects/extensions-tool/src/command-list.c:66
+#: subprojects/extensions-tool/src/main.c:150
+#, c-format
+msgid "Failed to connect to GNOME Shell\n"
+msgstr "Ii lihkostuvvan čadnot GNOME Shellii\n"
+
+#: subprojects/extensions-tool/src/command-info.c:59
+#: subprojects/extensions-tool/src/main.c:159
+#, c-format
+msgid "Extension “%s” doesn't exist\n"
+msgstr "Viiddádus “%s” ii gávdno\n"
+
+#: subprojects/extensions-tool/src/command-info.c:85
+msgid "Show extensions info"
+msgstr "Čájet viiddádusdieđuid"
+
+#: subprojects/extensions-tool/src/command-install.c:190
+msgid "Overwrite an existing extension"
+msgstr "Čálit badjel juo gávdnojeaddji viiddádusa"
+
+#: subprojects/extensions-tool/src/command-install.c:198
+msgid "Print extension UUID on success"
+msgstr "Čájet viiddádusa UUID go lihkostuvvá"
+
+#: subprojects/extensions-tool/src/command-install.c:192
+msgid "EXTENSION_BUNDLE"
+msgstr "VIIDDÁDUS_BUNDLE"
+
+#: subprojects/extensions-tool/src/command-install.c:201
+msgid "Install an extension bundle"
+msgstr "Sajáiduhte viiddádusbundle"
+
+#: subprojects/extensions-tool/src/command-install.c:219
+msgid "No extension bundle specified"
+msgstr "Eai mearriduvvon viiddádusbundle"
+
+#: subprojects/extensions-tool/src/command-install.c:225
+msgid "More than one extension bundle specified"
+msgstr "Eanet go okta viiddádusbundle mearriduvvon"
+
+#: subprojects/extensions-tool/src/command-list.c:140
+msgid "Show user-installed extensions"
+msgstr "Čájet geavaheaddji sajáiduvvon viiddádusat"
+
+#: subprojects/extensions-tool/src/command-list.c:143
+msgid "Show system-installed extensions"
+msgstr "Čájet vuogádat sajáiduvvon viiddádusat"
+
+#: subprojects/extensions-tool/src/command-list.c:146
+msgid "Show enabled extensions"
+msgstr "Čájet aktiveren viiddádusat"
+
+#: subprojects/extensions-tool/src/command-list.c:149
+msgid "Show disabled extensions"
+msgstr "Čájet heaittihuvvon viiddádusat"
+
+#: subprojects/extensions-tool/src/command-list.c:152
+msgid "Show extensions in active state"
+msgstr "Čájet viiddádusat aktiivvalaš stáhtus"
+
+#: subprojects/extensions-tool/src/command-list.c:155
+msgid "Show extensions in inactive state"
+msgstr "Čájet viiddádusat inaktiivvalaš stáhtus"
+
+#: subprojects/extensions-tool/src/command-list.c:158
+msgid "Show extensions with preferences"
+msgstr "Čájet viiddádusat válljehusain"
+
+#: subprojects/extensions-tool/src/command-list.c:161
+msgid "Show extensions with updates"
+msgstr "Čájet viiddádusat ođastusain"
+
+#: subprojects/extensions-tool/src/command-list.c:164
+msgid "Print extension details"
+msgstr "Čájet viiddádusdieđuid"
+
+#: subprojects/extensions-tool/src/command-list.c:172
+msgid "List installed extensions"
+msgstr "Listu sajáiduvvon viiddádusat"
+
+#: subprojects/extensions-tool/src/command-pack.c:444
+msgid "FILE"
+msgstr "FIILA"
+
+#: subprojects/extensions-tool/src/command-pack.c:445
+msgid "Additional source to include in the bundle"
+msgstr "Lassediehtu mii galgá lasihuvvot bundle:i"
+
+#: subprojects/extensions-tool/src/command-pack.c:449
+msgid "A GSettings schema that should be included"
+msgstr "GSettings schema mii galgá lasihuvvot"
+
+#: subprojects/extensions-tool/src/command-pack.c:451
+#: subprojects/extensions-tool/src/command-pack.c:462
+msgid "DIRECTORY"
+msgstr "MÁHPPA"
+
+#: subprojects/extensions-tool/src/command-pack.c:453
+msgid "The directory where translations are found"
+msgstr "Máhppas mas jorgalusat gávdnat"
+
+#: subprojects/extensions-tool/src/command-pack.c:457
+msgid "The gettext domain to use for translations"
+msgstr "Gettext-doaba mii geavahuvvo jorgalusain"
+
+#: subprojects/extensions-tool/src/command-pack.c:460
+msgid "Overwrite an existing pack"
+msgstr "Čálit badjel juo gávdnojeaddji packa"
+
+#: subprojects/extensions-tool/src/command-pack.c:464
+msgid "The directory where the pack should be created"
+msgstr "Máhppas mas packa galgá ráhkaduvvot"
+
+#: subprojects/extensions-tool/src/command-pack.c:466
+msgid "SOURCE_DIRECTORY"
+msgstr "GÁLDU_MÁHPPA"
+
+#: subprojects/extensions-tool/src/command-pack.c:475
+msgid "Create an extension bundle"
+msgstr "Ráhkat viiddádusbundle"
+
+#: subprojects/extensions-tool/src/command-pack.c:495
+msgid "More than one source directory specified"
+msgstr "Eanet go okta gáldumáhppa mearriduvvon"
+
+#: subprojects/extensions-tool/src/command-prefs.c:47
+#, c-format
+msgid "Extension “%s” doesn't have preferences\n"
+msgstr "Viiddádusas “%s” eai leat válljehusat\n"
+
+#: subprojects/extensions-tool/src/command-prefs.c:62
+#, c-format
+msgid "Failed to open prefs for extension “%s”: %s\n"
+msgstr "Ii lihkostuvvan rabmat válljehusaid viiddádusas “%s”: %s\n"
+
+#: subprojects/extensions-tool/src/command-prefs.c:87
+msgid "Opens extension preferences"
+msgstr "Raba viiddádus válljehusaid"
+
+#: subprojects/extensions-tool/src/command-reset.c:58
+msgid "Reset an extension"
+msgstr "Ođđasit viiddádusa"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:49
+#, c-format
+msgid "Cannot uninstall system extensions\n"
+msgstr "Ii sáhte váldit eret vuogádat viiddádusaid\n"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:64
+#, c-format
+msgid "Failed to uninstall “%s”\n"
+msgstr "Ii lihkostuvvan váldit eret “%s”\n"
+
+#: subprojects/extensions-tool/src/command-uninstall.c:86
+msgid "Uninstall an extension"
+msgstr "Váldde eret viiddádusa"
+
+#: subprojects/extensions-tool/src/command-upload.c:226
+#, c-format
+msgid "Login to extensions.gnome.org\n"
+msgstr "Čálán extensions.gnome.org\n"
+
+#: subprojects/extensions-tool/src/command-upload.c:256
+#, c-format
+msgid "Warning! Password will be echoed"
+msgstr "Várremeahttun! Beassansátni čájehuvvo"
+
+#: subprojects/extensions-tool/src/command-upload.c:419
+msgid "USERNAME"
+msgstr "GEAVAHEADDJENAMMA"
+
+#: subprojects/extensions-tool/src/command-upload.c:421
+msgid "Username to log into https://extensions.gnome.org"
+msgstr "Geavaheaddjenamma čálán https://extensions.gnome.org"
+
+#: subprojects/extensions-tool/src/command-upload.c:423
+msgid "PASSWORD"
+msgstr "BEASSANSÁTNI"
+
+#: subprojects/extensions-tool/src/command-upload.c:425
+msgid "Password to log into https://extensions.gnome.org"
+msgstr "Beassansátni čálán https://extensions.gnome.org"
+
+#: subprojects/extensions-tool/src/command-upload.c:429
+msgid ""
+"Read https://extensions.gnome.org password from file, use \"-\" for stdin"
+msgstr ""
+"Lohkke https://extensions.gnome.org beassansáni fiillas, geavat \"-\" stdin "
+"ovddas"
+
+#: subprojects/extensions-tool/src/command-upload.c:432
+msgid "Accept the terms of service at https://extensions.gnome.org/upload/"
+msgstr "Doarvve bálvaluseavttuid https://extensions.gnome.org/upload/"
+
+#: subprojects/extensions-tool/src/command-upload.c:434
+msgid "FILE…"
+msgstr "FIILA…"
+
+#: subprojects/extensions-tool/src/command-upload.c:443
+msgid "Upload new extension versions"
+msgstr "Viežža ođđa viiddádusveršuvnnaid"
+
+#: subprojects/extensions-tool/src/command-upload.c:461
+msgid "Only one of --password and --password-file can be used"
+msgstr "Dušše okta --password ja --password-file sáhttá geavahuvvot"
+
+#: subprojects/extensions-tool/src/command-upload.c:467
+msgid "You must accept the terms of service to upload extensions"
+msgstr "Don ferte doarvvát bálvaluseavttuid vai viežžá viiddádusaid"
+
+#: subprojects/extensions-tool/src/command-upload.c:473
+msgid "No files given"
+msgstr "Eai fiillat adnon"
+
+#: subprojects/extensions-tool/src/main.c:76
+msgid "Do not print error messages"
+msgstr "Allet čájet meattáhusdieđuid"
+
+#: subprojects/extensions-tool/src/main.c:249
+msgid "Path"
+msgstr "Bálggis"
+
+#: subprojects/extensions-tool/src/main.c:252
+msgid "URL"
+msgstr "URL"
+
+#: subprojects/extensions-tool/src/main.c:255
+msgid "Original author"
+msgstr "Álgovuolggalaš čálli"
+
+#: subprojects/extensions-tool/src/main.c:261
+#: subprojects/extensions-tool/src/main.c:263
+#: subprojects/extensions-tool/src/main.c:265
+msgid "Version"
+msgstr "Veršuvdna"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "Enabled"
+msgstr "Alde"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "Yes"
+msgstr "Juo"
+
+#: subprojects/extensions-tool/src/main.c:268
+msgid "No"
+msgstr "Ii"
+
+#: subprojects/extensions-tool/src/main.c:271
+msgid "State"
+msgstr "Stáhta/guovlu"
+
+#: subprojects/extensions-tool/src/main.c:309
+msgid "“version” takes no arguments"
+msgstr "“version” ii váldde argumenttaid"
+
+#: subprojects/extensions-tool/src/main.c:311
+#: subprojects/extensions-tool/src/main.c:331
+msgid "Usage:"
+msgstr "Geavaheapmi:"
+
+#: subprojects/extensions-tool/src/main.c:314
+msgid "Print version information and exit."
+msgstr "Čájet veršuvdnadieđuid ja heaitti."
+
+#: subprojects/extensions-tool/src/main.c:329
+#: subprojects/extensions-tool/src/main.c:332
+msgid "COMMAND"
+msgstr "GOHČČUM"
+
+#: subprojects/extensions-tool/src/main.c:332
+msgid "[ARGS…]"
+msgstr "[ARGUMENTTAT…]"
+
+#: subprojects/extensions-tool/src/main.c:334
+msgid "Commands:"
+msgstr "Gohččumat:"
+
+#: subprojects/extensions-tool/src/main.c:335
+msgid "Print help"
+msgstr "Čájet veahki"
+
+#: subprojects/extensions-tool/src/main.c:337
+msgid "Enable extension"
+msgstr "Aktiveren viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:338
+msgid "Disable extension"
+msgstr "Heaittih viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:339
+msgid "Reset extension"
+msgstr "Ođđasit viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:340
+msgid "Uninstall extension"
+msgstr "Váldde eret viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:341
+msgid "List extensions"
+msgstr "Listu viiddádusaid"
+
+#: subprojects/extensions-tool/src/main.c:342
+#: subprojects/extensions-tool/src/main.c:343
+msgid "Show extension info"
+msgstr "Čájet viiddádusdieđuid"
+
+#: subprojects/extensions-tool/src/main.c:344
+msgid "Open extension preferences"
+msgstr "Raba viiddádus válljehusaid"
+
+#: subprojects/extensions-tool/src/main.c:345
+msgid "Create extension"
+msgstr "Ráhkat viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:346
+msgid "Package extension"
+msgstr "Pakke viiddádusa"
+
+#: subprojects/extensions-tool/src/main.c:347
+msgid "Install extension bundle"
+msgstr "Sajáiduhte viiddádusbundle"
+
+#: subprojects/extensions-tool/src/main.c:349
+#, c-format
+msgid "Use “%s” to get detailed help.\n"
+msgstr "Geavat “%s” oažžut dárkilis veahki.\n"
+
+#: subprojects/extensions-tool/src/templates/00-plain.desktop.in:4
+msgid "Plain"
+msgstr "Buhttis"
+
+#: subprojects/extensions-tool/src/templates/00-plain.desktop.in:5
+msgid "An empty extension"
+msgstr "Guoros viiddádus"
+
+#: subprojects/extensions-tool/src/templates/indicator.desktop.in:4
+msgid "Indicator"
+msgstr "Čájeheaddji"
+
+#: subprojects/extensions-tool/src/templates/indicator.desktop.in:5
+msgid "Add an icon to the top bar"
+msgstr "Lasit ikona badje bárrái"
+
+#: subprojects/extensions-tool/src/templates/quick-settings.desktop.in:4
+msgid "Quick Settings Item"
+msgstr "Johtilis heivehusat miella"
+
+#: subprojects/extensions-tool/src/templates/quick-settings.desktop.in:5
+msgid "Add an item to quick settings"
+msgstr "Lasit miella johtilis heivehusaide"
+
+#. translators:
+#. * The device has been disabled
+#: subprojects/gvc/gvc-mixer-control.c:1872
+msgid "Disabled"
+msgstr "Heaittihuvvon"
+
+#. translators:
+#. * The number of sound outputs on a particular device
+#: subprojects/gvc/gvc-mixer-control.c:1879
+#, c-format
+msgid "%u Output"
+msgid_plural "%u Outputs"
+msgstr[0] "%u olggos"
+msgstr[1] "%u olggosa"
+
+#. translators:
+#. * The number of sound inputs on a particular device
+#: subprojects/gvc/gvc-mixer-control.c:1889
+#, c-format
+msgid "%u Input"
+msgid_plural "%u Inputs"
+msgstr[0] "%u sis"
+msgstr[1] "%u sisa"
+
+#: subprojects/gvc/gvc-mixer-control.c:2872
+msgid "System Sounds"
+msgstr "Vuogádatjienat"

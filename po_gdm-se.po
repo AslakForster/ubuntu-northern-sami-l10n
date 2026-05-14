@@ -1,0 +1,700 @@
+# Northern Sami translation for gdm3
+# Copyright (c) 2021 Rosetta Contributors and Canonical Ltd 2021
+# This file is distributed under the same license as the gdm3 package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2021.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gdm3\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2026-03-21 10:16+0000\n"
+"PO-Revision-Date: 2026-03-24 19:47+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:20+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+
+#: common/gdm-common.c:307
+#, c-format
+msgid "/dev/urandom is not a character device"
+msgstr "/dev/urandom ii leat karaktereapertuvdna"
+
+#: common/gdm-common.c:346
+msgid "Unable to create transient display: "
+msgstr "Eai sáhttán ráhkadit guhkesáiggi čájehusa: "
+
+#: common/gdm-common.c:543
+msgid "Could not identify the current session: "
+msgstr "Ii sáhttán dáláš seanssa doahpuhit: "
+
+#: common/gdm-common.c:552
+#, c-format
+msgid "Could not identify the current seat."
+msgstr "Ii sáhttán dáláš sadjá doahpuhit."
+
+#: daemon/gdm-manager.c:762
+msgid "No display available"
+msgstr "Čájehus ii gávdno"
+
+#: daemon/gdm-manager.c:860 daemon/gdm-manager.c:1188
+msgid "No session available"
+msgstr "Seanssa ii gávdno"
+
+#: daemon/gdm-manager.c:895
+msgid "Can only be called before user is logged in"
+msgstr "Sáhttá gohččot dušše ovdal go geavaheaddji lea čálihuvvon sisa"
+
+#: daemon/gdm-manager.c:906
+msgid "Caller not GDM"
+msgstr "Gohčči ii leat GDM"
+
+#: daemon/gdm-manager.c:916
+msgid "Unable to open private communication channel"
+msgstr "Eai sáhttán leat ráhkadit priváhta kommunikašuvdnakanála"
+
+#: daemon/gdm-session-auditor.c:88
+msgid "Username"
+msgstr "Geavaheaddjenamma"
+
+#: daemon/gdm-session-auditor.c:89
+msgid "The username"
+msgstr "Geavaheaddjenamma"
+
+#: daemon/gdm-session-auditor.c:93
+msgid "Hostname"
+msgstr "Guossoheaddjenamma"
+
+#: daemon/gdm-session-auditor.c:94
+msgid "The hostname"
+msgstr "Guossoheaddjenamma"
+
+#: daemon/gdm-session-auditor.c:99
+msgid "Display Device"
+msgstr "Čájehusapertuvdna"
+
+#: daemon/gdm-session-auditor.c:100
+msgid "The display device"
+msgstr "Čájehusapertuvdna"
+
+#: daemon/gdm-session.c:1452
+msgid "Could not create authentication helper process"
+msgstr "Eai sáhttán ráhkadit doaibmabarggu mii veahkeha identifiserema"
+
+#: daemon/gdm-session-worker.c:811
+msgid ""
+"You reached the maximum password authentication attempts, please try another "
+"method"
+msgstr ""
+"Don leat geahččalan beassansáni identifiserma eanemus logu, geahččal eará "
+"vuogi"
+
+#: daemon/gdm-session-worker.c:814
+msgid ""
+"You reached the maximum auto login attempts, please try another "
+"authentication method"
+msgstr ""
+"Don leat geahččalan automáhtalaš čáliheami eanemus logu, geahččal eará "
+"identifiseremvuogi"
+
+#: daemon/gdm-session-worker.c:817
+msgid ""
+"You reached the maximum fingerprint authentication attempts, please try "
+"another method"
+msgstr ""
+"Don leat geahččalan suorbmamerkka identifiserema eanemus logu, geahččal eará "
+"vuogi"
+
+#: daemon/gdm-session-worker.c:820
+msgid ""
+"You reached the maximum smart card authentication attempts, please try "
+"another method"
+msgstr ""
+"Don leat geahččalan máhttegártta identifiserema eanemus logu, geahččal eará "
+"vuogi"
+
+#: daemon/gdm-session-worker.c:822
+msgid ""
+"You reached the maximum authentication attempts, please try another method"
+msgstr "Don leat geahččalan identifiserema eanemus logu, geahččal eará vuogi"
+
+#: daemon/gdm-session-worker.c:829
+msgid "Sorry, password authentication didn’t work. Please try again."
+msgstr "Ahte lea, beassansáni identifiseren ii doaimma. Geahččal ođđasit."
+
+#: daemon/gdm-session-worker.c:832
+msgid "Sorry, auto login didn’t work. Please try again."
+msgstr "Ahte lea, automáhtalaš čáliheapmi ii doaimma. Geahččal ođđasit."
+
+#: daemon/gdm-session-worker.c:835
+msgid "Sorry, fingerprint authentication didn’t work. Please try again."
+msgstr "Ahte lea, suorbmamerkka identifiseren ii doaimma. Geahččal ođđasit."
+
+#: daemon/gdm-session-worker.c:838
+msgid "Sorry, smart card authentication didn’t work. Please try again."
+msgstr "Ahte lea, máhttegártta identifiseren ii doaimma. Geahččal ođđasit."
+
+#: daemon/gdm-session-worker.c:840
+msgid "Sorry, that didn’t work. Please try again."
+msgstr "Ahte lea, dat ii doaimma. Geahččal ođđasit."
+
+#: daemon/gdm-session-worker.c:855
+msgid "Your account was given a time limit that’s now passed."
+msgstr "Dutnje addojuvvui áigemearri mii lea dál jo mannan."
+
+#: daemon/gdm-session-worker.c:1256
+msgid "Username:"
+msgstr "Geavaheaddjinamma:"
+
+#: daemon/gdm-session-worker.c:1671 daemon/gdm-session-worker.c:1688
+#, c-format
+msgid "no user account available"
+msgstr "geavaheaddjidoaimma ii gávdno"
+
+#: daemon/gdm-session-worker.c:1715
+msgid "Unable to change to user"
+msgstr "Eai sáhttán nuppástuhttit geavaheaddjái"
+
+#: daemon/gdm-wayland-session.c:531
+msgid "GNOME Display Manager Wayland Session Launcher"
+msgstr "GNOME-čájehusdoaibmii Wayland-seanssa boahtin"
+
+#: daemon/main.c:125 daemon/main.c:138
+#, c-format
+msgid "Cannot write PID file %s: possibly out of disk space: %s"
+msgstr "Eai sáhttán čállit PID-fiilla %s: lea várra gaskaoassi: %s"
+
+#: daemon/main.c:309
+msgid "Make all warnings fatal"
+msgstr "Daga buot várttut jápmindahkan"
+
+#: daemon/main.c:310
+msgid "Exit after a time (for debugging)"
+msgstr "Olggos mannan áigái (heiveheapmái)"
+
+#: daemon/main.c:311
+msgid "Print GDM version"
+msgstr "Čájet GDM-veršuvnna"
+
+#: daemon/main.c:322
+msgid "GNOME Display Manager"
+msgstr "GNOME-čájehusdoaibmi"
+
+#. make sure the pid file doesn't get wiped
+#: daemon/main.c:342
+msgid "Only the root user can run GDM"
+msgstr "Dušše root-geavaheaddji sáhttá vázzit GDM"
+
+#. Translators: worker is a helper process that does the work
+#. of starting up a session
+#: daemon/session-worker-main.c:127
+msgid "GNOME Display Manager Session Worker"
+msgstr "GNOME-čájehusdoaibmi seanssa bargi"
+
+#: data/config-error-dialog.sh:16
+#, sh-format
+msgid "Error found when loading $CONFIG_FILE:"
+msgstr "Meattáhus gávdnui go viežžá $CONFIG_FILE:"
+
+#: data/config-error-dialog.sh:17
+msgid ""
+"As a result the session will not be configured correctly.\n"
+"You should fix the problem as soon as feasible."
+msgstr ""
+"Dan dihte seanssa ii heivehuvvo riektes ládje.\n"
+"Galggat čoavdit váttisvuođa nu johtilit go vejolaš."
+
+#: data/gnome-greeter.desktop.in:2
+msgid "GNOME Greeter"
+msgstr "GNOME-dearvvaheapmi"
+
+#: data/gnome-greeter.desktop.in:3
+msgid "The default GNOME Greeter session"
+msgstr "Urráš GNOME-dearvvaheami seanssa"
+
+#: data/gnome-initial-setup.desktop.in:2
+msgid "GNOME Initial Setup"
+msgstr "GNOME-álggalaš heiveheapmi"
+
+#: data/gnome-initial-setup.desktop.in:3
+msgid "The GNOME Initial Setup session"
+msgstr "GNOME-álggalaš heiveheami seanssa"
+
+#: data/org.gnome.displaymanager.policy:11
+msgid "Allow managing user sessions"
+msgstr "Lubbo geavaheaddjiseanssaid hálddašeapmi"
+
+#: data/org.gnome.displaymanager.policy:12
+msgid "Authentication is required to start or stop a user session"
+msgstr ""
+"Identifiseren gáibida go galgá álgáhit dahje heaitit geavaheaddjiseanssa"
+
+#: data/org.gnome.login-screen.gschema.xml:11
+msgid "Whether or not to allow switchable authentication for login"
+msgstr "Lubbo go nuppástuhtti identifiseren čáliheapmái"
+
+#: data/org.gnome.login-screen.gschema.xml:14
+msgid ""
+"The login screen can optionally allow a single PAM service to provide "
+"multiple authentication mechanisms via a GDM PAM."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta lubmit ovtta PAM-bálvalusa addit máŋgga "
+"identifiseremvuogi GDM PAM-a bokte."
+
+#: data/org.gnome.login-screen.gschema.xml:21
+msgid "Whether or not to allow authentication via external web site"
+msgstr "Lubbo go identifiseren olgguldas neahttasiiddu bokte"
+
+#: data/org.gnome.login-screen.gschema.xml:24
+msgid ""
+"The login screen can optionally allow users to authenticate via web login."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta lubmit geavaheddjiid identifiseret "
+"neahttasiiddu bokte."
+
+#: data/org.gnome.login-screen.gschema.xml:31
+msgid "Whether or not to allow authentication using a passkey"
+msgstr "Lubbo go identifiseren beassančoavdagiin"
+
+#: data/org.gnome.login-screen.gschema.xml:34
+msgid ""
+"The login screen can optionally allow users who have passkeys to log in "
+"using those passkeys."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta lubmit geavaheddjiid main leat "
+"beassančoavdagat čálihit sisa daiguin."
+
+#: data/org.gnome.login-screen.gschema.xml:6
+msgid "Whether or not to allow fingerprint readers for login"
+msgstr "Lubbo go suorbmamerkkalohkkit čáliheapmái"
+
+#: data/org.gnome.login-screen.gschema.xml:9
+msgid ""
+"The login screen can optionally allow users who have enrolled their "
+"fingerprints to log in using those prints."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta lubmit geavaheddjiid geat leat registreren "
+"suorbmamerkkaid čálihit sisa daiguin."
+
+#: data/org.gnome.login-screen.gschema.xml:16
+msgid "Whether or not to allow smartcard readers for login"
+msgstr "Lubbo go máhttegárttalohkkit čáliheapmái"
+
+#: data/org.gnome.login-screen.gschema.xml:19
+msgid ""
+"The login screen can optionally allow users who have smartcards to log in "
+"using those smartcards."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta lubmit geavaheddjiid geain leat "
+"máhttegárddat čálihit sisa daiguin."
+
+#: data/org.gnome.login-screen.gschema.xml:26
+msgid "Whether or not to allow passwords for login"
+msgstr "Lubbo go beassansánit čáliheapmái"
+
+#: data/org.gnome.login-screen.gschema.xml:29
+msgid ""
+"The login screen can be configured to disallow password authentication, "
+"forcing the user to use smartcard or fingerprint authentication."
+msgstr ""
+"Čáliheapmi sáhttá heivehuvvot nugo ii lubme beassansáni identifiserema, "
+"nuppástuhttá geavaheaddji geavahit máhttegártta dahje suorbmamerkka."
+
+#: data/org.gnome.login-screen.gschema.xml:36
+#: data/org.gnome.login-screen.gschema.xml:46
+msgid "Path to small image at top of user list"
+msgstr "Liidni unna govvii geavaheaddjelistu badjelis"
+
+#: data/org.gnome.login-screen.gschema.xml:39
+msgid ""
+"The login screen can optionally show a small image to provide site "
+"administrators and distributions a way to display branding."
+msgstr ""
+"Čáliheapmii gávdno vejolašvuohta čájehit unna govve mii addá "
+"siiduhálddašeaddjiide ja distribušuvnnaide vuogi čájehit brandinga."
+
+#: data/org.gnome.login-screen.gschema.xml:49
+msgid ""
+"The fallback login screen can optionally show a small image to provide site "
+"administrators and distributions a way to display branding."
+msgstr ""
+"Várrečáliheapmii gávdno vejolašvuohta čájehit unna govve mii addá "
+"siiduhálddašeaddjiide ja distribušuvnnaide vuogi čájehit brandinga."
+
+#: data/org.gnome.login-screen.gschema.xml:56
+msgid "Avoid showing user list"
+msgstr "Giet čájeheames geavaheaddjelisttu"
+
+#: data/org.gnome.login-screen.gschema.xml:59
+msgid ""
+"The login screen normally shows a list of available users to log in as. This "
+"setting can be toggled to disable showing the user list."
+msgstr ""
+"Čáliheapmi dábálaččat čájeha listtu gávdnasis geavaheddjiin. Dán heivehusa "
+"sáhttá nuppástuhttit vai ii čájet geavaheaddjelisttu."
+
+#: data/org.gnome.login-screen.gschema.xml:66
+msgid "Enable showing the banner message"
+msgstr "Alde čájeheames báne­rea­dieđu"
+
+#: data/org.gnome.login-screen.gschema.xml:69
+msgid "Set to true to show the banner message text."
+msgstr "Sajáidahtte nugo duohta vai čájeha bánerdieđu teavstta."
+
+#: data/org.gnome.login-screen.gschema.xml:80
+msgid "Banner message source"
+msgstr "Bánerdieđu gáldu"
+
+#: data/org.gnome.login-screen.gschema.xml:83
+msgid "The source of the text banner message on the login screen."
+msgstr "Teakstabánerdieđu gáldu čáliheapmái."
+
+#: data/org.gnome.login-screen.gschema.xml:75
+msgid "Banner message text"
+msgstr "Bánerdieđu teaksta"
+
+#: data/org.gnome.login-screen.gschema.xml:78
+msgid "Text banner message to show in the login window."
+msgstr "Teakstabánerdiehtu mii čájehuvvo čáliheapmi-ikkus."
+
+#: data/org.gnome.login-screen.gschema.xml:98
+msgid "Banner message path"
+msgstr "Bánerdieđu liidni"
+
+#: data/org.gnome.login-screen.gschema.xml:101
+msgid "Path to text file with banner message to show in the login window."
+msgstr ""
+"Liidni teakstafiillii mas lea bánerdiehtu mii čájehuvvo čáliheapmi-ikkus."
+
+#: data/org.gnome.login-screen.gschema.xml:84
+msgid "Disable showing the restart buttons"
+msgstr "Alde heaitima čájeheames ođđasitálggahanboaluid"
+
+#: data/org.gnome.login-screen.gschema.xml:87
+msgid ""
+"Set to true to disable showing the restart buttons in the login window."
+msgstr ""
+"Sajáidahtte nugo duohta vai ii čájet ođđasitálggahanboaluid čáliheapmi-ikkus."
+
+#: data/org.gnome.login-screen.gschema.xml:93
+msgid "Number of allowed authentication failures"
+msgstr "Lubmejuvvon identifiseremmeattáhusaid lohku"
+
+#: data/org.gnome.login-screen.gschema.xml:96
+msgid ""
+"The number of times a user is allowed to attempt authentication, before "
+"giving up and going back to user selection."
+msgstr ""
+"Hávehávvir lohku man geavaheaddji oažžu geahččalit identifiserema, ovdal go "
+"luovvana ja manná ruovttoluotta geavaheaddjeválljemii."
+
+#: utils/gdm-config.c:117
+msgid "Show command help"
+msgstr "Čáje gohččuma veahki"
+
+#: utils/gdm-config.c:121
+msgid "Show verbose output"
+msgstr "Čáje viiddis olggosaddima"
+
+#: utils/gdm-config.c:125
+msgid "Show debug output"
+msgstr "Čáje veahkeheapmi olggosaddima"
+
+#: utils/gdm-config.c:134
+msgid "Enable the authentication method"
+msgstr "Alde identifiseremvuogi"
+
+#: utils/gdm-config.c:138
+msgid "Disable the authentication method"
+msgstr "Alde heaitima identifiseremvuogi"
+
+#: utils/gdm-config.c:147
+msgid "Require the authentication method"
+msgstr "Gáibid identifiseremvuogi"
+
+#: utils/gdm-config.c:151
+msgid "Action to perform on smartcard removal"
+msgstr "Doaibma mii dahkko go máhttegárta oastojuvvo"
+
+#: utils/gdm-config.c:160
+msgid "Assume yes to any answer"
+msgstr "Doala jus vástádus lea juo"
+
+#: utils/gdm-config.c:262
+msgid "Configure Password Authentication."
+msgstr "Heive beassansáni identifiserema."
+
+#: utils/gdm-config.c:264
+msgid "Configure Fingerprint Authentication."
+msgstr "Heive suorbmamerkka identifiserema."
+
+#: utils/gdm-config.c:266
+msgid "Configure Smart Card Authentication."
+msgstr "Heive máhttegártta identifiserema."
+
+#: utils/gdm-config.c:268
+msgid "Reset the GDM Authentication configuration."
+msgstr "Alcce GDM identifiserema heiveheami."
+
+#: utils/gdm-config.c:270
+msgid "Show GDM Authentication configuration."
+msgstr "Čájet GDM identifiserema heiveheami."
+
+#: utils/gdm-config.c:281
+msgid "Password options"
+msgstr "Beassansániválgemat"
+
+#: utils/gdm-config.c:283
+msgid "Fingerprint options"
+msgstr "Suorbmamerkkaválgemat"
+
+#: utils/gdm-config.c:285
+msgid "Smart Card options"
+msgstr "Máhttegárttaválgemat"
+
+#: utils/gdm-config.c:287
+msgid "Reset options"
+msgstr "Alccenválgemat"
+
+#: utils/gdm-config.c:289
+msgid "Show options"
+msgstr "Čájetválgemat"
+
+#: utils/gdm-config.c:319
+msgid "No PAM module available for Password authentication"
+msgstr "PAM-modula ii gávdno beassansáni identifiseremii"
+
+#: utils/gdm-config.c:321
+msgid "No PAM module available for Smart Card authentication"
+msgstr "PAM-modula ii gávdno máhttegártta identifiseremii"
+
+#: utils/gdm-config.c:323
+msgid "No PAM module available for Fingerprint authentication"
+msgstr "PAM-modula ii gávdno suorbmamerkka identifiseremii"
+
+#: utils/gdm-config.c:354
+#, c-format
+msgid "“%s” needs at least one parameter"
+msgstr "“%s” dáhttá vurket oktii"
+
+#. TRANSLATORS: “command” can't be enabled...
+#: utils/gdm-config.c:363
+#, c-format
+msgid "“%s” can't be enabled and disabled at the same time"
+msgstr "“%s” ii sáhte leat alde ja heaitima seamma áigge"
+
+#. TRANSLATORS: option is not a valid command “option-key” value
+#: utils/gdm-config.c:386
+#, c-format
+msgid "“%s” is not a valid %s “%s” value"
+msgstr "“%s” ii leat dohkkehahtti %s “%s” árvu"
+
+#: utils/gdm-config.c:680
+#, c-format
+msgid "No distro detected, no hook to run"
+msgstr "Distribušuvdna ii gávdnon, ii oanehisbargu mii vázzá"
+
+#: utils/gdm-config.c:698
+#, c-format
+msgid "No valid args found to run hook “%s”"
+msgstr "Dohkkehahtti argumeanttat eai gávdnon vázzit oanehisbarggu “%s”"
+
+#: utils/gdm-config.c:703
+#, c-format
+msgid "Running distro hook “%s”\n"
+msgstr "Vázzi distribušuvnna oanehisbarggu “%s”\n"
+
+#: utils/gdm-config.c:717
+#, c-format
+msgid "Distro hook “%s” requested stopping"
+msgstr "Distribušuvnna oanehisbargu “%s” bivddii heaitima"
+
+#: utils/gdm-config.c:730
+#, c-format
+msgid ""
+"Distro hook failed with exit status %d and error %s:\n"
+"Standard output:\n"
+"%s\n"
+"Error output:\n"
+"%s"
+msgstr ""
+"Distribušuvnna oanehisbargu ii lihkostuvvan olggosmanstáhtus %d ja "
+"meattáhusas %s:\n"
+"Dábálaš olggosaddin:\n"
+"%s\n"
+"Meattáhus olggosaddin:\n"
+"%s"
+
+#. TRANSLATORS: Failed to set command “command” option key “option-key” via distro hook
+#: utils/gdm-config.c:780
+#, c-format
+msgid "Failed to set command “%s” option key “%s” via distro hook: "
+msgstr ""
+"Ii lihkostuvvan sajáidahttit gohččuma “%s” válgemačoavdaga “%s” "
+"distribušuvnna oanehisbarggu bokte: "
+
+#: utils/gdm-config.c:820
+#, c-format
+msgid "Failed to create directory %s"
+msgstr "Ii lihkostuvvan ráhkadit kataloga %s"
+
+#: utils/gdm-config.c:891
+#, c-format
+msgid "dconf profile not found"
+msgstr "dconf-profiila ii gávdnon"
+
+#: utils/gdm-config.c:981
+#, c-format
+msgid "dconf has no system-db configured"
+msgstr "dconfii ii leat heivehuvvon system-db"
+
+#. TRANSLATORS: First value is a file path, second is an error message
+#: utils/gdm-config.c:1130
+#, c-format
+msgid "Failed to get the “%s” header comment: %s, was it modified?"
+msgstr ""
+"Ii lihkostuvvan oažžut “%s” oaivekommentára: %s, leago dat rievdaduvvon?"
+
+#: utils/gdm-config.c:1133
+#, c-format
+msgid "File “%s” header comment does not match, was it modified?"
+msgstr "Fiilla “%s” oaivekommentára ii vástide, leago dat rievdaduvvon?"
+
+#. XXX: Fail with an error instead?
+#: utils/gdm-config.c:1261
+#, c-format
+msgid "No expected header found on lock file “%s”, was it modified?"
+msgstr ""
+"Vuordámuš oaivekommentára ii gávdnon lås-fiillas “%s”, leago dat "
+"rievdaduvvon?"
+
+#: utils/gdm-config.c:1546
+msgid "Failed to run a required distro hook: "
+msgstr "Ii lihkostuvvan vázzit gáibiduvvon distribušuvnna oanehisbarggu: "
+
+#: utils/gdm-config.c:1562 utils/gdmflexiserver.c:45
+msgid "COMMAND"
+msgstr "GOHČČUM"
+
+#: utils/gdm-config.c:1566
+#, c-format
+msgid ""
+"Commands:\n"
+"  help         Shows this information\n"
+"  password     Configure the password authentication\n"
+"  fingerprint  Configure the fingerprint authentication\n"
+"  smartcard    Configure the smartcard authentication\n"
+"  reset        Resets the default configuration\n"
+"  show         Shows the current configuration\n"
+"\n"
+"Use “%s COMMAND --help” to get help on each command.\n"
+msgstr ""
+"Gohččumat:\n"
+"  help         Čáje dán dieđu\n"
+"  password     Heive beassansáni identifiserema\n"
+"  fingerprint  Heive suorbmamerkka identifiserema\n"
+"  smartcard    Heive máhttegártta identifiserema\n"
+"  reset        Alcca urráš heiveheami\n"
+"  show         Čáje dáláš heiveheami\n"
+"\n"
+"Geavat “%s GOHČČUM --help” oažžut veahki juohke gohččumii.\n"
+
+#: utils/gdm-config.c:1628
+msgid "Command options"
+msgstr "Gohččuma válgemat"
+
+#. TRANSLATORS: You need to be root to use PROGRAM-NAME “command” command
+#: utils/gdm-config.c:1663
+#, c-format
+msgid "You need to be root to use %s “%s” command"
+msgstr "Don fertet leat root geavahit %s “%s” gohččuma"
+
+#: utils/gdm-config.c:1713
+#, c-format
+msgid "Failed to set %s setting: "
+msgstr "Ii lihkostuvvan sajáidahttit %s heivehusa: "
+
+#: utils/gdm-config.c:1805
+msgid "Failed to set smartcard setting"
+msgstr "Ii lihkostuvvan sajáidahttit máhttegártta heivehusa"
+
+#: utils/gdm-config.c:1811
+msgid "Failed to set password setting"
+msgstr "Ii lihkostuvvan sajáidahttit beassansáni heivehusa"
+
+#: utils/gdm-config.c:1825
+msgid "Enabled"
+msgstr "Alde"
+
+#: utils/gdm-config.c:1825
+msgid "Disabled"
+msgstr "Ii alde"
+
+#: utils/gdm-config.c:1834
+msgid "Not supported"
+msgstr "Ii dohkkon"
+
+#: utils/gdm-config.c:1850
+msgid "Required"
+msgstr "Gáibiduvvon"
+
+#: utils/gdm-config.c:1911
+#, c-format
+msgid ""
+"GDM Authorization configuration\n"
+"\n"
+"  Password authentication: %s\n"
+"  Fingerprint authentication: %s\n"
+"  Smart Card authentication: %s\n"
+"  Smart Card removal action: %s\n"
+msgstr ""
+"GDM identifiserema heiveheapmi\n"
+"\n"
+"  Beassansáni identifiseren: %s\n"
+"  Suorbmamerkka identifiseren: %s\n"
+"  Máhttegártta identifiseren: %s\n"
+"  Máhttegártta oastojeami doaibma: %s\n"
+
+#: utils/gdm-config.c:1939
+msgctxt "Interactive question"
+msgid "Y"
+msgstr "J"
+
+#: utils/gdm-config.c:1940
+msgctxt "Interactive question"
+msgid "y"
+msgstr "j"
+
+#: utils/gdm-config.c:1941
+msgctxt "Interactive question"
+msgid "N"
+msgstr "N"
+
+#: utils/gdm-config.c:1942
+msgctxt "Interactive question"
+msgid "n"
+msgstr "n"
+
+#: utils/gdm-config.c:1946
+#, c-format
+msgctxt "Interactive question"
+msgid "Do you want to continue? [Y/n]? "
+msgstr "Háliidatgo joatkit? [J/n]? "
+
+#: utils/gdm-config.c:1964
+#, c-format
+msgid "User cancelled the request"
+msgstr "Geavaheaddji gaskkalduhtii bivdima"
+
+#: utils/gdm-config.c:1995
+#, c-format
+msgid "Failed to reset %s setting: "
+msgstr "Ii lihkostuvvan alccet %s heivehusa: "
+
+#~ msgid "_Cancel"
+#~ msgstr "_Gaskkalduhte"
+
+#~ msgid "C_onnect"
+#~ msgstr "Oktavuohta"

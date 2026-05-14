@@ -1,0 +1,4144 @@
+# Northern Sami translation for system-config-printer
+# Copyright (c) 2013 Rosetta Contributors and Canonical Ltd 2013
+# This file is distributed under the same license as the system-config-printer package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2013.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: system-config-printer\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2025-12-07 07:47+0000\n"
+"PO-Revision-Date: 2026-05-13 21:59+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:24+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+
+#: applet.py:92
+msgid "Configuring new printer"
+msgstr "Heiveha ođđa printera"
+
+#: applet.py:93
+msgid "Please wait..."
+msgstr "Ođast, vuorust..."
+
+#. name is a URI, no queue was generated, because no suitable
+#. driver was found
+#: applet.py:122 applet.py:175
+msgid "Missing printer driver"
+msgstr "Printer-vuogádávda váilu"
+
+#: applet.py:129
+#, python-format
+msgid "No printer driver for %s."
+msgstr "Ii leat printer-vuogádávda %s:ii."
+
+#: applet.py:131
+msgid "No driver for this printer."
+msgstr "Ii leat vuogádávda dán printerii."
+
+#: applet.py:136 newprinter.py:646 newprinter.py:1716 newprinter.py:3604
+#: newprinter.py:3664 newprinter.py:3716
+msgid "Search"
+msgstr "Oza"
+
+#: applet.py:173
+msgid "Printer added"
+msgstr "Printer lasihuvvon"
+
+#: applet.py:179
+msgid "Install printer driver"
+msgstr "Ođđasmahte printer-vuogádávdda"
+
+#: applet.py:180
+#, python-format
+msgid "`%s' requires driver installation: %s."
+msgstr "`%s' dáistá vuogádávdda ođđasmasu: %s."
+
+#: applet.py:188 troubleshoot/CheckPPDSanity.py:48
+msgid "Install"
+msgstr "Ođđasmahte"
+
+#: applet.py:204
+#, python-format
+msgid "`%s' is ready for printing."
+msgstr "`%s' lea gearggus bajilčálii."
+
+#: applet.py:208 applet.py:220
+msgid "Print test page"
+msgstr "Bajilčále geahččalsiiddu"
+
+#: applet.py:211
+msgid "Configure"
+msgstr "Heiveha"
+
+#: applet.py:215
+#, python-format
+msgid "`%s' has been added, using the `%s' driver."
+msgstr "`%s' lea lasihuvvon, `%s' vuogádávdain."
+
+#: applet.py:223
+msgid "Find driver"
+msgstr "Gávdna vuogádávdda"
+
+#: asyncipp.py:473 authconn.py:458 authconn.py:460 errordialogs.py:63
+#: pysmb.py:90 pysmb.py:92
+msgid "Not authorized"
+msgstr "Ii leat lohpi"
+
+#: asyncipp.py:474 authconn.py:461 pysmb.py:93
+msgid "The password may be incorrect."
+msgstr "Beassansátni sáhttá leat boastut."
+
+#: asyncipp.py:485 authconn.py:482
+#, python-format
+msgid "Authentication (%s)"
+msgstr "Autentiseren (%s)"
+
+#: asyncipp.py:560 authconn.py:311 errordialogs.py:54 errordialogs.py:68
+msgid "CUPS server error"
+msgstr "CUPS-fápmudoahtti meattáhus"
+
+#: asyncipp.py:562 authconn.py:309
+#, python-format
+msgid "CUPS server error (%s)"
+msgstr "CUPS-fápmudoahtti meattáhus (%s)"
+
+#: asyncipp.py:578 authconn.py:319 errordialogs.py:55
+#: troubleshoot/PrintTestPage.py:431
+#, python-format
+msgid "There was an error during the CUPS operation: '%s'."
+msgstr "CUPS-doaimmas dáhpáhuvvui meattáhus: '%s'."
+
+#: asyncipp.py:581 authconn.py:322
+msgid "Retry"
+msgstr "Geahččal ođđasit"
+
+#: asyncipp.py:598 authconn.py:265 authconn.py:291
+msgid "Operation canceled"
+msgstr "Doaimma gaskkalduvvon"
+
+#: authconn.py:39 pysmb.py:125 ui/NewPrinterWindow.ui:1120
+msgid "Username:"
+msgstr "Geavaheaddjenamma:"
+
+#: authconn.py:40 pysmb.py:131 ui/NewPrinterWindow.ui:1101
+msgid "Password:"
+msgstr "Beassansátni:"
+
+#: authconn.py:41 pysmb.py:128
+msgid "Domain:"
+msgstr "Váldu:"
+
+#. After that, prompt
+#: authconn.py:50 authconn.py:484 pysmb.py:98
+msgid "Authentication"
+msgstr "Autentiseren"
+
+#: authconn.py:93
+msgid "Remember password"
+msgstr "Muitte beassansáni"
+
+#: errordialogs.py:64
+msgid ""
+"The password may be incorrect, or the server may be configured to deny "
+"remote administration."
+msgstr ""
+"Beassansátni sáhttá leat boastut, dahje fápmudoahtti sáhttá leat heivehuvvon "
+"gieldit gáiddus hálddašeami."
+
+#: errordialogs.py:70
+msgid "Bad request"
+msgstr "Boastu bivdu"
+
+#: errordialogs.py:72
+msgid "Not found"
+msgstr "Ii gávdnon"
+
+#: errordialogs.py:74
+msgid "Request timeout"
+msgstr "Bivddu áigástahtti"
+
+#: errordialogs.py:76
+msgid "Upgrade required"
+msgstr "Ođastus dárbbašuvvo"
+
+#: errordialogs.py:78
+msgid "Server error"
+msgstr "Fápmudoahtti meattáhus"
+
+#: errordialogs.py:80 system-config-printer.py:777
+msgid "Not connected"
+msgstr "Ii laktašuvvon"
+
+#: errordialogs.py:82
+#, python-format
+msgid "status %s"
+msgstr "sajádat %s"
+
+#: errordialogs.py:84
+#, python-format
+msgid "There was an HTTP error: %s."
+msgstr "HTTP-meattáhus dáhpáhuvvui: %s."
+
+#: jobviewer.py:246
+msgid "Delete Jobs"
+msgstr "Sihko bargguid"
+
+#: jobviewer.py:247
+msgid "Do you really want to delete these jobs?"
+msgstr "Háliidatgo duohta sihkot dáid bargguid?"
+
+#: jobviewer.py:249
+msgid "Delete Job"
+msgstr "Sihko barggu"
+
+#: jobviewer.py:250
+msgid "Do you really want to delete this job?"
+msgstr "Háliidatgo duohta sihkot dán barggu?"
+
+#: jobviewer.py:253
+msgid "Cancel Jobs"
+msgstr "Gaskkalduhte bargguid"
+
+#: jobviewer.py:254
+msgid "Do you really want to cancel these jobs?"
+msgstr "Háliidatgo duohta gaskkalduhttit dáid bargguid?"
+
+#: jobviewer.py:256
+msgid "Cancel Job"
+msgstr "Gaskkalduhte barggu"
+
+#: jobviewer.py:257
+msgid "Do you really want to cancel this job?"
+msgstr "Háliidatgo duohta gaskkalduhttit dán barggu?"
+
+#: jobviewer.py:261
+msgid "Keep Printing"
+msgstr "Joatkke bajilčállima"
+
+#: jobviewer.py:328
+msgid "deleting job"
+msgstr "sihkkojuvvo bargu"
+
+#: jobviewer.py:330
+msgid "canceling job"
+msgstr "gaskkalduhttojuvvo bargu"
+
+#: jobviewer.py:428 system-config-printer.py:1727 ui/ConnectDialog.ui:27
+#: ui/ConnectingDialog.ui:26 ui/NewPrinterName.ui:24
+#: ui/NewPrinterWindow.ui:3313 ui/PrinterPropertiesDialog.ui:167
+#: ui/ServerSettingsDialog.ui:25 ui/SMBBrowseDialog.ui:77
+msgid "_Cancel"
+msgstr "_Gaskkalduhte"
+
+#: jobviewer.py:429
+msgid "Cancel selected jobs"
+msgstr "Gaskkalduhte válljejuvvon bargguid"
+
+#: jobviewer.py:430 system-config-printer.py:1728
+#: ui/PrinterPropertiesDialog.ui:1059
+msgid "_Delete"
+msgstr "_Sihko"
+
+#: jobviewer.py:431
+msgid "Delete selected jobs"
+msgstr "Sihko válljejuvvon bargguid"
+
+#: jobviewer.py:432
+msgid "_Hold"
+msgstr "_Doalla"
+
+#: jobviewer.py:433
+msgid "Hold selected jobs"
+msgstr "Doalla válljejuvvon bargguid"
+
+#: jobviewer.py:434
+msgid "_Release"
+msgstr "_Luoitte"
+
+#: jobviewer.py:435
+msgid "Release selected jobs"
+msgstr "Luoitte válljejuvvon bargguid"
+
+#: jobviewer.py:436
+msgid "Re_print"
+msgstr "_Ođđasit bajilčále"
+
+#: jobviewer.py:437
+msgid "Reprint selected jobs"
+msgstr "Ođđasit bajilčále válljejuvvon bargguid"
+
+#: jobviewer.py:438
+msgid "Re_trieve"
+msgstr "_Viežža"
+
+#: jobviewer.py:439
+msgid "Retrieve selected jobs"
+msgstr "Viežža válljejuvvon bargguid"
+
+#: jobviewer.py:440
+msgid "_Move To"
+msgstr "_Sirdde"
+
+#: jobviewer.py:441
+msgid "_Authenticate"
+msgstr "_Dárkilduhte"
+
+#: jobviewer.py:443
+msgid "_View Attributes"
+msgstr "_Čájet doaimmahusaid"
+
+#: jobviewer.py:446 jobviewer.py:656
+msgid "Close this window"
+msgstr "Gidde dán láse"
+
+#: jobviewer.py:509 troubleshoot/PrintTestPage.py:84
+msgid "Job"
+msgstr "Bargu"
+
+#: jobviewer.py:510
+msgid "User"
+msgstr "Geavaheaddji"
+
+#: jobviewer.py:511 troubleshoot/PrintTestPage.py:88
+msgid "Document"
+msgstr "Dokumeanta"
+
+#: jobviewer.py:512 system-config-printer.py:957
+#: troubleshoot/PrintTestPage.py:86
+msgid "Printer"
+msgstr "Printer"
+
+#: jobviewer.py:513
+msgid "Size"
+msgstr "Sturrodat"
+
+#: jobviewer.py:529
+msgid "Time submitted"
+msgstr "Áigi vuoseduvvon"
+
+#: jobviewer.py:533 troubleshoot/PrintTestPage.py:89
+msgid "Status"
+msgstr "Sajádat"
+
+#: jobviewer.py:563
+#, python-format
+msgid "my jobs on %s"
+msgstr "mu barggut %s:s"
+
+#: jobviewer.py:565
+msgid "my jobs"
+msgstr "mu barggut"
+
+#: jobviewer.py:570
+msgid "all jobs"
+msgstr "buot barggut"
+
+#: jobviewer.py:571
+#, python-format
+msgid "Document Print Status (%s)"
+msgstr "Dokumeanta bajilčállima sajádat (%s)"
+
+#: jobviewer.py:646
+msgid "Job attributes"
+msgstr "Bargu doaimmahusat"
+
+#: jobviewer.py:781 jobviewer.py:1128 jobviewer.py:1907 jobviewer.py:1937
+#: jobviewer.py:2330 jobviewer.py:2339 jobviewer.py:2361 jobviewer.py:2445
+#: printerproperties.py:1638 troubleshoot/ChooseNetworkPrinter.py:102
+#: troubleshoot/ChooseNetworkPrinter.py:103
+#: troubleshoot/ChooseNetworkPrinter.py:106
+#: troubleshoot/ChooseNetworkPrinter.py:107 troubleshoot/ChoosePrinter.py:94
+#: troubleshoot/ChoosePrinter.py:95 troubleshoot/ChoosePrinter.py:98
+#: troubleshoot/ChoosePrinter.py:99 troubleshoot/DeviceListed.py:100
+#: troubleshoot/DeviceListed.py:101 ui/NewPrinterWindow.ui:2901
+#: ui/NewPrinterWindow.ui:2945 ui/NewPrinterWindow.ui:3000
+#: ui/NewPrinterWindow.ui:3063
+msgid "Unknown"
+msgstr "Amas"
+
+#: jobviewer.py:787
+msgid "a minute ago"
+msgstr "okta minuhtta ággi"
+
+#: jobviewer.py:790
+#, python-format
+msgid "%d minutes ago"
+msgstr "%d minuhta ággi"
+
+#: jobviewer.py:794
+msgid "an hour ago"
+msgstr "okta diibmu ággi"
+
+#: jobviewer.py:796
+#, python-format
+msgid "%d hours ago"
+msgstr "%d diibmu ággi"
+
+#: jobviewer.py:800
+msgid "yesterday"
+msgstr "ikte"
+
+#: jobviewer.py:802
+#, python-format
+msgid "%d days ago"
+msgstr "%d beaivvi ággi"
+
+#: jobviewer.py:806
+msgid "last week"
+msgstr "mánnat vahkku"
+
+#: jobviewer.py:808
+#, python-format
+msgid "%d weeks ago"
+msgstr "%d vahkku ággi"
+
+#: jobviewer.py:1071 jobviewer.py:1160
+msgid "authenticating job"
+msgstr "dárkilduhttojuvvo bargu"
+
+#: jobviewer.py:1126
+#, python-format
+msgid "Authentication required for printing document `%s' (job %d)"
+msgstr "Autentiseren dárbbašuvvo bajilčállimii dokumeanta `%s' (bargu %d)"
+
+#: jobviewer.py:1420
+msgid "holding job"
+msgstr "dollejuvvo bargu"
+
+#: jobviewer.py:1446
+msgid "releasing job"
+msgstr "luoitán barggu"
+
+#. give the default filename some meaningful name
+#: jobviewer.py:1508
+msgid "retrieved"
+msgstr "viežžojuvvon"
+
+#: jobviewer.py:1518
+msgid "Save File"
+msgstr "Vurke fiilla"
+
+#: jobviewer.py:1633 system-config-printer.py:320
+#: troubleshoot/ChooseNetworkPrinter.py:37 troubleshoot/ChoosePrinter.py:43
+#: troubleshoot/DeviceListed.py:43 ui/NewPrinterWindow.ui:235
+msgid "Name"
+msgstr "Namma"
+
+#: jobviewer.py:1636
+msgid "Value"
+msgstr "Arvu"
+
+#: jobviewer.py:1760
+msgid "No documents queued"
+msgstr "Eai dokumeanttat vuorust"
+
+#: jobviewer.py:1762
+msgid "1 document queued"
+msgstr "1 dokumeanta vuorust"
+
+#: jobviewer.py:1764
+#, python-format
+msgid "%d documents queued"
+msgstr "%d dokumeantta vuorust"
+
+#: jobviewer.py:1820
+#, python-format
+msgid "processing / pending:   %d / %d"
+msgstr "gieđahallamin / vuorust:   %d / %d"
+
+#: jobviewer.py:1938
+msgid "Document printed"
+msgstr "Dokumeanta bajilčállojuvvon"
+
+#: jobviewer.py:1939
+#, python-format
+msgid "Document `%s' has been sent to `%s' for printing."
+msgstr "Dokumeanta `%s' lea sáddejuvvon `%s':ii bajilčállimii."
+
+#: jobviewer.py:2101
+#, python-format
+msgid "There was a problem sending document `%s' (job %d) to the printer."
+msgstr ""
+"Váttisvuohta dáhpáhuvvui sádden dokumeantta `%s' (bargu %d) printerii."
+
+#: jobviewer.py:2105
+#, python-format
+msgid "There was a problem processing document `%s' (job %d)."
+msgstr "Váttisvuohta dáhpáhuvvui gieđahallamis dokumeanta `%s' (bargu %d)."
+
+#. Give up and use the provided message untranslated.
+#: jobviewer.py:2112
+#, python-format
+msgid "There was a problem printing document `%s' (job %d): `%s'."
+msgstr ""
+"Váttisvuohta dáhpáhuvvui bajilčállimis dokumeanta `%s' (bargu %d): `%s'."
+
+#: jobviewer.py:2119 jobviewer.py:2136
+msgid "Print Error"
+msgstr "Bajilčállinmeattáhus"
+
+#: jobviewer.py:2121
+msgid "_Diagnose"
+msgstr "_Diagnosere"
+
+#: jobviewer.py:2142
+#, python-format
+msgid "The printer called `%s' has been disabled."
+msgstr "Printer `%s' lea erethuššojuvvon."
+
+#: jobviewer.py:2349
+msgid "disabled"
+msgstr "eret"
+
+#: jobviewer.py:2379
+msgid "Held for authentication"
+msgstr "Dollejuvvon autentiseren dihte"
+
+#: jobviewer.py:2381 troubleshoot/PrintTestPage.py:44
+msgid "Held"
+msgstr "Dollejuvvon"
+
+#: jobviewer.py:2417
+#, python-format
+msgid "Held until %s"
+msgstr "Dollejuvvon gitta %s"
+
+#: jobviewer.py:2422
+msgid "Held until day-time"
+msgstr "Dollejuvvon gitta beaivvái"
+
+#: jobviewer.py:2424
+msgid "Held until evening"
+msgstr "Dollejuvvon gitta eahketii"
+
+#: jobviewer.py:2426
+msgid "Held until night-time"
+msgstr "Dollejuvvon gitta idjái"
+
+#: jobviewer.py:2428
+msgid "Held until second shift"
+msgstr "Dollejuvvon gitta nuppi skiftii"
+
+#: jobviewer.py:2430
+msgid "Held until third shift"
+msgstr "Dollejuvvon gitta goalmmát skiftii"
+
+#: jobviewer.py:2432
+msgid "Held until weekend"
+msgstr "Dollejuvvon gitta vahkkoloahppai"
+
+#: jobviewer.py:2435 troubleshoot/PrintTestPage.py:43
+msgid "Pending"
+msgstr "Vuorust"
+
+#: jobviewer.py:2436 printerproperties.py:73 system-config-printer.py:173
+#: troubleshoot/PrintTestPage.py:45
+msgid "Processing"
+msgstr "Gieđahallamin"
+
+#: jobviewer.py:2437 printerproperties.py:77 system-config-printer.py:175
+#: troubleshoot/PrintTestPage.py:46
+msgid "Stopped"
+msgstr "Bissehuvvon"
+
+#: jobviewer.py:2438 troubleshoot/PrintTestPage.py:47
+msgid "Canceled"
+msgstr "Gaskkalduvvon"
+
+#: jobviewer.py:2439 troubleshoot/PrintTestPage.py:48
+msgid "Aborted"
+msgstr "Gaskkalduvvon"
+
+#: jobviewer.py:2440 troubleshoot/PrintTestPage.py:49
+msgid "Completed"
+msgstr "Geargan"
+
+#: newprinter.py:72
+msgid ""
+"The firewall may need adjusting in order to detect network printers.  Adjust "
+"the firewall now?"
+msgstr ""
+"Boazosuodji sáhttá dárbbašit heivehuvvot vai gávdnojit fierbeprinterat. "
+"Heive boazosuodji dál?"
+
+#: newprinter.py:334 newprinter.py:345 newprinter.py:351 newprinter.py:356
+#: ppdippstr.py:163
+msgid "Default"
+msgstr "Standárda"
+
+#. See section 4.2.6 of this document for explanation of finishing types:
+#. ftp://ftp.pwg.org/pub/pwg/candidates/cs-ippfinishings10-20010205-5100.1.pdf
+#: newprinter.py:346 newprinter.py:357 newprinter.py:4075 ppdippstr.py:65
+#: ppdippstr.py:252 printerproperties.py:281
+msgid "None"
+msgstr "Ii mihkkiige"
+
+#: newprinter.py:347
+msgid "Odd"
+msgstr "Báhkas"
+
+#: newprinter.py:348
+msgid "Even"
+msgstr "Bárras"
+
+#: newprinter.py:358
+msgid "XON/XOFF (Software)"
+msgstr "XON/XOFF (Programmabuorit)"
+
+#: newprinter.py:359
+msgid "RTS/CTS (Hardware)"
+msgstr "RTS/CTS (Hardware)"
+
+#: newprinter.py:360
+msgid "DTR/DSR (Hardware)"
+msgstr "DTR/DSR (Hardware)"
+
+#: newprinter.py:378 printerproperties.py:235
+msgid "Members of this class"
+msgstr "Dán luohká lahtut"
+
+#: newprinter.py:380 printerproperties.py:236
+msgid "Others"
+msgstr "Earát"
+
+#: newprinter.py:381
+msgid "Devices"
+msgstr "Ovttadagat"
+
+#: newprinter.py:382
+msgid "Connections"
+msgstr "Oktavuođat"
+
+#: newprinter.py:383
+msgid "Makes"
+msgstr "Ráhkadeaddjit"
+
+#: newprinter.py:384
+msgid "Models"
+msgstr "Modellat"
+
+#: newprinter.py:385
+msgid "Drivers"
+msgstr "Vuogádávddat"
+
+#: newprinter.py:386 ui/NewPrinterWindow.ui:3260
+msgid "Downloadable Drivers"
+msgstr "Viežžanvuogádávddat"
+
+#: newprinter.py:465
+msgid "Browsing requires pysmbc module"
+msgstr "Čohkket dáistá pysmbc modula"
+
+#. SMB list columns
+#: newprinter.py:470
+msgid "Share"
+msgstr "Juohttá"
+
+#: newprinter.py:476
+msgid "Comment"
+msgstr "Kommenta"
+
+#: newprinter.py:491
+msgid ""
+"PostScript Printer Description files (*.ppd, *.PPD, *.ppd.gz, *.PPD.gz, "
+"*.PPD.GZ)"
+msgstr ""
+"PostScript Printer Description fiillat (*.ppd, *.PPD, *.ppd.gz, *.PPD.gz, "
+"*.PPD.GZ)"
+
+#: newprinter.py:500
+msgid "All files (*)"
+msgstr "Buot fiillat (*)"
+
+#: newprinter.py:685
+msgid "New Class"
+msgstr "Ođđa luohkka"
+
+#: newprinter.py:694 newprinter.py:711 ui/NewPrinterWindow.ui:7
+msgid "New Printer"
+msgstr "Ođđa printer"
+
+#: newprinter.py:703
+msgid "Change Device URI"
+msgstr "Molsso ovttadaga URI"
+
+#: newprinter.py:722
+msgid "Download Printer Driver"
+msgstr "Viežža printer-vuogádávdda"
+
+#: newprinter.py:731
+msgid "Change Driver"
+msgstr "Molsso vuogádávdda"
+
+#: newprinter.py:740 newprinter.py:2307 newprinter.py:2312
+msgid "fetching device list"
+msgstr "vižžojuvvo ovttadagalistu"
+
+#: newprinter.py:935
+#, python-format
+msgid "Installing driver %s"
+msgstr "Ođđasmas vuogádávdda %s"
+
+#: newprinter.py:942
+msgid "Installing ..."
+msgstr "Ođđasmas ..."
+
+#: newprinter.py:1669 newprinter.py:3406 newprinter.py:3634 ppdsloader.py:86
+msgid "Searching"
+msgstr "Ohcalmas"
+
+#: newprinter.py:1679 ppdsloader.py:93
+msgid "Searching for drivers"
+msgstr "Ohcalmas vuogádávddaid"
+
+#. device-info
+#. PhysicalDevice obj
+#. Separator?
+#: newprinter.py:2222
+msgid "Enter URI"
+msgstr "Čáli URI"
+
+#: newprinter.py:2227
+msgid "Network Printer"
+msgstr "Fierbeprinter"
+
+#: newprinter.py:2231
+msgid "Find Network Printer"
+msgstr "Gávdna fierbeprintera"
+
+#: newprinter.py:2238 newprinter.py:3078 ppdippstr.py:371
+msgid "Windows Printer via SAMBA"
+msgstr "Windows-printer SAMBA bokte"
+
+#: newprinter.py:2270
+msgid "Allow all incoming IPP Browse packets"
+msgstr "Lohke buot sisaš addi IPP čohkke-páhkkaid"
+
+#: newprinter.py:2275
+msgid "Allow all incoming mDNS traffic"
+msgstr "Lohke buot sisaš addi mDNS liikema"
+
+#: newprinter.py:2285 newprinter.py:2288 newprinter.py:2773 newprinter.py:2779
+#: serversettings.py:566 serversettings.py:571
+msgid "Adjust Firewall"
+msgstr "Heive boazosuodji"
+
+#: newprinter.py:2287 newprinter.py:2778
+msgid "Do It Later"
+msgstr "Daga maŋŋil"
+
+#: newprinter.py:2418 newprinter.py:3968
+msgid " (Current)"
+msgstr " (Dálá)"
+
+#: newprinter.py:2518
+msgid "Scanning..."
+msgstr "Skánnen..."
+
+#: newprinter.py:2574
+msgid "No Print Shares"
+msgstr "Eai bajilčállinjuohkumat"
+
+#: newprinter.py:2575
+msgid ""
+"There were no print shares found.  Please check that the Samba service is "
+"marked as trusted in your firewall configuration."
+msgstr ""
+"Bajilčállinjuohkumat eai gávdnon. Dárkkis ahte Samba-bálvalus lea "
+"merkejuvvon oskkáldussan boazosuji heivehusas."
+
+#: newprinter.py:2716
+#, python-format
+msgid "Verification requires the %s module"
+msgstr "Dárkiluhttin dáistá %s modula"
+
+#: newprinter.py:2775
+msgid "Allow all incoming SMB/CIFS browse packets"
+msgstr "Lohke buot sisaš addi SMB/CIFS čohkke-páhkkaid"
+
+#: newprinter.py:2896
+msgid "Print Share Verified"
+msgstr "Bajilčállinjuohkumat dárkilduvvon"
+
+#: newprinter.py:2897
+msgid "This print share is accessible."
+msgstr "Dát bajilčállinjuohkumat lea beassanmearri."
+
+#: newprinter.py:2902
+msgid "This print share is not accessible."
+msgstr "Dát bajilčállinjuohkumat ii leat beassanmearri."
+
+#: newprinter.py:2905
+msgid "Print Share Inaccessible"
+msgstr "Bajilčállinjuohkumat ii beassanmearri"
+
+#: newprinter.py:3044
+msgid "Parallel Port"
+msgstr "Parallellaportta"
+
+#: newprinter.py:3046
+msgid "Serial Port"
+msgstr "Serialportta"
+
+#: newprinter.py:3050 newprinter.py:3058 newprinter.py:3203 newprinter.py:3205
+#: newprinter.py:3252 system-config-printer.py:960
+msgid "Fax"
+msgstr "Faksa"
+
+#: newprinter.py:3050 newprinter.py:3052 newprinter.py:3252
+msgid "USB"
+msgstr "USB"
+
+#: newprinter.py:3054
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: newprinter.py:3056 newprinter.py:3059
+msgid "HP Linux Imaging and Printing (HPLIP)"
+msgstr "HP Linux Imaging and Printing (HPLIP)"
+
+#: newprinter.py:3061
+msgid "Hardware Abstraction Layer (HAL)"
+msgstr "Hardware Abstraction Layer (HAL)"
+
+#: newprinter.py:3063 ppdippstr.py:368
+msgid "AppSocket/HP JetDirect"
+msgstr "AppSocket/HP JetDirect"
+
+#: newprinter.py:3072
+#, python-format
+msgid "LPD/LPR queue '%s'"
+msgstr "LPD/LPR vuoru '%s'"
+
+#: newprinter.py:3075
+msgid "LPD/LPR queue"
+msgstr "LPD/LPR vuoru"
+
+#: newprinter.py:3094 newprinter.py:3097
+msgid "IPP"
+msgstr "IPP"
+
+#: newprinter.py:3099
+msgid "HTTP"
+msgstr "HTTP"
+
+#: newprinter.py:3107 newprinter.py:3276
+msgid "Remote CUPS printer via DNS-SD"
+msgstr "Gáiddus CUPS-printer DNS-SD bokte"
+
+#: newprinter.py:3119 newprinter.py:3286
+#, python-format
+msgid "%s network printer via DNS-SD"
+msgstr "%s fierbeprinter DNS-SD bokte"
+
+#: newprinter.py:3123 newprinter.py:3288
+msgid "Network printer via DNS-SD"
+msgstr "Fierbeprinter DNS-SD bokte"
+
+#: newprinter.py:3248
+msgid "A printer connected to the parallel port."
+msgstr "Printer mii lea oktavuođas parallellaporttain."
+
+#: newprinter.py:3253
+msgid ""
+"A fax machine or the fax function of a multi-function device connected to a "
+"USB port."
+msgstr ""
+"Faksamášin dahje faksa doaibma máŋggadoaimma ovttadagas mii lea oktavuođas "
+"USB-porttain."
+
+#: newprinter.py:3257
+msgid "A printer connected to a USB port."
+msgstr "Printer mii lea oktavuođas USB-porttain."
+
+#: newprinter.py:3259
+msgid "A printer connected via Bluetooth."
+msgstr "Printer mii lea oktavuođas Bluetooth bokte."
+
+#: newprinter.py:3261
+msgid ""
+"HPLIP software driving a printer, or the printer function of a multi-"
+"function device."
+msgstr ""
+"HPLIP-programmabuvttit mii stivret printera, dahje printer-doaimma "
+"máŋggadoaimma ovttadagas."
+
+#: newprinter.py:3264
+msgid ""
+"HPLIP software driving a fax machine, or the fax function of a multi-"
+"function device."
+msgstr ""
+"HPLIP-programmabuvttit mii stivret faksamášina, dahje faksa-doaimma "
+"máŋggadoaimma ovttadagas."
+
+#: newprinter.py:3267
+msgid "Local printer detected by the Hardware Abstraction Layer (HAL)."
+msgstr ""
+"Báikkálaš printer mii lea gávdnon Hardware Abstraction Layer (HAL) bokte."
+
+#: newprinter.py:3407
+msgid "Searching for printers"
+msgstr "Ohcalmas printeriid"
+
+#: newprinter.py:3513 ui/NewPrinterWindow.ui:1359
+msgid "No printer was found at that address."
+msgstr "Printer ii gávdnon dan čujuhusas."
+
+#: newprinter.py:3669
+msgid "-- Select from search results --"
+msgstr "-- Vállje oza bohtosiin --"
+
+#: newprinter.py:3671
+msgid "-- No matches found --"
+msgstr "-- Ii gávdnon meattáhus --"
+
+#: newprinter.py:3783 ui/NewPrinterWindow.ui:2577
+msgid "Local Driver"
+msgstr "Báikkálaš vuogádávda"
+
+#: newprinter.py:3816 newprinter.py:3879 newprinter.py:3977
+msgid " (recommended)"
+msgstr " (suopmelaš)"
+
+#: newprinter.py:4009
+msgid "This PPD is generated by foomatic."
+msgstr "Dát PPD lea ráhkaduvvon foomatic bokte."
+
+#: newprinter.py:4057
+msgid "OpenPrinting"
+msgstr "OpenPrinting"
+
+#: newprinter.py:4068
+msgid "Distributable"
+msgstr "Juhkkojuvvon"
+
+#: newprinter.py:4112
+msgid ", "
+msgstr ", "
+
+#: newprinter.py:4117
+#, python-format
+msgid ""
+"\n"
+"(%s)"
+msgstr ""
+"\n"
+"(%s)"
+
+#: newprinter.py:4122
+msgid "No support contacts known"
+msgstr "Eai dovddus doarjjaruhttejuvvot"
+
+#: newprinter.py:4126 newprinter.py:4139
+msgid "Not specified."
+msgstr "Ii definerejuvvon."
+
+#. Foomatic database problem of some sort.
+#: newprinter.py:4184
+msgid "Database error"
+msgstr "Diehtovuorká meattáhus"
+
+#: newprinter.py:4185
+#, python-format
+msgid "The '%s' driver cannot be used with printer '%s %s'."
+msgstr "Vuogádávdda '%s' ii sáhte geavahit printeriin '%s %s'."
+
+#. This printer references some XML that is not
+#. installed by default.  Point the user at the
+#. package they need to install.
+#: newprinter.py:4195
+#, python-format
+msgid ""
+"You will need to install the '%s' package in order to use this driver."
+msgstr ""
+"Don dárbbašat ođđasmas ' %s ' čoakkáldaga vai sáhtát geavahit dán "
+"vuogádávdda."
+
+#. This error came from trying to open the PPD file.
+#: newprinter.py:4202
+msgid "PPD error"
+msgstr "PPD-meattáhus"
+
+#: newprinter.py:4204
+msgid "Failed to read PPD file.  Possible reason follows:"
+msgstr "II lihkostuvvan lohkat PPD-fiilla. Vejolaš sivas lea:"
+
+#. Failed to get PPD downloaded from OpenPrinting XXX
+#: newprinter.py:4222
+msgid "Downloadable drivers"
+msgstr "Viežžanvuogádávddat"
+
+#: newprinter.py:4223
+msgid "Failed to download PPD."
+msgstr "II lihkostuvvan viežžat PPD."
+
+#: newprinter.py:4231
+msgid "fetching PPD"
+msgstr "vižžojuvvo PPD"
+
+#: newprinter.py:4260 newprinter.py:4296
+msgid "No Installable Options"
+msgstr "Eai ođđasmasmuvvon mohtorat"
+
+#: newprinter.py:4360
+#, python-format
+msgid "adding printer %s"
+msgstr "lasiha printera %s"
+
+#: newprinter.py:4389 newprinter.py:4401 newprinter.py:4419
+#: printerproperties.py:996 system-config-printer.py:1763
+#: system-config-printer.py:1793
+#, python-format
+msgid "modifying printer %s"
+msgstr "heiveha printera %s"
+
+#: optionwidgets.py:131
+msgid "Conflicts with:"
+msgstr "Konfliktá doalmmain:"
+
+#: ppdippstr.py:49
+msgid "Abort job"
+msgstr "Gaskkalduhte barggu"
+
+#: ppdippstr.py:50
+msgid "Retry current job"
+msgstr "Geahččal ođđasit dálá barggu"
+
+#: ppdippstr.py:51
+msgid "Retry job"
+msgstr "Geahččal ođđasit barggu"
+
+#: ppdippstr.py:52
+msgid "Stop printer"
+msgstr "Bisse printera"
+
+#: ppdippstr.py:58
+msgid "Default behavior"
+msgstr "Standárda doaimma"
+
+#: ppdippstr.py:59
+msgid "Authenticated"
+msgstr "Dárkilduvvon"
+
+#: ppdippstr.py:66
+msgid "Classified"
+msgstr "Luohkkáduvvon"
+
+#: ppdippstr.py:67
+msgid "Confidential"
+msgstr "Luoitámeahttun"
+
+#: ppdippstr.py:68
+msgid "Secret"
+msgstr "Čáskkis"
+
+#: ppdippstr.py:69
+msgid "Standard"
+msgstr "Standárda"
+
+#: ppdippstr.py:70
+msgid "Top secret"
+msgstr "Váldočáskkis"
+
+#: ppdippstr.py:71
+msgid "Unclassified"
+msgstr "Luohkkámeahttun"
+
+#: ppdippstr.py:77
+msgid "No hold"
+msgstr "Ii doalla"
+
+#: ppdippstr.py:78
+msgid "Indefinite"
+msgstr "Áiggi haga"
+
+#: ppdippstr.py:79
+msgid "Daytime"
+msgstr "Beaivvái"
+
+#: ppdippstr.py:80
+msgid "Evening"
+msgstr "Eahketii"
+
+#: ppdippstr.py:81
+msgid "Night"
+msgstr "Idjái"
+
+#: ppdippstr.py:82
+msgid "Second shift"
+msgstr "Nuppi skifta"
+
+#: ppdippstr.py:83
+msgid "Third shift"
+msgstr "Goalmmát skifta"
+
+#: ppdippstr.py:84
+msgid "Weekend"
+msgstr "Vahkkoloahppái"
+
+#: ppdippstr.py:94
+msgid "General"
+msgstr "Ovdalaš"
+
+#. HP and foo2zjs
+#: ppdippstr.py:97
+msgid "Print Quality"
+msgstr "Bajilčállinkvalitehta"
+
+#: ppdippstr.py:98
+msgid "Automatic"
+msgstr "Automahtalaš"
+
+#: ppdippstr.py:100
+msgid "Printing Quality"
+msgstr "Bajilčállinkvalitehta"
+
+#: ppdippstr.py:101 printerproperties.py:324
+msgid "Draft"
+msgstr "Drafta"
+
+#: ppdippstr.py:102 printerproperties.py:320 printerproperties.py:325
+msgid "Normal"
+msgstr "Normála"
+
+#: ppdippstr.py:103
+msgid "Normal Color"
+msgstr "Normála ivdni"
+
+#: ppdippstr.py:104
+msgid "Normal Grayscale"
+msgstr "Normála ránes ivdni"
+
+#: ppdippstr.py:105
+msgid "Draft Color"
+msgstr "Drafta ivdni"
+
+#: ppdippstr.py:106
+msgid "Draft Grayscale"
+msgstr "Drafta ránes ivdni"
+
+#: ppdippstr.py:107
+msgid "Best"
+msgstr "Buoremus"
+
+#: ppdippstr.py:108
+msgid "High-Resolution Photo"
+msgstr "Alit resoluvšuvnna govva"
+
+#: ppdippstr.py:109
+msgid "Fast Draft"
+msgstr "Johtil drafta"
+
+#: ppdippstr.py:111
+msgid "Installed Cartridges"
+msgstr "Ođđasmasmuvvon kasettat"
+
+#: ppdippstr.py:112 ppdippstr.py:113
+msgid "Fast Only"
+msgstr "Dušše johtil"
+
+#: ppdippstr.py:114
+msgid "Photo Only"
+msgstr "Dušše govva"
+
+#: ppdippstr.py:115
+msgid "Black and TriColor"
+msgstr "Čáhppes ja golbmaivdni"
+
+#: ppdippstr.py:116
+msgid "Photo and TriColor"
+msgstr "Govva ja golbmaivdni"
+
+#: ppdippstr.py:118
+msgid "Resolution"
+msgstr "Resoluvšuvdna"
+
+#: ppdippstr.py:120
+msgid "Color Mode"
+msgstr "Ivdnimode"
+
+#: ppdippstr.py:121 ppdippstr.py:239
+msgid "High Quality Grayscale"
+msgstr "Alit kvalitehta ránes ivdni"
+
+#: ppdippstr.py:122
+msgid "Black Only Grayscale"
+msgstr "Dušše čáhppes ránes ivdni"
+
+#: ppdippstr.py:124
+msgid "Quality"
+msgstr "Kvalitehta"
+
+#: ppdippstr.py:125
+msgid "High Resolution "
+msgstr "Alit resoluvšuvdna "
+
+#: ppdippstr.py:126
+msgid "Paper source"
+msgstr "Bábirgáldu"
+
+#: ppdippstr.py:127
+msgid "Auto Source"
+msgstr "Automahtalaš gáldu"
+
+#: ppdippstr.py:128
+msgid "Manual Feed"
+msgstr "Čađahahtti manuálalaččat"
+
+#: ppdippstr.py:129
+msgid "Middle Tray"
+msgstr "Gaskkaskas fatnasa"
+
+#: ppdippstr.py:130
+msgid "Upper or Only One InputSlot"
+msgstr "Badjelis dahje dušše okta sisabivttis"
+
+#: ppdippstr.py:131
+msgid "Multi-purpose Tray"
+msgstr "Máŋggabargofatnasa"
+
+#: ppdippstr.py:132
+msgid "Drawer 1 "
+msgstr "Láse 1 "
+
+#: ppdippstr.py:133
+msgid "Drawer 2 "
+msgstr "Láse 2 "
+
+#: ppdippstr.py:134
+msgid "Tray 1"
+msgstr "Fatnasa 1"
+
+#: ppdippstr.py:135
+msgid "Auto Select"
+msgstr "Automahtalaš válljen"
+
+#: ppdippstr.py:137
+msgid "Media Type"
+msgstr "Mediašládja"
+
+#: ppdippstr.py:138
+msgid "Bond"
+msgstr "Bonda"
+
+#: ppdippstr.py:139
+msgid "Color"
+msgstr "Ivdni"
+
+#: ppdippstr.py:140
+msgid "Envelope"
+msgstr "Gova"
+
+#: ppdippstr.py:141
+msgid "Labels"
+msgstr "Merkejuvvot"
+
+#: ppdippstr.py:142
+msgid "Standard Paper"
+msgstr "Standárda bábir"
+
+#: ppdippstr.py:143
+msgid "Heavy"
+msgstr "Lossat"
+
+#: ppdippstr.py:144
+msgid "Light"
+msgstr "Lahki"
+
+#: ppdippstr.py:145
+msgid "Recycled"
+msgstr "Ođđasit geavahuvvon"
+
+#: ppdippstr.py:146
+msgid "Transparency"
+msgstr "Čielgas"
+
+#: ppdippstr.py:147
+msgid "Plain Paper"
+msgstr "Álgobábir"
+
+#: ppdippstr.py:148
+msgid "Plain"
+msgstr "Álgobábir"
+
+#: ppdippstr.py:149
+msgid "Photo Paper"
+msgstr "Govvabábir"
+
+#: ppdippstr.py:150
+msgid "Transparency Film"
+msgstr "Čielgashámi"
+
+#: ppdippstr.py:151
+msgid "CD or DVD Media"
+msgstr "CD dahje DVD media"
+
+#: ppdippstr.py:152
+msgid "Print Density"
+msgstr "Bajilčállinseaguhus"
+
+#: ppdippstr.py:153
+msgid "Extra Light (1)"
+msgstr "Earenoamáš lahki (1)"
+
+#: ppdippstr.py:154
+msgid "Light (2)"
+msgstr "Lahki (2)"
+
+#: ppdippstr.py:155
+msgid "Medium (3)"
+msgstr "Gaskamearri (3)"
+
+#: ppdippstr.py:156
+msgid "Dark (4)"
+msgstr "Seavdnjat (4)"
+
+#: ppdippstr.py:157
+msgid "Extra Dark (5)"
+msgstr "Earenoamáš seavdnjat (5)"
+
+#: ppdippstr.py:158
+msgid "Duplex Printing"
+msgstr "Duplex bajilčállin"
+
+#: ppdippstr.py:159
+msgid "Copies"
+msgstr "Kopijat"
+
+#: ppdippstr.py:161
+msgid "Adjustment"
+msgstr "Heivehus"
+
+#: ppdippstr.py:162
+msgid "Halftone Algorithm"
+msgstr "Halftone algoritbma"
+
+#: ppdippstr.py:165
+msgid "Miscellaneous"
+msgstr "Eará"
+
+#: ppdippstr.py:166
+msgid "N-up Orientation"
+msgstr "N-up orientašuvdna"
+
+#: ppdippstr.py:167
+msgid "N-up Printing"
+msgstr "N-up bajilčállin"
+
+#: ppdippstr.py:168
+msgid "Landscape"
+msgstr "Landscape"
+
+#: ppdippstr.py:169
+msgid "Seascape"
+msgstr "Seascape"
+
+#: ppdippstr.py:170
+msgid "Media Size"
+msgstr "Media sturrodat"
+
+#: ppdippstr.py:171
+msgid "Output Mode"
+msgstr "Olggosmode"
+
+#: ppdippstr.py:172
+msgid "Grayscale"
+msgstr "Ránes ivdni"
+
+#. Brother
+#: ppdippstr.py:175
+msgid "Toner save mode"
+msgstr "Toner seasto mode"
+
+#: ppdippstr.py:176
+msgid "Tray1"
+msgstr "Fatnasa1"
+
+#: ppdippstr.py:177
+msgid "Tray2"
+msgstr "Fatnasa2"
+
+#: ppdippstr.py:178
+msgid "Tray3"
+msgstr "Fatnasa3"
+
+#: ppdippstr.py:179
+msgid "Two-Sided"
+msgstr "Guovttebealde"
+
+#: ppdippstr.py:180 system-config-printer.appdata.xml.in:6
+msgid "Print Settings"
+msgstr "Bajilčállinheivehusat"
+
+#: ppdippstr.py:181
+msgid "Print Settings (Advanced)"
+msgstr "Bajilčállinheivehusat (Veaahkkin)"
+
+#: ppdippstr.py:182
+msgid "Color Settings"
+msgstr "Ivdninheivehusat"
+
+#: ppdippstr.py:183
+msgid "Color Settings (Advanced)"
+msgstr "Ivdninheivehusat (Veaahkkin)"
+
+#: ppdippstr.py:184
+msgid "Brightness"
+msgstr "Čielggasvuohta"
+
+#: ppdippstr.py:185
+msgid "Contrast"
+msgstr "Kontrasta"
+
+#: ppdippstr.py:186
+msgid "Red"
+msgstr "Ruoksat"
+
+#: ppdippstr.py:187
+msgid "Green"
+msgstr "Ruoná"
+
+#: ppdippstr.py:188
+msgid "Blue"
+msgstr "Alit"
+
+#. Epson xp serie
+#: ppdippstr.py:191
+msgid "_Media Size"
+msgstr "_Media sturrodat"
+
+#: ppdippstr.py:192
+msgid "_Grayscale"
+msgstr "_Ránes ivdni"
+
+#: ppdippstr.py:193
+msgid "_Brightness"
+msgstr "_Čielggasvuohta"
+
+#: ppdippstr.py:194
+msgid "_Contrast"
+msgstr "_Kontrasta"
+
+#: ppdippstr.py:195
+msgid "_Saturation"
+msgstr "_Saturašuvdna"
+
+#: ppdippstr.py:196
+msgid "On"
+msgstr "Doaimmas"
+
+#. Gutenprint
+#: ppdippstr.py:199
+msgid "2-Sided Printing"
+msgstr "2-bealde bajilčállin"
+
+#: ppdippstr.py:200
+msgid "Shrink Page If Necessary to Fit Borders"
+msgstr "Čohkke siiddu jus dárbbašuvvo vástit rájáid"
+
+#: ppdippstr.py:201
+msgid "Shrink (print the whole page)"
+msgstr "Čohkke (bajilčále olles siiddu)"
+
+#: ppdippstr.py:202
+msgid "Crop (preserve dimensions)"
+msgstr "Skáre (seastá sturrodaga)"
+
+#: ppdippstr.py:203
+msgid "Expand (use maximum page area)"
+msgstr "Vidgge (geavah stuorámus siiddoguovlosa)"
+
+#: ppdippstr.py:204
+msgid "Borderless"
+msgstr "Rájahehtta"
+
+#: ppdippstr.py:205 troubleshoot/PrintTestPage.py:121
+msgid "No"
+msgstr "Ii"
+
+#: ppdippstr.py:206 troubleshoot/PrintTestPage.py:120
+msgid "Yes"
+msgstr "Juo"
+
+#: ppdippstr.py:207
+msgid "Output Control Common"
+msgstr "Olggosdoaimma vuoiggalaš"
+
+#: ppdippstr.py:208
+msgid "Color Correction"
+msgstr "Ivdnináŋggirašuvdna"
+
+#: ppdippstr.py:209
+msgid "Brightness Fine Adjustment"
+msgstr "Čielggasvuođa buorre heivehus"
+
+#: ppdippstr.py:210
+msgid "Contrast Fine Adjustment"
+msgstr "Kontrasta buorre heivehus"
+
+#: ppdippstr.py:211
+msgid "Saturation Fine Adjustment"
+msgstr "Saturašuvnna buorre heivehus"
+
+#: ppdippstr.py:212
+msgid "Image Type"
+msgstr "Govvašládja"
+
+#. Foomatic
+#: ppdippstr.py:214
+msgid "Bidirectional printing"
+msgstr "Guovttesuorgat bajilčállin"
+
+#. Options
+#: ppdippstr.py:216 printerproperties.py:957
+msgid "Installable Options"
+msgstr "Ođđasmasmuvvon mohtorat"
+
+#: ppdippstr.py:217
+msgid "Duplexer Installed"
+msgstr "Duplexer ođđasmasmuvvon"
+
+#. Canon
+#: ppdippstr.py:220
+msgid "Color Model"
+msgstr "Ivdninmodella"
+
+#: ppdippstr.py:221
+msgid "Color Precision"
+msgstr "Ivdninárvvasvuohta"
+
+#: ppdippstr.py:222
+msgid "Resolution "
+msgstr "Resoluvšuvdna "
+
+#: ppdippstr.py:223
+msgid "Printer Features Common"
+msgstr "Printer doaimma vuoiggalaš"
+
+#: ppdippstr.py:224
+msgid "CD Hub Size"
+msgstr "CD hub sturrodat"
+
+#: ppdippstr.py:225
+msgid "Ink Type"
+msgstr "Mustešládja"
+
+#: ppdippstr.py:226
+msgid "Toner Save "
+msgstr "Toner seasto "
+
+#: ppdippstr.py:227
+msgid "ON"
+msgstr "DOA"
+
+#: ppdippstr.py:228
+msgid "Toner Density "
+msgstr "Toner seaguhus "
+
+#: ppdippstr.py:229
+msgid "Media Type "
+msgstr "Mediašládja "
+
+#: ppdippstr.py:230
+msgid "Collate "
+msgstr "Čohkke "
+
+#: ppdippstr.py:231
+msgid "Image Refinement "
+msgstr "Govva nanusmahttin "
+
+#: ppdippstr.py:232
+msgid "Image Refinement"
+msgstr "Govva nanusmahttin"
+
+#: ppdippstr.py:233
+msgid "Halftones "
+msgstr "Halftones "
+
+#: ppdippstr.py:234
+msgid "Duplex"
+msgstr "Duplex"
+
+#: ppdippstr.py:235
+msgid "OFF"
+msgstr "ERET"
+
+#: ppdippstr.py:236
+msgid "ON (Long-edged Binding)"
+msgstr "DOA (Guhkes rája časkin)"
+
+#: ppdippstr.py:237
+msgid "ON (Short-edged Binding)"
+msgstr "DOA (Oanehis rája časkin)"
+
+#: ppdippstr.py:238
+msgid "High Quality"
+msgstr "Alit kvalitehta"
+
+#: ppdippstr.py:240
+msgid "Controlled by 'Print Quality'"
+msgstr "Stivrejuvvon 'Bajilčállinkvalitehta' bokte"
+
+#: ppdippstr.py:241
+msgid "Paper Destination"
+msgstr "Bábirbáiki"
+
+#. Samsung
+#: ppdippstr.py:244
+msgid "Paper Size"
+msgstr "Bábir sturrodat"
+
+#: ppdippstr.py:245
+msgid "Paper Type"
+msgstr "Bábiršládja"
+
+#: ppdippstr.py:246
+msgid "Thin"
+msgstr "Seavdnjat"
+
+#: ppdippstr.py:247
+msgid "Thick"
+msgstr "Gassat"
+
+#: ppdippstr.py:248
+msgid "Thicker"
+msgstr "Gassit"
+
+#: ppdippstr.py:249
+msgid "Edge Enhance"
+msgstr "Rája nanusmahttin"
+
+#: ppdippstr.py:250
+msgid "Skip Blank Pages"
+msgstr "Girdde guoros siiddut"
+
+#: ppdippstr.py:251 ppdippstr.py:339
+msgid "Double-sided Printing"
+msgstr "Guovttebealde bajilčállin"
+
+#: ppdippstr.py:253
+msgid "Reverse Duplex Printing"
+msgstr "Nuppásmuvvon guovttebealde bajilčállin"
+
+#: ppdippstr.py:254 ppdippstr.py:257
+msgid "Long Edge"
+msgstr "Guhkes rája"
+
+#: ppdippstr.py:255 ppdippstr.py:258
+msgid "Short Edge"
+msgstr "Oanehis rája"
+
+#: ppdippstr.py:256
+msgid "Two-sided"
+msgstr "Guovttebealde"
+
+#: ppdippstr.py:259
+msgid "Toner Save"
+msgstr "Toner seasto"
+
+#. Ricoh
+#: ppdippstr.py:262
+msgid "Finisher"
+msgstr "Finisher"
+
+#: ppdippstr.py:263
+msgid "Option Tray"
+msgstr "Mohtorfatnasa"
+
+#: ppdippstr.py:264
+msgid "External Tray"
+msgstr "Olggos fatnasa"
+
+#: ppdippstr.py:265
+msgid "Internal Tray 1"
+msgstr "Sis fatnasa 1"
+
+#: ppdippstr.py:266
+msgid "Internal Tray 2"
+msgstr "Sis fatnasa 2"
+
+#: ppdippstr.py:267
+msgid "Internal Shift Tray"
+msgstr "Sis skifta fatnasa"
+
+#: ppdippstr.py:268
+msgid "Not Installed"
+msgstr "Ii ođđasmasmuvvon"
+
+#: ppdippstr.py:269
+msgid "Installed"
+msgstr "Ođđasmasmuvvon"
+
+#: ppdippstr.py:270
+msgid "PageSize"
+msgstr "Siiddosturrodat"
+
+#: ppdippstr.py:271
+msgid "InputSlot"
+msgstr "Sisabivttis"
+
+#: ppdippstr.py:272
+msgid "Tray 2"
+msgstr "Fatnasa 2"
+
+#: ppdippstr.py:273
+msgid "Tray 3"
+msgstr "Fatnasa 3"
+
+#: ppdippstr.py:274
+msgid "Tray 4"
+msgstr "Fatnasa 4"
+
+#: ppdippstr.py:275
+msgid "Bypass Tray"
+msgstr "Bypass fatnasa"
+
+#: ppdippstr.py:276
+msgid "Collate"
+msgstr "Čohkke"
+
+#: ppdippstr.py:277
+msgid "Destination"
+msgstr "Báiki"
+
+#: ppdippstr.py:278 printerproperties.py:282
+msgid "Staple"
+msgstr "Stáple"
+
+#: ppdippstr.py:279 printerproperties.py:283
+msgid "Punch"
+msgstr "Punch"
+
+#: ppdippstr.py:280
+msgid "Toner Saving"
+msgstr "Toner seasto"
+
+#: ppdippstr.py:281
+msgid "Gradation"
+msgstr "Gradašuvdna"
+
+#: ppdippstr.py:282
+msgid "Fast"
+msgstr "Johtil"
+
+#. HPIJS options
+#: ppdippstr.py:285
+msgid "Printout mode"
+msgstr "Bajilčállinmode"
+
+#: ppdippstr.py:287
+msgid "Draft (auto-detect-paper type)"
+msgstr "Drafta (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:289
+msgid "Draft (Color cartridge)"
+msgstr "Drafta (Ivdnikaseta)"
+
+#: ppdippstr.py:291
+msgid "Draft grayscale (Black cartridge)"
+msgstr "Drafta ránes ivdni (Čáhppeskaseta)"
+
+#: ppdippstr.py:293
+msgid "Draft grayscale (auto-detect-paper type)"
+msgstr "Drafta ránes ivdni (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:295
+msgid "Normal (Color cartridge)"
+msgstr "Normála (Ivdnikaseta)"
+
+#: ppdippstr.py:297
+msgid "Normal grayscale (Black cartridge)"
+msgstr "Normála ránes ivdni (Čáhppeskaseta)"
+
+#: ppdippstr.py:299
+msgid "Normal (auto-detect-paper type)"
+msgstr "Normála (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:301
+msgid "Normal grayscale (auto-detect-paper type)"
+msgstr "Normála ránes ivdni (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:303
+msgid "High quality (auto-detect-paper type)"
+msgstr "Alit kvalitehta (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:305
+msgid "High quality grayscale (auto-detect-paper type)"
+msgstr "Alit kvalitehta ránes ivdni (automahtalaš bábiršládja gávdnan)"
+
+#: ppdippstr.py:307
+msgid "High quality (Color cartridge)"
+msgstr "Alit kvalitehta (Ivdnikaseta)"
+
+#: ppdippstr.py:309
+msgid "High quality grayscale (Black cartridge)"
+msgstr "Alit kvalitehta ránes ivdni (Čáhppeskaseta)"
+
+#: ppdippstr.py:310
+msgid "Photo (on photo paper)"
+msgstr "Govva (govvabábiris)"
+
+#: ppdippstr.py:311
+msgid "Photo (Color cartridge, on photo paper)"
+msgstr "Govva (Ivdnikaseta, govvabábiris)"
+
+#: ppdippstr.py:312
+msgid "Best quality (color on photo paper)"
+msgstr "Buoremus kvalitehta (ivdni govvabábiris)"
+
+#: ppdippstr.py:313
+msgid "Normal quality (color on photo paper)"
+msgstr "Normála kvalitehta (ivdni govvabábiris)"
+
+#: ppdippstr.py:315
+msgid "Media source"
+msgstr "Media gáldu"
+
+#: ppdippstr.py:316
+msgid "Printer Default"
+msgstr "Printer standárda"
+
+#: ppdippstr.py:317
+msgid "Photo tray"
+msgstr "Govvafatnasa"
+
+#: ppdippstr.py:318
+msgid "Upper tray"
+msgstr "Badjelis fatnasa"
+
+#: ppdippstr.py:319
+msgid "Lower tray"
+msgstr "Vuolelis fatnasa"
+
+#: ppdippstr.py:320
+msgid "CD or DVD tray"
+msgstr "CD dahje DVD fatnasa"
+
+#: ppdippstr.py:321
+msgid "Envelope feeder"
+msgstr "Govagievkka"
+
+#: ppdippstr.py:322
+msgid "Large capacity tray"
+msgstr "Stuorra kapasitehta fatnasa"
+
+#: ppdippstr.py:323
+msgid "Manual feeder"
+msgstr "Manuála gievkka"
+
+#: ppdippstr.py:324
+msgid "Multi-purpose tray "
+msgstr "Máŋggabargofatnasa "
+
+#: ppdippstr.py:325
+msgid "Multipurpose tray"
+msgstr "Máŋggabargofatnasa"
+
+#: ppdippstr.py:327
+msgid "Page size"
+msgstr "Siiddosturrodat"
+
+#: ppdippstr.py:328
+msgid "Custom"
+msgstr "Ságaš"
+
+#: ppdippstr.py:329
+msgid "Letter"
+msgstr "Letter"
+
+#: ppdippstr.py:330
+msgid "Photo or 4x6 inch index card"
+msgstr "Govva dahje 4x6 inch index kártta"
+
+#: ppdippstr.py:331
+msgid "Photo or 5x7 inch index card"
+msgstr "Govva dahje 5x7 inch index kártta"
+
+#: ppdippstr.py:332
+msgid "Photo with tear-off tab"
+msgstr "Govva tear-off tab:ain"
+
+#: ppdippstr.py:333
+msgid "3x5 inch index card"
+msgstr "3x5 inch index kártta"
+
+#: ppdippstr.py:334
+msgid "5x8 inch index card"
+msgstr "5x8 inch index kártta"
+
+#: ppdippstr.py:335
+msgid "A6 with tear-off tab"
+msgstr "A6 tear-off tab:ain"
+
+#: ppdippstr.py:336
+msgid "CD or DVD 80mm"
+msgstr "CD dahje DVD 80mm"
+
+#: ppdippstr.py:337
+msgid "CD or DVD 120mm"
+msgstr "CD dahje DVD 120mm"
+
+#: ppdippstr.py:340
+msgid "Long edge (standard)"
+msgstr "Guhkes rája (standárda)"
+
+#: ppdippstr.py:341
+msgid "Short edge (flip)"
+msgstr "Oanehis rája (flip)"
+
+#: ppdippstr.py:342
+msgid "Off"
+msgstr "Eret"
+
+#: ppdippstr.py:344
+msgid "Resolution, quality, ink type, media type"
+msgstr "Resoluvšuvdna, kvalitehta, mustešládja, mediašládja"
+
+#: ppdippstr.py:345
+msgid "Controlled by 'Printout mode'"
+msgstr "Stivrejuvvon 'Bajilčállinmode' bokte"
+
+#: ppdippstr.py:346
+msgid "300 dpi, Color, Color Cartr."
+msgstr "300 dpi, ivdni, ivdnikaseta"
+
+#: ppdippstr.py:347
+msgid "300 dpi, color, black + color cartridge"
+msgstr "300 dpi, ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:348
+msgid "300 dpi, Draft, Color, Color Cartr."
+msgstr "300 dpi, drafta, ivdni, ivdnikaseta"
+
+#: ppdippstr.py:349
+msgid "300 dpi, draft, color, black + color cartridge"
+msgstr "300 dpi, drafta, ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:350
+msgid "300 dpi, Draft, Grayscale, Black Cartr."
+msgstr "300 dpi, drafta, ránes ivdni, čáhppeskaseta"
+
+#: ppdippstr.py:351
+msgid "300 dpi, Grayscale, Black Cartr."
+msgstr "300 dpi, ránes ivdni, čáhppeskaseta"
+
+#: ppdippstr.py:352
+msgid "300 dpi, draft, grayscale, black + color cartridge"
+msgstr "300 dpi, drafta, ránes ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:353
+msgid "300 dpi, grayscale, black + color cartridge"
+msgstr "300 dpi, ránes ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:354
+msgid "600 dpi, color, black + color cartridge"
+msgstr "600 dpi, ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:355
+msgid "600 dpi, grayscale, black + color cartridge"
+msgstr "600 dpi, ránes ivdni, čáhppes + ivdnikaseta"
+
+#: ppdippstr.py:356
+msgid "600 dpi, photo, black + color cartridge, photo paper"
+msgstr "600 dpi, govva, čáhppes + ivdnikaseta, govvabábir"
+
+#: ppdippstr.py:357
+msgid "600 dpi, color, black + color cartridge, photo paper, normal"
+msgstr "600 dpi, ivdni, čáhppes + ivdnikaseta, govvabábir, normála"
+
+#: ppdippstr.py:358
+msgid "1200 dpi, photo, black + color cartridge, photo paper"
+msgstr "1200 dpi, govva, čáhppes + ivdnikaseta, govvabábir"
+
+#: ppdippstr.py:364
+msgid "Internet Printing Protocol (ipp)"
+msgstr "Internet Printing Protocol (ipp)"
+
+#: ppdippstr.py:365
+msgid "Internet Printing Protocol (http)"
+msgstr "Internet Printing Protocol (http)"
+
+#: ppdippstr.py:366
+msgid "Internet Printing Protocol (https)"
+msgstr "Internet Printing Protocol (https)"
+
+#: ppdippstr.py:367
+msgid "LPD/LPR Host or Printer"
+msgstr "LPD/LPR doahtti dahje printer"
+
+#: ppdippstr.py:369
+msgid "Serial Port #1"
+msgstr "Serialportta #1"
+
+#: ppdippstr.py:370
+msgid "LPT #1"
+msgstr "LPT #1"
+
+#: ppdsloader.py:159
+msgid "fetching PPDs"
+msgstr "vižžojuvvo PPD"
+
+#: print-applet.desktop.in:2
+msgid "Print Queue Applet"
+msgstr "Bajilčállinvuroapplet"
+
+#: print-applet.desktop.in:3
+msgid "System tray icon for managing print jobs"
+msgstr "System tray -ikona bajilčállinbargguid hálddašeapmái"
+
+#: printerproperties.py:71 system-config-printer.py:172
+msgid "Idle"
+msgstr "Guhkki"
+
+#: printerproperties.py:75 system-config-printer.py:174
+msgid "Busy"
+msgstr "Bisi"
+
+#. Printer state reasons list
+#: printerproperties.py:215
+msgid "Message"
+msgstr "Diehtu"
+
+#: printerproperties.py:237
+msgid "Users"
+msgstr "Geavaheaddjit"
+
+#: printerproperties.py:260
+msgid "Portrait (no rotation)"
+msgstr "Portrait (ii jorrá)"
+
+#: printerproperties.py:261
+msgid "Landscape (90 degrees)"
+msgstr "Landscape (90 gráda)"
+
+#: printerproperties.py:262
+msgid "Reverse landscape (270 degrees)"
+msgstr "Nuppásmuvvon landscape (270 gráda)"
+
+#: printerproperties.py:263
+msgid "Reverse portrait (180 degrees)"
+msgstr "Nuppásmuvvon portrait (180 gráda)"
+
+#: printerproperties.py:269
+msgid "Left to right, top to bottom"
+msgstr "Gurut lusa, bajás vuollái"
+
+#: printerproperties.py:270
+msgid "Left to right, bottom to top"
+msgstr "Gurut lusa, vuollás bajás"
+
+#: printerproperties.py:271
+msgid "Right to left, top to bottom"
+msgstr "Olgeš lusa, bajás vuollái"
+
+#: printerproperties.py:272
+msgid "Right to left, bottom to top"
+msgstr "Olgeš lusa, vuollás bajás"
+
+#: printerproperties.py:273
+msgid "Top to bottom, left to right"
+msgstr "Bajás vuollái, gurut lusa"
+
+#: printerproperties.py:274
+msgid "Top to bottom, right to left"
+msgstr "Bajás vuollái, olgeš lusa"
+
+#: printerproperties.py:275
+msgid "Bottom to top, left to right"
+msgstr "Vuollás bajás, gurut lusa"
+
+#: printerproperties.py:276
+msgid "Bottom to top, right to left"
+msgstr "Vuollás bajás, olgeš lusa"
+
+#: printerproperties.py:284
+msgid "Cover"
+msgstr "Gillii"
+
+#: printerproperties.py:285
+msgid "Bind"
+msgstr "Časkkis"
+
+#: printerproperties.py:286
+msgid "Saddle stitch"
+msgstr "Saddle stitch"
+
+#: printerproperties.py:287
+msgid "Edge stitch"
+msgstr "Rája stitch"
+
+#: printerproperties.py:288
+msgid "Fold"
+msgstr "Goažus"
+
+#: printerproperties.py:289
+msgid "Trim"
+msgstr "Stuorru"
+
+#: printerproperties.py:290
+msgid "Bale"
+msgstr "Bale"
+
+#: printerproperties.py:291
+msgid "Booklet maker"
+msgstr "Girjji ráhkadeaddji"
+
+#: printerproperties.py:292
+msgid "Job offset"
+msgstr "Bargu offset"
+
+#: printerproperties.py:293
+msgid "Staple (top left)"
+msgstr "Stáple (bajás gurut)"
+
+#: printerproperties.py:294
+msgid "Staple (bottom left)"
+msgstr "Stáple (vuollás gurut)"
+
+#: printerproperties.py:295
+msgid "Staple (top right)"
+msgstr "Stáple (bajás olgeš)"
+
+#: printerproperties.py:296
+msgid "Staple (bottom right)"
+msgstr "Stáple (vuollás olgeš)"
+
+#: printerproperties.py:297
+msgid "Edge stitch (left)"
+msgstr "Rája stitch (gurut)"
+
+#: printerproperties.py:298
+msgid "Edge stitch (top)"
+msgstr "Rája stitch (bajás)"
+
+#: printerproperties.py:299
+msgid "Edge stitch (right)"
+msgstr "Rája stitch (olgeš)"
+
+#: printerproperties.py:300
+msgid "Edge stitch (bottom)"
+msgstr "Rája stitch (vuollás)"
+
+#: printerproperties.py:301
+msgid "Staple dual (left)"
+msgstr "Stáple dual (gurut)"
+
+#: printerproperties.py:302
+msgid "Staple dual (top)"
+msgstr "Stáple dual (bajás)"
+
+#: printerproperties.py:303
+msgid "Staple dual (right)"
+msgstr "Stáple dual (olgeš)"
+
+#: printerproperties.py:304
+msgid "Staple dual (bottom)"
+msgstr "Stáple dual (vuollás)"
+
+#: printerproperties.py:305
+msgid "Bind (left)"
+msgstr "Časkkis (gurut)"
+
+#: printerproperties.py:306
+msgid "Bind (top)"
+msgstr "Časkkis (bajás)"
+
+#: printerproperties.py:307
+msgid "Bind (right)"
+msgstr "Časkkis (olgeš)"
+
+#: printerproperties.py:308
+msgid "Bind (bottom)"
+msgstr "Časkkis (vuollás)"
+
+#: printerproperties.py:313
+msgid "One-sided"
+msgstr "Okta bealde"
+
+#: printerproperties.py:314
+msgid "Two-sided (long edge)"
+msgstr "Guovttebealde (guhkes rája)"
+
+#: printerproperties.py:315
+msgid "Two-sided (short edge)"
+msgstr "Guovttebealde (oanehis rája)"
+
+#: printerproperties.py:321
+msgid "Reverse"
+msgstr "Nuppásmuvvon"
+
+#: printerproperties.py:326
+msgid "High"
+msgstr "Alit"
+
+#: printerproperties.py:348
+msgid "Automatic rotation"
+msgstr "Automahtalaš jorrin"
+
+#: printerproperties.py:595
+msgid "CUPS test page"
+msgstr "CUPS geahččalsiidu"
+
+#: printerproperties.py:596
+msgid ""
+"Typically shows whether all jets on a print head are functioning and that "
+"the print feed mechanisms are working properly."
+msgstr ""
+"Dábálaččat čájeha leago buot jettat bajilčállinmohkis doaibmat ja leago "
+"bajilčállin gievkkadoaibma doaibmá bures."
+
+#: printerproperties.py:603
+#, python-format
+msgid "Printer Properties - '%s' on %s"
+msgstr "Printer doaimmahusat - '%s' %s:s"
+
+#. The Conflict button was pressed.
+#: printerproperties.py:613
+msgid ""
+"There are conflicting options.\n"
+"Changes can only be applied after\n"
+"these conflicts are resolved."
+msgstr ""
+"Konfliktalaš mohtorat leat.\n"
+"Molsosat sáhttet geavahuvvot dušše maŋŋel\n"
+"dát konfliktat leat čoavddahuvvon."
+
+#: printerproperties.py:958 ui/PrinterPropertiesDialog.ui:1365
+msgid "Printer Options"
+msgstr "Printer mohtorat"
+
+#: printerproperties.py:994
+#, python-format
+msgid "modifying class %s"
+msgstr "heiveha luohkka %s"
+
+#: printerproperties.py:1012
+msgid "This will delete this class!"
+msgstr "Dát sihkku dán luohkka!"
+
+#: printerproperties.py:1013
+msgid "Proceed anyway?"
+msgstr "Joatkke goittotge?"
+
+#. We can authenticate with the server correctly at this point,
+#. but we have never fetched the server settings to see whether
+#. the server is publishing shared printers.  Fetch the settings
+#. now so that we can update the "not published" label if necessary.
+#: printerproperties.py:1106 serversettings.py:200
+msgid "fetching server settings"
+msgstr "vižžojuvvo fápmudoahtti heivehusat"
+
+#: printerproperties.py:1189
+msgid "printing test page"
+msgstr "bajilčállojuvvo geahččalsiidu"
+
+#: printerproperties.py:1203 printerproperties.py:1244
+msgid "Not possible"
+msgstr "Ii vejolaš"
+
+#: printerproperties.py:1204 printerproperties.py:1245
+msgid ""
+"The remote server did not accept the print job, most likely because the "
+"printer is not shared."
+msgstr ""
+"Gáiddus fápmudoahtti ii dohkken bajilčállinbarggu, dárbbašlaččat danin go "
+"printer ii leat juohttá."
+
+#: printerproperties.py:1216 printerproperties.py:1236
+msgid "Submitted"
+msgstr "Vuoseduvvon"
+
+#: printerproperties.py:1217
+#, python-format
+msgid "Test page submitted as job %d"
+msgstr "Geahččalsiidu vuoseduvvon bargun %d"
+
+#: printerproperties.py:1229
+msgid "sending maintenance command"
+msgstr "sáddejuvvo doaimmaidoadjomaš"
+
+#: printerproperties.py:1237
+#, python-format
+msgid "Maintenance command submitted as job %d"
+msgstr "Doaimmaidoadjomaš vuoseduvvon bargun %d"
+
+#: printerproperties.py:1318
+msgid "Raw Queue"
+msgstr "Raw vuoru"
+
+#: printerproperties.py:1319
+msgid "Unable to get queue details. Treating queue as raw."
+msgstr "Ii sáhttán oažžut vuoru dieđuid. Gieđahal vuoru raw:in."
+
+#: printerproperties.py:1331 printerproperties.py:1336
+msgid "Error"
+msgstr "Meattáhus"
+
+#: printerproperties.py:1332
+msgid "The PPD file for this queue is damaged."
+msgstr "PPD-fiila dán vuorus lea billistuvvon."
+
+#: printerproperties.py:1337
+msgid "There was a problem connecting to the CUPS server."
+msgstr "Váttisvuohta dáhpáhuvvui oktavuođa ráhkadeamis CUPS-fápmudoahttái."
+
+#: printerproperties.py:1547
+msgid "Marker levels are not reported for this printer."
+msgstr "Marker dásit eai raporterejuvvo dán printerii."
+
+#: pysmb.py:114
+#, python-format
+msgid "You must log in to access %s."
+msgstr "Don ferte čálit siste vai beasát %s."
+
+#: serversettings.py:93
+msgid "Problems?"
+msgstr "Váttisvuođat?"
+
+#: serversettings.py:273
+msgid "Enter hostname"
+msgstr "Čáli doahttinamma"
+
+#: serversettings.py:527
+msgid "modifying server settings"
+msgstr "heiveha fápmudoahtti heivehusaid"
+
+#: serversettings.py:567
+msgid "Adjust the firewall now to allow all incoming IPP connections?"
+msgstr "Heive boazosuodji dál vai lohke buot sisaš addi IPP-oktavuođaid?"
+
+#: statereason.py:109
+msgid "Toner low"
+msgstr "Toner unni"
+
+#: statereason.py:110
+#, python-format
+msgid "Printer '%s' is low on toner."
+msgstr "Printer '%s' lea unni toneris."
+
+#: statereason.py:111
+msgid "Toner empty"
+msgstr "Toner guoros"
+
+#: statereason.py:112
+#, python-format
+msgid "Printer '%s' has no toner left."
+msgstr "Printer '%s' ii leat toner."
+
+#: statereason.py:113
+msgid "Cover open"
+msgstr "Gillii rabas"
+
+#: statereason.py:114
+#, python-format
+msgid "The cover is open on printer '%s'."
+msgstr "Gillii lea rabas printeris '%s'."
+
+#: statereason.py:115
+msgid "Door open"
+msgstr "Uksa rabas"
+
+#: statereason.py:116
+#, python-format
+msgid "The door is open on printer '%s'."
+msgstr "Uksa lea rabas printeris '%s'."
+
+#: statereason.py:117
+msgid "Paper low"
+msgstr "Bábir unni"
+
+#: statereason.py:118
+#, python-format
+msgid "Printer '%s' is low on paper."
+msgstr "Printer '%s' lea unni bábiris."
+
+#: statereason.py:119
+msgid "Out of paper"
+msgstr "Bábir loahpás"
+
+#: statereason.py:120
+#, python-format
+msgid "Printer '%s' is out of paper."
+msgstr "Printer '%s' lea bábir loahpás."
+
+#: statereason.py:121
+msgid "Ink low"
+msgstr "Muste unni"
+
+#: statereason.py:122
+#, python-format
+msgid "Printer '%s' is low on ink."
+msgstr "Printer '%s' lea unni mustemis."
+
+#: statereason.py:123
+msgid "Ink empty"
+msgstr "Muste guoros"
+
+#: statereason.py:124
+#, python-format
+msgid "Printer '%s' has no ink left."
+msgstr "Printer '%s' ii leat muste."
+
+#: statereason.py:125
+msgid "Printer off-line"
+msgstr "Printer off-line"
+
+#: statereason.py:126
+#, python-format
+msgid "Printer '%s' is currently off-line."
+msgstr "Printer '%s' lea dál off-line."
+
+#: statereason.py:127
+msgid "Not connected?"
+msgstr "Ii oktavuohta?"
+
+#: statereason.py:128
+#, python-format
+msgid "Printer '%s' may not be connected."
+msgstr "Printer '%s' ii sáhte leat oktavuođas."
+
+#: statereason.py:129 statereason.py:149
+msgid "Printer error"
+msgstr "Printermeattáhus"
+
+#: statereason.py:130
+#, python-format
+msgid "There is a problem on printer '%s'."
+msgstr "Lea váttisvuohta printeris '%s'."
+
+#: statereason.py:132
+msgid "Printer configuration error"
+msgstr "Printer heivehusmeattáhus"
+
+#: statereason.py:133
+#, python-format
+msgid "There is a missing print filter for printer '%s'."
+msgstr "Bajilčállinsihkki váilu printeris '%s'."
+
+#: statereason.py:145
+msgid "Printer report"
+msgstr "Printer raporta"
+
+#: statereason.py:147
+msgid "Printer warning"
+msgstr "Printer várrehus"
+
+#: statereason.py:166
+#, python-format
+msgid "Printer '%s': '%s'."
+msgstr "Printer '%s': '%s'."
+
+#: system-config-printer.appdata.xml.in:7
+msgid "Configure printer queues"
+msgstr "Heive printervuoruid"
+
+#: system-config-printer.appdata.xml.in:10
+msgid ""
+"With system-config-printer you can add, edit and delete printer queues. It "
+"allows you to choose the connection method and the printer driver."
+msgstr ""
+"system-config-printer:in sáhtát lasihit, rievdadit ja sihkot printervuoruid. "
+"Dat lohke válljet oktavuođavuogi ja printer-vuogádávdda."
+
+#: system-config-printer.appdata.xml.in:14
+msgid ""
+"For each queue, you can adjust the default page size and other driver "
+"options, as well as seeing ink/toner levels and status messages."
+msgstr ""
+"Jokko vuorus sáhtát heivehit standárda siiddosturrodaga ja eará vuogádávdda "
+"mohtoriid, go maiddái oaidnit muste/toner dásse ja sajádatdieđuid."
+
+#: system-config-printer.appdata.xml.in:21
+msgid "Main window"
+msgstr "Váldoláse"
+
+#: system-config-printer.appdata.xml.in:25
+msgid "Printer properties"
+msgstr "Printer doaimmahusat"
+
+#: system-config-printer.desktop.in:2 system-config-printer.desktop.in:3
+msgid "Printers"
+msgstr "Printerat"
+
+#: system-config-printer.desktop.in:5
+msgid "Configure printers"
+msgstr "Heive printeriid"
+
+#: system-config-printer.desktop.in:16
+msgid "Printer;Queue;Print;Paper;Ink;Toner;"
+msgstr "Printer;Vuoru;Bajilčállin;Bábir;Muste;Toner;"
+
+#: system-config-printer.py:285
+msgid "_Connect..."
+msgstr "_Oktavuođa..."
+
+#: system-config-printer.py:286
+msgid "Choose a different CUPS server"
+msgstr "Vállje eará CUPS-fápmudoahtti"
+
+#: system-config-printer.py:288
+msgid "_Settings..."
+msgstr "_Heivehusat..."
+
+#: system-config-printer.py:289
+msgid "Adjust server settings"
+msgstr "Heive fápmudoahtti heivehusaid"
+
+#: system-config-printer.py:291 ui/PrintersWindow.ui:41
+msgid "_Printer"
+msgstr "_Printer"
+
+#: system-config-printer.py:293
+msgid "_Class"
+msgstr "_Luohkka"
+
+#: system-config-printer.py:298
+msgid "_Rename"
+msgstr "_Nammat ođđasit"
+
+#: system-config-printer.py:300
+msgid "_Duplicate"
+msgstr "_Duplikáhta"
+
+#: system-config-printer.py:304
+msgid "Set As De_fault"
+msgstr "Sajit _standárdan"
+
+#: system-config-printer.py:308
+msgid "_Create class"
+msgstr "_Ádde luohkka"
+
+#: system-config-printer.py:310
+msgid "View Print _Queue"
+msgstr "Čájet bajilčállin_vuoru"
+
+#: system-config-printer.py:314
+msgid "E_nabled"
+msgstr "_Doaimmas"
+
+#: system-config-printer.py:316
+msgid "_Shared"
+msgstr "_Juohttá"
+
+#: system-config-printer.py:321
+msgid "Description"
+msgstr "Govaštus"
+
+#: system-config-printer.py:322 troubleshoot/ChooseNetworkPrinter.py:39
+#: troubleshoot/ChoosePrinter.py:45
+msgid "Location"
+msgstr "Sajádat"
+
+#: system-config-printer.py:323
+msgid "Manufacturer / Model"
+msgstr "Ráhkadeaddji / Modella"
+
+#: system-config-printer.py:370 ui/PrinterPropertiesDialog.ui:3530
+#: ui/PrintersWindow.ui:203 ui/ServerSettingsDialog.ui:336
+msgid "Add"
+msgstr "Lasit"
+
+#: system-config-printer.py:387 ui/PrinterPropertiesDialog.ui:3652
+msgid "Refresh"
+msgstr "Ođasmahte"
+
+#: system-config-printer.py:401
+msgid "_New"
+msgstr "_Ođđa"
+
+#: system-config-printer.py:772
+#, python-format
+msgid "Printers - %s"
+msgstr "Printerat - %s"
+
+#: system-config-printer.py:775
+#, python-format
+msgid "Connected to %s"
+msgstr "Oktavuođas %s:ii"
+
+#: system-config-printer.py:862
+msgid "obtaining queue details"
+msgstr "oažžojuvvojit vuoru dieđut"
+
+#: system-config-printer.py:951
+msgid "Network printer (discovered)"
+msgstr "Fierbeprinter (gávdnon)"
+
+#: system-config-printer.py:954
+msgid "Network class (discovered)"
+msgstr "Fierbeprinter (gávdnon)"
+
+#: system-config-printer.py:963
+msgid "Class"
+msgstr "Luohkka"
+
+#: system-config-printer.py:966 system-config-printer.py:972
+#: troubleshoot/LocalOrRemote.py:30
+msgid "Network printer"
+msgstr "Fierbeprinter"
+
+#: system-config-printer.py:969
+msgid "Network print share"
+msgstr "Fierbebajilčállinjuohkumat"
+
+#: system-config-printer.py:1136
+msgid "Service framework not available"
+msgstr "Bálvalus system ii leat gávdnon"
+
+#: system-config-printer.py:1138
+msgid "Cannot start service on remote server"
+msgstr "Ii sáhte álggahit bálvalusa gáiddus fápmudoahttis"
+
+#: system-config-printer.py:1187 ui/ConnectingDialog.ui:84
+#, python-format
+msgid "<i>Opening connection to %s</i>"
+msgstr "<i>Ráhkkada oktavuođa %s:ii</i>"
+
+#: system-config-printer.py:1350
+msgid "Set Default Printer"
+msgstr "Sajit standárda printer"
+
+#: system-config-printer.py:1352
+msgid "Do you want to set this as the system-wide default printer?"
+msgstr "Háliidatgo sajit dán systema standárda printerin?"
+
+#: system-config-printer.py:1354
+msgid "Set as the _system-wide default printer"
+msgstr "Sajit _systema standárda printerin"
+
+#: system-config-printer.py:1356
+msgid "_Clear my personal default setting"
+msgstr "_Sihko mu iežas standárdaheivehus"
+
+#: system-config-printer.py:1357
+msgid "Set as my _personal default printer"
+msgstr "Sajit mu _iežas standárda printerin"
+
+#: system-config-printer.py:1362
+msgid "setting default printer"
+msgstr "sajiha standárda printera"
+
+#: system-config-printer.py:1415
+msgid "Cannot Rename"
+msgstr "Ii sáhte nammadit ođđasit"
+
+#: system-config-printer.py:1416
+msgid "There are queued jobs."
+msgstr "Leat barggut vuorust."
+
+#: system-config-printer.py:1433
+msgid "Renaming will lose history"
+msgstr "Ođđasit nammadit gáhtte historjjá"
+
+#: system-config-printer.py:1435
+msgid "Completed jobs will no longer be available for re-printing."
+msgstr "Geargan barggut eai šat leat gávdnon ođđasit bajilčállimii."
+
+#: system-config-printer.py:1548
+msgid "renaming printer"
+msgstr "namma ođđasit printera"
+
+#: system-config-printer.py:1711
+#, python-format
+msgid "Really delete class '%s'?"
+msgstr "Sihkko go duohta luohkka '%s'?"
+
+#: system-config-printer.py:1713
+#, python-format
+msgid "Really delete printer '%s'?"
+msgstr "Sihkko go duohta printera '%s'?"
+
+#: system-config-printer.py:1717
+msgid "Really delete selected destinations?"
+msgstr "Sihkko go duohta válljejuvvon báikkiid?"
+
+#: system-config-printer.py:1738
+#, python-format
+msgid "deleting printer %s"
+msgstr "sihkkojuvvo printer %s"
+
+#: system-config-printer.py:1829
+msgid "Publish Shared Printers"
+msgstr "Almmustahttit juohttá printeriid"
+
+#: system-config-printer.py:1830
+msgid ""
+"Shared printers are not available to other people unless the 'Publish shared "
+"printers' option is enabled in the server settings."
+msgstr ""
+"Juohttá printerat eai leat gávdnon eará olbmuide jus 'Almmustahttit juohttá "
+"printeriid' mohtor ii leat doaimmas fápmudoahtti heivehusas."
+
+#: system-config-printer.py:2048
+msgid "Would you like to print a test page?"
+msgstr "Háliidatgo bajilčállit geahččalsiiddu?"
+
+#. Not more than 25 characters
+#: system-config-printer.py:2050 troubleshoot/PrintTestPage.py:74
+#: ui/PrinterPropertiesDialog.ui:547
+msgid "Print Test Page"
+msgstr "Bajilčále geahččalsiiddu"
+
+#: system-config-printer.py:2142
+msgid "Install driver"
+msgstr "Ođđasmas vuogádávdda"
+
+#: system-config-printer.py:2143 troubleshoot/CheckPPDSanity.py:136
+#, python-format
+msgid ""
+"Printer '%s' requires the %s package but it is not currently installed."
+msgstr ""
+"Printer '%s' dáistá %s čoakkáldaga muhto dat ii leat dál ođđasmasmuvvon."
+
+#: system-config-printer.py:2158
+msgid "Missing driver"
+msgstr "Vuogádávda váilu"
+
+#: system-config-printer.py:2159
+#, python-format
+msgid ""
+"Printer '%s' requires the '%s' program but it is not currently installed.  "
+"Please install it before using this printer."
+msgstr ""
+"Printer '%s' dáistá '%s' prográmma muhto dat ii leat dál ođđasmasmuvvon. "
+"Ođđasmas dan ovdal go geavahat dán printera."
+
+#: timedops.py:116 timedops.py:195
+msgid "Please wait"
+msgstr "Ođast, vuorust"
+
+#: timedops.py:122 timedops.py:202
+msgid "Gathering information"
+msgstr "Čohkke dieđuid"
+
+#: ToolbarSearchEntry.py:74
+msgid "_Filter:"
+msgstr "_Sihkki:"
+
+#: troubleshoot/base.py:36
+msgid ""
+"To start this tool, select System->Administration->Print Settings from the "
+"main menu."
+msgstr ""
+"Álggat dán reaidu, vállje System->Administration->Print Settings "
+"váldočoahkkimis."
+
+#: troubleshoot/CheckLocalServerPublishing.py:28
+msgid "Server Not Exporting Printers"
+msgstr "Fápmudoahtti ii eksportere printeriid"
+
+#: troubleshoot/CheckLocalServerPublishing.py:29
+msgid ""
+"Although one or more printers are marked as being shared, this print server "
+"is not exporting shared printers to the network."
+msgstr ""
+"Vaikko okta dahje eambbo printerat leat merkejuvvon juohttán, dát "
+"bajilčállinfápmudoahtti ii eksportere juohttá printeriid fierbái."
+
+#: troubleshoot/CheckLocalServerPublishing.py:33
+msgid ""
+"Enable the 'Publish shared printers connected to this system' option in the "
+"server settings using the printing administration tool."
+msgstr ""
+"Doaimma 'Almmustahttit juohttá printeriid mii leat oktavuođas dán systemii' "
+"mohtora fápmudoahtti heivehusas geavahin bajilčállinhálddašeanreaiddu."
+
+#: troubleshoot/CheckPPDSanity.py:100
+msgid "Invalid PPD File"
+msgstr "Boasttu PPD-fiila"
+
+#: troubleshoot/CheckPPDSanity.py:111
+#, python-format
+msgid ""
+"The PPD file for printer '%s' does not conform to the specification.  "
+"Possible reason follows:"
+msgstr ""
+"PPD-fiila printerii '%s' ii čuvge specifikášuvdnii. Vejolaš sivas lea:"
+
+#. Perhaps cupstestppd is not in the path.
+#: troubleshoot/CheckPPDSanity.py:117
+#, python-format
+msgid "There is a problem with the PPD file for printer '%s'."
+msgstr "Lea váttisvuohta PPD-fiillas printerii '%s'."
+
+#: troubleshoot/CheckPPDSanity.py:127
+msgid "Missing Printer Driver"
+msgstr "Printer-vuogádávda váilu"
+
+#: troubleshoot/CheckPPDSanity.py:141
+#, python-format
+msgid ""
+"Printer '%s' requires the '%s' program but it is not currently installed."
+msgstr ""
+"Printer '%s' dáistá '%s' prográmma muhto dat ii leat dál ođđasmasmuvvon."
+
+#: troubleshoot/ChooseNetworkPrinter.py:31
+msgid "Choose Network Printer"
+msgstr "Vállje fierbeprintera"
+
+#: troubleshoot/ChooseNetworkPrinter.py:32
+msgid ""
+"Please select the network printer you are trying to use from the list below. "
+"If it does not appear in the list, select 'Not listed'."
+msgstr ""
+"Vállje fierbeprintera mii don geavahat listtus vuolde. Jus dat ii čájet "
+"listtus, vállje 'Ii leat listtus'."
+
+#: troubleshoot/ChooseNetworkPrinter.py:41 troubleshoot/ChoosePrinter.py:47
+#: troubleshoot/DeviceListed.py:45
+msgid "Information"
+msgstr "Diehtu"
+
+#: troubleshoot/ChooseNetworkPrinter.py:75 troubleshoot/ChoosePrinter.py:71
+#: troubleshoot/DeviceListed.py:77
+msgid "Not listed"
+msgstr "Ii listtus"
+
+#: troubleshoot/ChoosePrinter.py:37
+msgid "Choose Printer"
+msgstr "Vállje printera"
+
+#: troubleshoot/ChoosePrinter.py:38
+msgid ""
+"Please select the printer you are trying to use from the list below. If it "
+"does not appear in the list, select 'Not listed'."
+msgstr ""
+"Vállje printera mii don geavahat listtus vuolde. Jus dat ii čájet listtus, "
+"vállje 'Ii leat listtus'."
+
+#: troubleshoot/DeviceListed.py:37
+msgid "Choose Device"
+msgstr "Vállje ovttadaga"
+
+#: troubleshoot/DeviceListed.py:38
+msgid ""
+"Please select the device you want to use from the list below. If it does not "
+"appear in the list, select 'Not listed'."
+msgstr ""
+"Vállje ovttadaga mii don háliidat geavahit listtus vuolde. Jus dat ii čájet "
+"listtus, vállje 'Ii leat listtus'."
+
+#: troubleshoot/DeviceListed.py:47 ui/NewPrinterWindow.ui:411
+msgid "Device URI"
+msgstr "Ovttadaga URI"
+
+#: troubleshoot/ErrorLogCheckpoint.py:40
+msgid "Debugging"
+msgstr "Debugging"
+
+#: troubleshoot/ErrorLogCheckpoint.py:41
+msgid ""
+"This step will enable debugging output from the CUPS scheduler.  This may "
+"cause the scheduler to restart.  Click the button below to enable debugging."
+msgstr ""
+"Dát gárži doaimmaha debugging olggosaddema CUPS-scheduleris. Dát sáhttá "
+"dagahit ahte scheduler ála ođđasit. Coahkkal boalu vuolde vai doaimmahat "
+"debugging."
+
+#: troubleshoot/ErrorLogCheckpoint.py:45
+msgid "Enable Debugging"
+msgstr "Doaimma debugging"
+
+#: troubleshoot/ErrorLogCheckpoint.py:236
+msgid "Debug logging enabled."
+msgstr "Debug loggema doaimmahuvvon."
+
+#: troubleshoot/ErrorLogCheckpoint.py:238
+msgid "Debug logging was already enabled."
+msgstr "Debug loggema lei juo doaimmas."
+
+#: troubleshoot/ErrorLogFetch.py:41
+msgid "Retrieve Journal Entries"
+msgstr "Viežža journal čállosiid"
+
+#: troubleshoot/ErrorLogFetch.py:42
+msgid ""
+"No system journal entries were found. This may be because you are not an "
+"administrator. To fetch journal entries please run this command:"
+msgstr ""
+"System journal čállosat eai gávdnon. Dát sáhttá leat danin go don it leat "
+"hálddašeaddji. Vai viežžat journal čállosiid, geavah dán goasttádusa:"
+
+#: troubleshoot/ErrorLogParse.py:32
+msgid "Error log messages"
+msgstr "Meattáhuslogga dieđut"
+
+#: troubleshoot/ErrorLogParse.py:33
+msgid "There are messages in the error log."
+msgstr "Leat dieđut meattáhusloggas."
+
+#: troubleshoot/__init__.py:57
+msgid "Printing troubleshooter"
+msgstr "Bajilčállinváttisvuođaid čoavddi"
+
+#: troubleshoot/Locale.py:31
+msgid "Incorrect Page Size"
+msgstr "Boasttu siiddosturrodat"
+
+#: troubleshoot/Locale.py:32
+msgid ""
+"The page size for the print job was not the printer's default page size.  If "
+"this is not intentional it may cause alignment problems."
+msgstr ""
+"Siiddosturrodat bajilčállinbarggu ii lean printer standárda siiddosturrodat. "
+"Jus dát ii leat avkkalaš, dat sáhttá dagahit ráddjehusváttisvuođaid."
+
+#: troubleshoot/Locale.py:44
+msgid "Print job page size:"
+msgstr "Bajilčállinbargu siiddosturrodat:"
+
+#: troubleshoot/Locale.py:48
+msgid "Printer page size:"
+msgstr "Printer siiddosturrodat:"
+
+#: troubleshoot/LocalOrRemote.py:26
+msgid "Printer Location"
+msgstr "Printer sajádat"
+
+#: troubleshoot/LocalOrRemote.py:27
+msgid ""
+"Is the printer connected to this computer or available on the network?"
+msgstr "Leago printer oktavuođas dán dihtorii dahje gávdnon fierbemis?"
+
+#: troubleshoot/LocalOrRemote.py:29
+msgid "Locally connected printer"
+msgstr "Báikkálaččat oktavuođas printer"
+
+#: troubleshoot/NetworkCUPSPrinterShared.py:28
+msgid "Queue Not Shared"
+msgstr "Vuoru ii juohttá"
+
+#: troubleshoot/NetworkCUPSPrinterShared.py:29
+msgid "The CUPS printer on the server is not shared."
+msgstr "CUPS-printer fápmudoahttis ii leat juohttá."
+
+#: troubleshoot/PrinterStateReasons.py:34
+msgid "Status Messages"
+msgstr "Sajádatdieđut"
+
+#: troubleshoot/PrinterStateReasons.py:35
+msgid "There are status messages associated with this queue."
+msgstr "Leat sajádatdieđut mat leat oktavuođas dán vuorus."
+
+#: troubleshoot/PrinterStateReasons.py:65
+#, python-format
+msgid "The printer's state message is: '%s'."
+msgstr "Printer sajádatdiehtu lea: '%s'."
+
+#: troubleshoot/PrinterStateReasons.py:90
+msgid "Errors are listed below:"
+msgstr "Meattáhusat leat listtus vuolde:"
+
+#: troubleshoot/PrinterStateReasons.py:95
+msgid "Warnings are listed below:"
+msgstr "Várrehusat leat listtus vuolde:"
+
+#: troubleshoot/PrintTestPage.py:64
+msgid "Test Page"
+msgstr "Geahččalsiidu"
+
+#: troubleshoot/PrintTestPage.py:65
+msgid ""
+"Now print a test page.  If you are having problems printing a specific "
+"document, print that document now and mark the print job below."
+msgstr ""
+"Dál bajilčále geahččalsiiddu. Jus dus leat váttisvuođat bajilčállimis "
+"dokumeanta, bajilčále dan dokumeantta dál ja merke bajilčállinbarggu vuolde."
+
+#: troubleshoot/PrintTestPage.py:77
+msgid "Cancel All Jobs"
+msgstr "Gaskkalduhte buot bargguid"
+
+#: troubleshoot/PrintTestPage.py:83
+msgid "Test"
+msgstr "Geahččal"
+
+#: troubleshoot/PrintTestPage.py:113
+msgid "Did the marked print jobs print correctly?"
+msgstr "Bajilčálle go merkejuvvon bajilčállinbarggut bures?"
+
+#: troubleshoot/PrintTestPage.py:144
+#, python-format
+msgid "Remember to load paper of type '%s' into the printer first."
+msgstr "Muittus čađahit bábir šládja '%s' printerii ovdala."
+
+#: troubleshoot/PrintTestPage.py:430
+msgid "Error submitting test page"
+msgstr "Meattáhus vuosedettiin geahččalsiiddu"
+
+#: troubleshoot/QueueNotEnabled.py:58 troubleshoot/QueueRejectingJobs.py:68
+#, python-format
+msgid "The reason given is: '%s'."
+msgstr "Sivva man geažil lea: '%s'."
+
+#: troubleshoot/QueueNotEnabled.py:60
+msgid "This may be due to the printer being disconnected or switched off."
+msgstr "Dát sáhttá leat danin go printer lea eret dahje erethuššojuvvon."
+
+#: troubleshoot/QueueNotEnabled.py:64
+msgid "Queue Not Enabled"
+msgstr "Vuoru ii doaimmas"
+
+#: troubleshoot/QueueNotEnabled.py:65
+#, python-format
+msgid "The queue '%s' is not enabled."
+msgstr "Vuoru '%s' ii leat doaimmas."
+
+#: troubleshoot/QueueNotEnabled.py:73
+msgid ""
+"To enable it, select the 'Enabled' checkbox in the 'Policies' tab for the "
+"printer in the printer administration tool."
+msgstr ""
+"Vai doaimmahat dan, vállje 'Enabled' čeavrres 'Policies' flapas printerii "
+"printer-hálddašeanreaidduin."
+
+#: troubleshoot/QueueRejectingJobs.py:33
+msgid "Queue Rejecting Jobs"
+msgstr "Vuoru heite bargguid"
+
+#: troubleshoot/QueueRejectingJobs.py:65
+#, python-format
+msgid "The queue '%s' is rejecting jobs."
+msgstr "Vuoru '%s' heite bargguid."
+
+#: troubleshoot/QueueRejectingJobs.py:72
+msgid ""
+"To make the queue accept jobs, select the 'Accepting Jobs' checkbox in the "
+"'Policies' tab for the printer in the printer administration tool."
+msgstr ""
+"Vai vuoru dohkke bargguid, vállje 'Accepting Jobs' čeavrres 'Policies' "
+"flapas printerii printer-hálddašeanreaidduin."
+
+#: troubleshoot/RemoteAddress.py:28
+msgid "Remote Address"
+msgstr "Gáiddus čujuhus"
+
+#: troubleshoot/RemoteAddress.py:29
+msgid ""
+"Please enter as many details as you can about the network address of this "
+"printer."
+msgstr "Čáli nu eanet dieđuid go sáhtát dán printer fierbečujuhusa birra."
+
+#: troubleshoot/RemoteAddress.py:37
+msgid "Server name:"
+msgstr "Fápmudoahtti namma:"
+
+#: troubleshoot/RemoteAddress.py:44
+msgid "Server IP address:"
+msgstr "Fápmudoahtti IP čujuhus:"
+
+#: troubleshoot/SchedulerNotRunning.py:28
+msgid "CUPS Service Stopped"
+msgstr "CUPS-bálvalus bissán"
+
+#: troubleshoot/SchedulerNotRunning.py:29
+msgid ""
+"The CUPS print spooler does not appear to be running.  To correct this, "
+"choose System->Administration->Services from the main menu and look for the "
+"'cups' service."
+msgstr ""
+"CUPS bajilčállinspooler ii čájet leamen doaimmas. Vai divot dán, vállje "
+"System->Administration->Services váldočoahkkimis ja oza 'cups' bálvalusa."
+
+#: troubleshoot/ServerFirewalled.py:28
+msgid "Check Server Firewall"
+msgstr "Dárkkis fápmudoahtti boazosuodji"
+
+#: troubleshoot/ServerFirewalled.py:29
+msgid "It is not possible to connect to the server."
+msgstr "Ii sáhte oktavuođa fápmudoahttái."
+
+#: troubleshoot/ServerFirewalled.py:44
+#, python-format
+msgid ""
+"Please check to see if a firewall or router configuration is blocking TCP "
+"port %d on server '%s'."
+msgstr ""
+"Dárkkis leago boazosuodji dahje reitari heivehus giddet TCP portta %d "
+"fápmudoahttis '%s'."
+
+#: troubleshoot/Shrug.py:28
+msgid "Sorry!"
+msgstr "Ahte lea!"
+
+#: troubleshoot/Shrug.py:29
+msgid ""
+"There is no obvious solution to this problem.  Your answers have been "
+"collected together with other useful information.  If you would like to "
+"report a bug, please include this information."
+msgstr ""
+"Ii leat čielggas čoavddus dán váttisvuođii. Du vástádusat leat čohkkejuvvon "
+"ovttas eará vejolaš dieđuin. Jus háliidat raporteret meattáhusa, lasit dán "
+"diehtu."
+
+#: troubleshoot/Shrug.py:36
+msgid "Diagnostic Output (Advanced)"
+msgstr "Diagnosa olggosadden (Veaahkkin)"
+
+#: troubleshoot/Shrug.py:93
+msgid "Error saving file"
+msgstr "Meattáhus vurken fiilla"
+
+#: troubleshoot/Shrug.py:94
+msgid "There was an error saving the file:"
+msgstr "Meattáhus dáhpáhuvvui vurken fiilla:"
+
+#: troubleshoot/Welcome.py:45
+msgid "Trouble-shooting Printing"
+msgstr "Váttisvuođaid čoavddin bajilčállimis"
+
+#: troubleshoot/Welcome.py:47
+msgid ""
+"The next few screens will contain some questions about your problem with "
+"printing. Based on your answers a solution may be suggested."
+msgstr ""
+"Čuovvovaš láset sisdoallá muhtun gažaldagaid du váttisvuođas bajilčállimis. "
+"Du vástádusaid vuođul čoavddus sáhttá evttohuvvot."
+
+#: troubleshoot/Welcome.py:51
+msgid "Click 'Forward' to begin."
+msgstr "Coahkkal 'Forward' álggat."
+
+#: ui/AboutDialog.ui:9
+msgid "Copyright © 2006-2012 Red Hat, Inc."
+msgstr "Copyright © 2006-2012 Red Hat, Inc."
+
+#: ui/AboutDialog.ui:10
+msgid "A CUPS configuration tool."
+msgstr "CUPS heivehusreaidu."
+
+#: ui/AboutDialog.ui:12
+msgid ""
+"This program is free software; you can redistribute it and/or modify it "
+"under the terms of the GNU General Public License as published by the Free "
+"Software Foundation; either version 2 of the License, or (at your option) "
+"any later version.\n"
+"\n"
+"This program is distributed in the hope that it will be useful, but WITHOUT "
+"ANY WARRANTY; without even the implied warranty of MERCHANTABILITY or "
+"FITNESS FOR A PARTICULAR PURPOSE.  See the GNU General Public License for "
+"more details.\n"
+"\n"
+"You should have received a copy of the GNU General Public License along with "
+"this program; if not, write to the Free Software Foundation, Inc., 51 "
+"Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA."
+msgstr ""
+"Dát prográmma lea friddja prográmma; don sáhtát dan juhkkot ja/ dahje "
+"rievdadit GNU General Public License (GPL) eavttuid mielde, nugo Free "
+"Software Foundation lea dan almmustahttán; version 2, dahje (dus lea vállje) "
+"maŋŋeleappo version.\n"
+"\n"
+"Dát prográmma lea juhkkojuvvon vuorus ahte dat lea vejolaš, muhto "
+"VÁSIHUSÁIGGAS HÁLDDAŠEAPMI; eará garasvuođa haga, sis doaimma dahje "
+"njuolggaduslaš garasvuođa haga. Geahča GNU General Public License eanet "
+"dieđuid várás.\n"
+"\n"
+"Don galggat leat ožžon kopi GNU General Public License dán prográmmain; jus "
+"it leat ožžon, čále Free Software Foundation, Inc., 51 Franklin Street, "
+"Fifth Floor, Boston, MA 02110-1301, USA."
+
+#. TRANSLATORS: Replace this string with your names, one name per line.  Thank you very much for your effort on translating system-config-printer and all our other tools!
+#: ui/AboutDialog.ui:21
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Christopher Forster https://launchpad.net/~christopherforster"
+
+#: ui/ConnectDialog.ui:8
+msgid "Connect to CUPS server"
+msgstr "Oktavuođa CUPS-fápmudoahttái"
+
+#: ui/ConnectDialog.ui:42 ui/PrintersWindow.ui:285
+msgid "Connect"
+msgstr "Oktavuođa"
+
+#: ui/ConnectDialog.ui:78
+msgid "CUPS _server:"
+msgstr "CUPS _fápmudoahtti:"
+
+#: ui/ConnectDialog.ui:116
+msgid "Require _encryption"
+msgstr "Dárbbaš _kryptojuvvoma"
+
+#: ui/ConnectingDialog.ui:8
+msgid "Connecting to CUPS server"
+msgstr "Ráhkkada oktavuođa CUPS-fápmudoahttái"
+
+#: ui/ConnectingDialog.ui:59
+msgid ""
+"<span weight=\"bold\" size=\"larger\">Connecting to CUPS server</span>"
+msgstr ""
+"<span weight=\"bold\" size=\"larger\">Ráhkkada oktavuođa CUPS-"
+"fápmudoahttái</span>"
+
+#: ui/InstallDialog.ui:24
+msgid "Close"
+msgstr "Gidde"
+
+#: ui/InstallDialog.ui:64
+msgid "_Install"
+msgstr "_Ođđasmas"
+
+#: ui/JobsWindow.ui:24
+msgid "Refresh job list"
+msgstr "Ođasmahte bargolisttu"
+
+#: ui/JobsWindow.ui:25 ui/SMBBrowseDialog.ui:61
+msgid "_Refresh"
+msgstr "_Ođasmahte"
+
+#: ui/JobsWindow.ui:41
+msgid "Show completed jobs"
+msgstr "Čájet geargan bargguid"
+
+#: ui/JobsWindow.ui:42
+msgid "Show _completed jobs"
+msgstr "Čájet _geargan bargguid"
+
+#: ui/NewPrinterName.ui:7
+msgid "Duplicate Printer"
+msgstr "Duplikáhta printer"
+
+#: ui/NewPrinterName.ui:38 ui/PrinterPropertiesDialog.ui:182
+#: ui/ServerSettingsDialog.ui:40 ui/SMBBrowseDialog.ui:93
+msgid "_OK"
+msgstr "_OK"
+
+#: ui/NewPrinterName.ui:64
+msgid "New name for the printer"
+msgstr "Ođđa namma printerii"
+
+#: ui/NewPrinterWindow.ui:34
+msgid "<span weight=\"bold\" size=\"larger\">Describe Printer</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Govašt printera</span>"
+
+#: ui/NewPrinterWindow.ui:69
+msgid "Short name for this printer such as \"laserjet\""
+msgstr "Oanehis namma dán printerii dego \"laserjet\""
+
+#: ui/NewPrinterWindow.ui:97
+msgid "<b>Printer Name</b>"
+msgstr "<b>Printer namma</b>"
+
+#: ui/NewPrinterWindow.ui:127
+msgid "Human-readable description such as \"HP LaserJet with Duplexer\""
+msgstr "Olbmui lohkan govaštus dego \"HP LaserJet with Duplexer\""
+
+#: ui/NewPrinterWindow.ui:154
+msgid "<b>Description</b> (optional)"
+msgstr "<b>Govaštus</b> (geavahahtti)"
+
+#: ui/NewPrinterWindow.ui:184
+msgid "Human-readable location such as \"Lab 1\""
+msgstr "Olbmui lohkan sajádat dego \"Lab 1\""
+
+#: ui/NewPrinterWindow.ui:211
+msgid "<b>Location</b> (optional)"
+msgstr "<b>Sajádat</b> (geavahahtti)"
+
+#: ui/NewPrinterWindow.ui:253
+msgid "<span weight=\"bold\" size=\"larger\">Select Device</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Vállje ovttadaga</span>"
+
+#: ui/NewPrinterWindow.ui:320
+msgid "Device description."
+msgstr "Ovttadaga govaštus."
+
+#: ui/NewPrinterWindow.ui:328
+msgid "<b>Description</b>"
+msgstr "<b>Govaštus</b>"
+
+#: ui/NewPrinterWindow.ui:345
+msgid "Empty"
+msgstr "Guoros"
+
+#: ui/NewPrinterWindow.ui:377
+msgid "<b>Enter device URI</b>"
+msgstr "<b>Čáli ovttadaga URI</b>"
+
+#: ui/NewPrinterWindow.ui:392
+msgid ""
+"For example:\n"
+"ipp://cups-server/printers/printer-queue\n"
+"ipp://printer.mydomain/ipp"
+msgstr ""
+"Ovdamearkan:\n"
+"ipp://cups-server/printers/printer-queue\n"
+"ipp://printer.mydomain/ipp"
+
+#: ui/NewPrinterWindow.ui:437 ui/NewPrinterWindow.ui:549
+#: ui/NewPrinterWindow.ui:1279
+msgid "Host:"
+msgstr "Doahtti:"
+
+#: ui/NewPrinterWindow.ui:453
+msgid "Port number:"
+msgstr "Portta nummir:"
+
+#: ui/NewPrinterWindow.ui:509
+msgid "<b>Location of the network printer</b>"
+msgstr "<b>Fierbeprinter sajádat</b>"
+
+#: ui/NewPrinterWindow.ui:522
+msgid "JetDirect"
+msgstr "JetDirect"
+
+#: ui/NewPrinterWindow.ui:569
+msgid "Queue:"
+msgstr "Vuoru:"
+
+#: ui/NewPrinterWindow.ui:612
+msgid "Probe"
+msgstr "Probe"
+
+#: ui/NewPrinterWindow.ui:686
+msgid "<b>Location of the LPD network printer</b>"
+msgstr "<b>LPD fierbeprinter sajádat</b>"
+
+#: ui/NewPrinterWindow.ui:699
+msgid "LPD"
+msgstr "LPD"
+
+#: ui/NewPrinterWindow.ui:731
+msgid "SCSI"
+msgstr "SCSI"
+
+#: ui/NewPrinterWindow.ui:758
+msgid "Baud Rate"
+msgstr "Baud Rate"
+
+#: ui/NewPrinterWindow.ui:777
+msgid "Parity"
+msgstr "Paritehta"
+
+#: ui/NewPrinterWindow.ui:796
+msgid "Data Bits"
+msgstr "Data Bits"
+
+#: ui/NewPrinterWindow.ui:815
+msgid "Flow Control"
+msgstr "Flow Control"
+
+#: ui/NewPrinterWindow.ui:899
+msgid "<b>Settings of the serial port</b>"
+msgstr "<b>Serialportta heivehusat</b>"
+
+#: ui/NewPrinterWindow.ui:912
+msgid "Serial"
+msgstr "Serial"
+
+#: ui/NewPrinterWindow.ui:980
+msgid "Browse..."
+msgstr "Čohkke..."
+
+#: ui/NewPrinterWindow.ui:1005
+msgid "<i>smb://[workgroup/]server[:port]/printer</i>"
+msgstr "<i>smb://[workgroup/]server[:port]/printer</i>"
+
+#: ui/NewPrinterWindow.ui:1020
+msgid "<b>SMB Printer</b>"
+msgstr "<b>SMB printer</b>"
+
+#: ui/NewPrinterWindow.ui:1049
+msgid "Prompt user if authentication is required"
+msgstr "Jeara geavaheaddji jus autentiseren dárbbašuvvo"
+
+#: ui/NewPrinterWindow.ui:1071
+msgid "Set authentication details now"
+msgstr "Sajit autentiseren dieđuid dál"
+
+#: ui/NewPrinterWindow.ui:1189
+msgid "<b>Authentication</b>"
+msgstr "<b>Autentiseren</b>"
+
+#: ui/NewPrinterWindow.ui:1215
+msgid "_Verify..."
+msgstr "_Dárkil..."
+
+#: ui/NewPrinterWindow.ui:1242
+msgid "SMB"
+msgstr "SMB"
+
+#: ui/NewPrinterWindow.ui:1312
+msgid "Find"
+msgstr "Gávdna"
+
+#: ui/NewPrinterWindow.ui:1347
+msgid "Searching..."
+msgstr "Ohcalmas..."
+
+#: ui/NewPrinterWindow.ui:1381
+msgid "<b>Network Printer</b>"
+msgstr "<b>Fierbeprinter</b>"
+
+#: ui/NewPrinterWindow.ui:1395
+msgid "Network"
+msgstr "Fierbmi"
+
+#: ui/NewPrinterWindow.ui:1437
+msgid "Connection"
+msgstr "Oktavuohta"
+
+#: ui/NewPrinterWindow.ui:1471
+msgid "Device"
+msgstr "Ovttadat"
+
+#: ui/NewPrinterWindow.ui:1491 ui/NewPrinterWindow.ui:1885
+#: ui/NewPrinterWindow.ui:2431
+msgid "<span weight=\"bold\" size=\"larger\">Choose Driver</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Vállje vuogádávdda</span>"
+
+#: ui/NewPrinterWindow.ui:1509
+msgid "Select printer from database"
+msgstr "Vállje printera diehtovuorkás"
+
+#: ui/NewPrinterWindow.ui:1527
+msgid "Provide PPD file"
+msgstr "Mearrá PPD-fiilla"
+
+#: ui/NewPrinterWindow.ui:1544
+msgid "Search for a printer driver to download"
+msgstr "Oza printer-vuogádávdda viežžamii"
+
+#: ui/NewPrinterWindow.ui:1576
+msgid ""
+"The foomatic printer database contains various manufacturer provided "
+"PostScript Printer Description (PPD) files and also can generate PPD files "
+"for a large number of (non PostScript) printers. But in general manufacturer "
+"provided PPD files provide better access to the specific features of the "
+"printer."
+msgstr ""
+"Foomatic printerdiehtovuorká sisdoallá iešguđet ráhkadeaddji addi PostScript "
+"Printer Description (PPD) fiillaid ja maiddái sáhttá ráhkadit PPD-fiillaid "
+"stuorra logu (non PostScript) printeriidda. Muhto dábálaččat ráhkadeaddji "
+"addi PPD-fiillat addet buoret beassanvejolašvuoda printera doaimmaide."
+
+#: ui/NewPrinterWindow.ui:1631
+msgid ""
+"PostScript Printer Description (PPD) files can often be found on the driver "
+"disk that comes with the printer. For PostScript printers they are often "
+"part of the Windows<sup>®</sup> driver."
+msgstr ""
+"PostScript Printer Description (PPD) fiillat sáhttet dávjá gávdnot "
+"vuogádávddaskearus mii boahtá printeriin. PostScript printeriin dat leat "
+"dávjá oassi Windows<sup>®</sup> vuogádávddas."
+
+#: ui/NewPrinterWindow.ui:1694
+msgid "Make and model:"
+msgstr "Ráhkadeaddji ja modella:"
+
+#: ui/NewPrinterWindow.ui:1765
+msgid "_Search"
+msgstr "_Oza"
+
+#: ui/NewPrinterWindow.ui:1798
+msgid "Printer model:"
+msgstr "Printer modella:"
+
+#: ui/NewPrinterWindow.ui:1957
+msgid "Comments..."
+msgstr "Kommenttat..."
+
+#: ui/NewPrinterWindow.ui:2018
+msgid "<span weight=\"bold\" size=\"larger\">Choose Class Members</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Vállje luohká lahtuid</span>"
+
+#: ui/NewPrinterWindow.ui:2079 ui/PrinterPropertiesDialog.ui:1193
+msgid "move left"
+msgstr "sirdde gurut"
+
+#: ui/NewPrinterWindow.ui:2106 ui/PrinterPropertiesDialog.ui:1219
+msgid "move right"
+msgstr "sirdde olgeš"
+
+#: ui/NewPrinterWindow.ui:2161
+msgid "Class Members"
+msgstr "Luohká lahtut"
+
+#: ui/NewPrinterWindow.ui:2180
+msgid "<span weight=\"bold\" size=\"larger\">Existing Settings</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Dálá heivehusat</span>"
+
+#: ui/NewPrinterWindow.ui:2201
+msgid "Try to transfer the current settings"
+msgstr "Geahččal sirdit dálá heivehusaid"
+
+#: ui/NewPrinterWindow.ui:2211
+msgid "Use the new PPD (Postscript Printer Description) as is."
+msgstr "Geavah ođđa PPD (Postscript Printer Description) nu go lea."
+
+#: ui/NewPrinterWindow.ui:2231
+msgid ""
+"This way all current option settings will be lost. The default settings of "
+"the new PPD will be used. "
+msgstr ""
+"Dát vuogi mielde buot dálá mohtorheivehusat gáhttejit. Ođđa PPD "
+"standárdaheivehusat geavahuvvojit. "
+
+#: ui/NewPrinterWindow.ui:2242
+msgid "Try to copy the option settings over from the old PPD. "
+msgstr "Geahččal kopieret mohtorheivehusaid boares PPD:s. "
+
+#: ui/NewPrinterWindow.ui:2262
+msgid ""
+"This is done by assuming that options with the same name do have the same "
+"meaning. Settings of options that are not present in the new PPD will be "
+"lost and options only present in the new PPD will be set to default."
+msgstr ""
+"Dát dahkkojuvvo vuosihan ahte mohtorat mat leat seamma namain leat seamma "
+"mearkkašumi. Mohtoriid heivehusat mat eai leat ođđa PPD:s gáhttejit ja "
+"mohtorat dušše ođđa PPD:s leat sajihuvvojit standárdan."
+
+#: ui/NewPrinterWindow.ui:2287
+msgid "Change PPD"
+msgstr "Molsso PPD"
+
+#: ui/NewPrinterWindow.ui:2314
+msgid "<span weight=\"bold\" size=\"larger\">Installable Options</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Ođđasmasmuvvon mohtorat</span>"
+
+#: ui/NewPrinterWindow.ui:2334
+msgid ""
+"This driver supports additional hardware that may be installed in the "
+"printer."
+msgstr ""
+"Dát vuogádávda doarjá lassin hardware mii sáhttá leat ođđasmasmuvvon "
+"printeris."
+
+#: ui/NewPrinterWindow.ui:2412 ui/PrinterPropertiesDialog.ui:1319
+msgid "Installed Options"
+msgstr "Ođđasmasmuvvon mohtorat"
+
+#: ui/NewPrinterWindow.ui:2458
+msgid ""
+"For the printer you have selected there are drivers available for download."
+msgstr "Printerii mii don leat válljen leat vuogádávddat gávdnon viežžamii."
+
+#: ui/NewPrinterWindow.ui:2478
+msgid ""
+"These drivers do not come from your operating system supplier and will not "
+"be covered by their commercial support.  See the support and license terms "
+"of the driver's supplier."
+msgstr ""
+"Dát vuogádávddat eai boahtte du operatiiva systema addi alde ja eai leat "
+"doarjjamet čoakkáldagas. Geahča doarjja ja licensaeavttuid vuogádávdda addi."
+
+#: ui/NewPrinterWindow.ui:2486
+msgid "<b>Note</b>"
+msgstr "<b>Fuomáš</b>"
+
+#: ui/NewPrinterWindow.ui:2519
+msgid "<b>Select Driver</b>"
+msgstr "<b>Vállje vuogádávdda</b>"
+
+#: ui/NewPrinterWindow.ui:2566
+msgid ""
+"With this choice no driver download will be performed. In the next steps a "
+"locally installed driver will be selected."
+msgstr ""
+"Dán válljemiin ii vuogádávdda viežža dahkkojuvvo. Čuovvovaš gáržiin "
+"báikkálaš ođđasmasmuvvon vuogádávda válljejuvvo."
+
+#: ui/NewPrinterWindow.ui:2603 ui/PrinterPropertiesDialog.ui:278
+msgid "Description:"
+msgstr "Govaštus:"
+
+#: ui/NewPrinterWindow.ui:2622
+msgid "License:"
+msgstr "Licensa:"
+
+#: ui/NewPrinterWindow.ui:2641
+msgid "Supplier:"
+msgstr "Addi:"
+
+#: ui/NewPrinterWindow.ui:2659
+msgid "license"
+msgstr "licensa"
+
+#: ui/NewPrinterWindow.ui:2679
+msgid "short description"
+msgstr "oanehis govaštus"
+
+#: ui/NewPrinterWindow.ui:2695
+msgid "Manufacturer"
+msgstr "Ráhkadeaddji"
+
+#: ui/NewPrinterWindow.ui:2720
+msgid "supplier"
+msgstr "addi"
+
+#: ui/NewPrinterWindow.ui:2736
+msgid "Free software"
+msgstr "Friddja prográmma"
+
+#: ui/NewPrinterWindow.ui:2755
+msgid "Patented algorithms"
+msgstr "Patenterejuvvon algoritbmat"
+
+#: ui/NewPrinterWindow.ui:2781
+msgid "Support:"
+msgstr "Doarjja:"
+
+#: ui/NewPrinterWindow.ui:2798
+msgid "support contacts"
+msgstr "doarjjaruhttejuvvot"
+
+#: ui/NewPrinterWindow.ui:2842
+msgid "Text:"
+msgstr "Teaksta:"
+
+#: ui/NewPrinterWindow.ui:2861
+msgid "Line art:"
+msgstr "Line art:"
+
+#: ui/NewPrinterWindow.ui:3023
+msgid "Graphics:"
+msgstr "Grafihkka:"
+
+#: ui/NewPrinterWindow.ui:3086
+msgid "Photo:"
+msgstr "Govva:"
+
+#: ui/NewPrinterWindow.ui:3109
+msgid "<b>Output Quality</b>"
+msgstr "<b>Olggos kvalitehta</b>"
+
+#: ui/NewPrinterWindow.ui:3160
+msgid "Yes, I accept this license"
+msgstr "Juo, dohkken dán licensa"
+
+#: ui/NewPrinterWindow.ui:3176
+msgid "No, I do not accept this license"
+msgstr "Ii, in dohkke dán licensa"
+
+#: ui/NewPrinterWindow.ui:3203
+msgid "<b>License Terms</b>"
+msgstr "<b>Licensaeavttut</b>"
+
+#: ui/NewPrinterWindow.ui:3223
+msgid "Driver details"
+msgstr "Vuogádávdda dieđut"
+
+#: ui/NewPrinterWindow.ui:3297
+msgid "_Back"
+msgstr "_Máŋos"
+
+#: ui/NewPrinterWindow.ui:3329 ui/PrinterPropertiesDialog.ui:152
+msgid "_Apply"
+msgstr "_Geavah"
+
+#: ui/NewPrinterWindow.ui:3345
+msgid "_Forward"
+msgstr "_Ovddos"
+
+#: ui/PrinterPropertiesDialog.ui:92
+msgid "Printer Properties"
+msgstr "Printer doaimmahusat"
+
+#: ui/PrinterPropertiesDialog.ui:132
+msgid "Co_nflicts"
+msgstr "Kon_fliktat"
+
+#: ui/PrinterPropertiesDialog.ui:197
+msgid "_Close"
+msgstr "_Gidde"
+
+#: ui/PrinterPropertiesDialog.ui:298
+msgid "Location:"
+msgstr "Sajádat:"
+
+#: ui/PrinterPropertiesDialog.ui:354
+msgid "Device URI:"
+msgstr "Ovttadaga URI:"
+
+#: ui/PrinterPropertiesDialog.ui:374
+msgid "Printer State:"
+msgstr "Printer sajádat:"
+
+#: ui/PrinterPropertiesDialog.ui:394
+msgid "Make and Model:"
+msgstr "Ráhkadeaddji ja modella:"
+
+#: ui/PrinterPropertiesDialog.ui:431 ui/PrinterPropertiesDialog.ui:476
+msgid "Change..."
+msgstr "Molsso..."
+
+#: ui/PrinterPropertiesDialog.ui:520
+msgid "<b>Settings</b>"
+msgstr "<b>Heivehusat</b>"
+
+#. Not more than 25 characters
+#: ui/PrinterPropertiesDialog.ui:562
+msgid "Print Self-Test Page"
+msgstr "Bajilčále iežas geahččalsiiddu"
+
+#. Not more than 25 characters
+#: ui/PrinterPropertiesDialog.ui:577
+msgid "Clean Print Heads"
+msgstr "Buvtte bajilčállinmohkiid"
+
+#: ui/PrinterPropertiesDialog.ui:596
+msgid "<b>Tests and Maintenance</b>"
+msgstr "<b>Geahččaleamit ja doaimmaidoadjomaš</b>"
+
+#: ui/PrinterPropertiesDialog.ui:613
+msgid "Settings"
+msgstr "Heivehusat"
+
+#: ui/PrinterPropertiesDialog.ui:646
+msgid "Enabled"
+msgstr "Doaimmas"
+
+#: ui/PrinterPropertiesDialog.ui:663
+msgid "Accepting jobs"
+msgstr "Dohkke bargguid"
+
+#: ui/PrinterPropertiesDialog.ui:679
+msgid "Shared"
+msgstr "Juohttá"
+
+#: ui/PrinterPropertiesDialog.ui:705
+msgid ""
+"<i>Not published\n"
+"See server settings</i>"
+msgstr ""
+"<i>Ii almmustahttán\n"
+"Geahča fápmudoahtti heivehusaid</i>"
+
+#: ui/PrinterPropertiesDialog.ui:722
+msgid "<b>State</b>"
+msgstr "<b>Sajádat</b>"
+
+#: ui/PrinterPropertiesDialog.ui:752
+msgid "Error Policy:"
+msgstr "Meattáhus politihkka:"
+
+#: ui/PrinterPropertiesDialog.ui:771
+msgid "Operation Policy:"
+msgstr "Doaimma politihkka:"
+
+#: ui/PrinterPropertiesDialog.ui:825
+msgid "<b>Policies</b>"
+msgstr "<b>Politihkkat</b>"
+
+#: ui/PrinterPropertiesDialog.ui:855
+msgid "Starting Banner:"
+msgstr "Álgganbanner:"
+
+#: ui/PrinterPropertiesDialog.ui:874
+msgid "Ending Banner:"
+msgstr "Lohppanbanner:"
+
+#: ui/PrinterPropertiesDialog.ui:928
+msgid "<b>Banner</b>"
+msgstr "<b>Banner</b>"
+
+#: ui/PrinterPropertiesDialog.ui:948
+msgid "Policies"
+msgstr "Politihkkat"
+
+#: ui/PrinterPropertiesDialog.ui:964
+msgid "Allow printing for everyone except these users:"
+msgstr "Lohke bajilčállima buohkaide earret dáid geavaheaddjiid:"
+
+#: ui/PrinterPropertiesDialog.ui:980
+msgid "Deny printing for everyone except these users:"
+msgstr "Gielda bajilčállima buohkaide earret dáid geavaheaddjiid:"
+
+#: ui/PrinterPropertiesDialog.ui:1012
+msgid "user"
+msgstr "geavaheaddji"
+
+#: ui/PrinterPropertiesDialog.ui:1080
+msgid "_Add"
+msgstr "_Lasit"
+
+#: ui/PrinterPropertiesDialog.ui:1118
+msgid "Access Control"
+msgstr "Beassanmearri"
+
+#: ui/PrinterPropertiesDialog.ui:1137
+msgid "Add or Remove Members"
+msgstr "Lasit dahje sihko lahtuid"
+
+#: ui/PrinterPropertiesDialog.ui:1273
+msgid "Members"
+msgstr "Lahtut"
+
+#: ui/PrinterPropertiesDialog.ui:1393
+msgid ""
+"Specify the default job options for this printer.  Jobs arriving at this "
+"print server will have these options added if they are not already set by "
+"the application."
+msgstr ""
+"Definere standárda barggu mohtorat dán printerii. Barggut mat boahtit dán "
+"bajilčállinfápmudoahttái ožžot dán mohtoriid jus eai leat juo sajihuvvon "
+"prográmmas."
+
+#: ui/PrinterPropertiesDialog.ui:1421
+msgid "Copies:"
+msgstr "Kopijat:"
+
+#: ui/PrinterPropertiesDialog.ui:1440
+msgid "Orientation:"
+msgstr "Orientašuvdna:"
+
+#: ui/PrinterPropertiesDialog.ui:1452
+msgid "Scale to fit"
+msgstr "Skálle vástit"
+
+#: ui/PrinterPropertiesDialog.ui:1479
+msgid "Pages per side:"
+msgstr "Siiddut bealde:"
+
+#: ui/PrinterPropertiesDialog.ui:1508
+msgid "Pages per side layout:"
+msgstr "Siiddut bealde áššehuvvan:"
+
+#: ui/PrinterPropertiesDialog.ui:1527
+msgid "Brightness:"
+msgstr "Čielggasvuohta:"
+
+#: ui/PrinterPropertiesDialog.ui:1546
+msgid "Finishings:"
+msgstr "Lohppan:"
+
+#: ui/PrinterPropertiesDialog.ui:1565
+msgid "Job priority:"
+msgstr "Bargu prioritet:"
+
+#: ui/PrinterPropertiesDialog.ui:1584
+msgid "Media:"
+msgstr "Media:"
+
+#: ui/PrinterPropertiesDialog.ui:1603
+msgid "Sides:"
+msgstr "Bealit:"
+
+#: ui/PrinterPropertiesDialog.ui:1622
+msgid "Hold until:"
+msgstr "Doalla gitta:"
+
+#: ui/PrinterPropertiesDialog.ui:1641
+msgid "Output order:"
+msgstr "Olggos ordnet:"
+
+#: ui/PrinterPropertiesDialog.ui:1660
+msgid "Print quality:"
+msgstr "Bajilčállinkvalitehta:"
+
+#: ui/PrinterPropertiesDialog.ui:1679
+msgid "Printer resolution:"
+msgstr "Printer resoluvšuvdna:"
+
+#: ui/PrinterPropertiesDialog.ui:1698
+msgid "Output bin:"
+msgstr "Olggosbin:"
+
+#: ui/PrinterPropertiesDialog.ui:1739 ui/PrinterPropertiesDialog.ui:2435
+#: ui/PrinterPropertiesDialog.ui:2630
+msgid "100"
+msgstr "100"
+
+#: ui/PrinterPropertiesDialog.ui:1749 ui/PrinterPropertiesDialog.ui:2445
+#: ui/PrinterPropertiesDialog.ui:2640
+msgid "%"
+msgstr "%"
+
+#: ui/PrinterPropertiesDialog.ui:1803
+msgid "50"
+msgstr "50"
+
+#: ui/PrinterPropertiesDialog.ui:1945 ui/PrinterPropertiesDialog.ui:1963
+#: ui/PrinterPropertiesDialog.ui:1981 ui/PrinterPropertiesDialog.ui:1999
+#: ui/PrinterPropertiesDialog.ui:2017 ui/PrinterPropertiesDialog.ui:2035
+#: ui/PrinterPropertiesDialog.ui:2053 ui/PrinterPropertiesDialog.ui:2071
+#: ui/PrinterPropertiesDialog.ui:2089 ui/PrinterPropertiesDialog.ui:2107
+#: ui/PrinterPropertiesDialog.ui:2125 ui/PrinterPropertiesDialog.ui:2218
+#: ui/PrinterPropertiesDialog.ui:2236 ui/PrinterPropertiesDialog.ui:2254
+#: ui/PrinterPropertiesDialog.ui:2272 ui/PrinterPropertiesDialog.ui:2549
+#: ui/PrinterPropertiesDialog.ui:2567 ui/PrinterPropertiesDialog.ui:2585
+#: ui/PrinterPropertiesDialog.ui:2671 ui/PrinterPropertiesDialog.ui:2689
+#: ui/PrinterPropertiesDialog.ui:2940 ui/PrinterPropertiesDialog.ui:2958
+#: ui/PrinterPropertiesDialog.ui:2976 ui/PrinterPropertiesDialog.ui:3312
+#: ui/PrinterPropertiesDialog.ui:3330 ui/PrinterPropertiesDialog.ui:3348
+#: ui/PrinterPropertiesDialog.ui:3366 ui/PrinterPropertiesDialog.ui:3384
+#: ui/PrinterPropertiesDialog.ui:3402
+msgid "Reset"
+msgstr "Ođđasit saját"
+
+#: ui/PrinterPropertiesDialog.ui:2147 ui/PrinterPropertiesDialog.ui:2607
+#: ui/PrinterPropertiesDialog.ui:2998
+msgid "More"
+msgstr "Eanet"
+
+#: ui/PrinterPropertiesDialog.ui:2165 ui/PrinterPropertiesDialog.ui:2923
+msgid "1"
+msgstr "1"
+
+#: ui/PrinterPropertiesDialog.ui:2294
+msgid "<b>Common Options</b>"
+msgstr "<b>Ovdalaš mohtorat</b>"
+
+#: ui/PrinterPropertiesDialog.ui:2317
+msgid "Mirror"
+msgstr "Speadjal"
+
+#: ui/PrinterPropertiesDialog.ui:2345
+msgid "Scaling:"
+msgstr "Skálle:"
+
+#: ui/PrinterPropertiesDialog.ui:2374
+msgid "Saturation:"
+msgstr "Saturašuvdna:"
+
+#: ui/PrinterPropertiesDialog.ui:2393
+msgid "Hue adjustment:"
+msgstr "Hue heivehus:"
+
+#: ui/PrinterPropertiesDialog.ui:2412
+msgid "Gamma:"
+msgstr "Gamma:"
+
+#: ui/PrinterPropertiesDialog.ui:2487 ui/PrinterPropertiesDialog.ui:3116
+#: ui/PrinterPropertiesDialog.ui:3168 ui/PrinterPropertiesDialog.ui:3220
+#: ui/PrinterPropertiesDialog.ui:3272
+msgid "0"
+msgstr "0"
+
+#: ui/PrinterPropertiesDialog.ui:2496
+msgid "°"
+msgstr "°"
+
+#: ui/PrinterPropertiesDialog.ui:2533
+msgid "1000"
+msgstr "1000"
+
+#: ui/PrinterPropertiesDialog.ui:2711
+msgid "<b>Image Options</b>"
+msgstr "<b>Govvamohtorat</b>"
+
+#: ui/PrinterPropertiesDialog.ui:2741
+msgid "Characters per inch:"
+msgstr "Karakterat inchas:"
+
+#: ui/PrinterPropertiesDialog.ui:2760
+msgid "Lines per inch:"
+msgstr "Linnját inchas:"
+
+#: ui/PrinterPropertiesDialog.ui:2779
+msgid "Left margin:"
+msgstr "Gurut márgi:"
+
+#: ui/PrinterPropertiesDialog.ui:2798
+msgid "Right margin:"
+msgstr "Olgeš márgi:"
+
+#: ui/PrinterPropertiesDialog.ui:2817
+msgid "Top margin:"
+msgstr "Badjelis márgi:"
+
+#: ui/PrinterPropertiesDialog.ui:2836
+msgid "Bottom margin:"
+msgstr "Vuolelis márgi:"
+
+#: ui/PrinterPropertiesDialog.ui:2858
+msgid "Pretty print"
+msgstr "Čáppa bajilčállin"
+
+#: ui/PrinterPropertiesDialog.ui:2878
+msgid "Word wrap"
+msgstr "Sátne gierdda"
+
+#: ui/PrinterPropertiesDialog.ui:2905
+msgid "Columns:"
+msgstr "Kolumnat:"
+
+#: ui/PrinterPropertiesDialog.ui:3022
+msgid "10.00"
+msgstr "10.00"
+
+#: ui/PrinterPropertiesDialog.ui:3069
+msgid "6.40"
+msgstr "6.40"
+
+#: ui/PrinterPropertiesDialog.ui:3125 ui/PrinterPropertiesDialog.ui:3140
+#: ui/PrinterPropertiesDialog.ui:3177 ui/PrinterPropertiesDialog.ui:3192
+#: ui/PrinterPropertiesDialog.ui:3229 ui/PrinterPropertiesDialog.ui:3244
+#: ui/PrinterPropertiesDialog.ui:3281 ui/PrinterPropertiesDialog.ui:3296
+msgid "points"
+msgstr "pointtat"
+
+#: ui/PrinterPropertiesDialog.ui:3424
+msgid "<b>Text Options</b>"
+msgstr "<b>Teakstamohtorat</b>"
+
+#: ui/PrinterPropertiesDialog.ui:3501
+msgid ""
+"To add a new option, enter its name in the box below and click to add."
+msgstr "Vai lasit ođđa mohtora, čáli dan nama láse vuolde ja coahkkal lasit."
+
+#: ui/PrinterPropertiesDialog.ui:3563
+msgid "<b>Other Options (Advanced)</b>"
+msgstr "<b>Eará mohtorat (Veaahkkin)</b>"
+
+#: ui/PrinterPropertiesDialog.ui:3587
+msgid "Job Options"
+msgstr "Barggu mohtorat"
+
+#: ui/PrinterPropertiesDialog.ui:3678
+msgid "<b>Ink/Toner Levels</b>"
+msgstr "<b>Muste/Toner dásit</b>"
+
+#: ui/PrinterPropertiesDialog.ui:3708
+msgid "There are no status messages for this printer."
+msgstr "Eai leat sajádatdieđut dán printerii."
+
+#: ui/PrinterPropertiesDialog.ui:3715
+msgid "label229"
+msgstr "mearka229"
+
+#: ui/PrinterPropertiesDialog.ui:3745
+msgid "label230"
+msgstr "mearka230"
+
+#: ui/PrinterPropertiesDialog.ui:3758
+msgid "<b>Status Messages</b>"
+msgstr "<b>Sajádatdieđut</b>"
+
+#: ui/PrinterPropertiesDialog.ui:3778
+msgid "Ink/Toner Levels"
+msgstr "Muste/Toner dásit"
+
+#: ui/PrintersWindow.ui:32
+msgid "_Server"
+msgstr "_Fápmudoahtti"
+
+#: ui/PrintersWindow.ui:50
+msgid "_View"
+msgstr "_Čájet"
+
+#: ui/PrintersWindow.ui:60
+msgid "_Discovered Printers"
+msgstr "_Gávdnon printerat"
+
+#: ui/PrintersWindow.ui:75
+msgid "_Help"
+msgstr "_Veahkki"
+
+#: ui/PrintersWindow.ui:82
+msgid "_Troubleshoot"
+msgstr "_Váttisvuođaid čoavddi"
+
+#: ui/PrintersWindow.ui:94
+msgid "About"
+msgstr "Dieđut"
+
+#: ui/PrintersWindow.ui:188
+msgid "There are no printers configured yet."
+msgstr "Eai leat printerat heivehuvvon vel."
+
+#: ui/PrintersWindow.ui:253
+msgid ""
+"Printing service not available.  Start the service on this computer or "
+"connect to another server."
+msgstr ""
+"Bajilčállinbálvalus ii gávdnon. Álgga bálvalusa dán dihtoris dahje oktavuođa "
+"eará fápmudoahttái."
+
+#: ui/PrintersWindow.ui:271
+msgid "Start Service"
+msgstr "Álgga bálvalusa"
+
+#: ui/ServerSettingsDialog.ui:8
+msgid "Server Settings"
+msgstr "Fápmudoahtti heivehusat"
+
+#: ui/ServerSettingsDialog.ui:83
+msgid "_Show printers shared by other systems"
+msgstr "_Čájet printerat juohttán eará systemain"
+
+#: ui/ServerSettingsDialog.ui:110
+msgid "_Publish shared printers connected to this system"
+msgstr "_Almmustahttit juohttá printerat mii leat oktavuođas dán systemii"
+
+#: ui/ServerSettingsDialog.ui:126
+msgid "Allow printing from the _Internet"
+msgstr "Lohke bajilčállima _internettas"
+
+#: ui/ServerSettingsDialog.ui:143
+msgid "Allow _remote administration"
+msgstr "Lohke _gáiddus hálddašeapmi"
+
+#: ui/ServerSettingsDialog.ui:159
+msgid "Allow _users to cancel any job (not just their own)"
+msgstr "Lohke _geavaheaddjiid gaskkalduhttit buot bargguid (ii dušše iežas)"
+
+#: ui/ServerSettingsDialog.ui:175
+msgid "Save _debugging information for troubleshooting"
+msgstr "Vurke _debugging dieđuid váttisvuođaid čoavddimii"
+
+#: ui/ServerSettingsDialog.ui:213
+msgid "Do not preserve job history"
+msgstr "Ale seastá barggu historjjá"
+
+#: ui/ServerSettingsDialog.ui:228
+msgid "Preserve job history but not files"
+msgstr "Seastá barggu historjjá muhto ii fiillaid"
+
+#: ui/ServerSettingsDialog.ui:244
+msgid "Preserve job files (allow reprinting)"
+msgstr "Seastá barggu fiillaid (lohke ođđasit bajilčállima)"
+
+#: ui/ServerSettingsDialog.ui:264
+msgid "<b>Job history</b>"
+msgstr "<b>Barggu historjá</b>"
+
+#: ui/ServerSettingsDialog.ui:292
+msgid ""
+"Usually print servers broadcast their queues. Specify print servers below to "
+"periodically ask for queues instead."
+msgstr ""
+"Dábálaččat bajilčállinfápmudoahtit giettejit vuoruid. Definere "
+"bajilčállinfápmudoahtit vuolde vai áigeguovdilis jearrat vuoruid."
+
+#: ui/ServerSettingsDialog.ui:351
+msgid "Remove"
+msgstr "Sihko"
+
+#: ui/ServerSettingsDialog.ui:385
+msgid "<b>Browse servers</b>"
+msgstr "<b>Čohkke fápmudoahtit</b>"
+
+#: ui/ServerSettingsDialog.ui:402
+msgid "Advanced Server Settings"
+msgstr "Veaahkkin fápmudoahtti heivehusat"
+
+#: ui/ServerSettingsDialog.ui:421
+msgid "<b>Basic Server Settings</b>"
+msgstr "<b>Vuodđo fápmudoahtti heivehusat</b>"
+
+#: ui/SMBBrowseDialog.ui:7
+msgid "SMB Browser"
+msgstr "SMB čohkke"
+
+#: ui/statusicon_popupmenu.ui:11
+msgid "_Hide"
+msgstr "_Čiega"
+
+#: ui/statusicon_popupmenu.ui:18
+msgid "_Configure Printers"
+msgstr "_Heive printeriid"
+
+#: ui/statusicon_popupmenu.ui:33
+msgid "_Quit"
+msgstr "_Gaskkalduhte"
+
+#: ui/WaitWindow.ui:7
+msgid "Please Wait"
+msgstr "Ođast, vuorust"

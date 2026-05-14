@@ -1,0 +1,2504 @@
+# Sami messages for debian-installer.
+# Copyright (C) 2003 Software in the Public Interest, Inc.
+# This file is distributed under the same license as debian-installer.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: debian-installer\n"
+"Report-Msgid-Bugs-To: ubiquity@packages.debian.org\n"
+"POT-Creation-Date: 2023-09-19 15:58+0200\n"
+"PO-Revision-Date: 2026-05-10 22:45+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Saami <i18n-sme@lister.ping.uio.no>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:28+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+"Language: \n"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:3001
+msgid "Preparing ubuntu-drivers..."
+msgstr "Vieččamin ubuntu-drivveriid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:4001
+msgid "Connecting..."
+msgstr "Váldimin oktavuođa …"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:5001
+msgid "Connection failed."
+msgstr "Filtii oktavuođa váldit."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:6001
+msgid "Connected."
+msgstr "Jearggalaš."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:7001
+msgid "Restart to Continue"
+msgstr "Ođđasit álggat joatkkadettiin"
+
+#. Type: text
+#. Description
+#. This is used as a window title.
+#. Type: text
+#. Description
+#: ../ubiquity.templates:8001 ../ubiquity.templates:186001
+msgid "Install"
+msgstr "Sajáiduhte"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:9001
+msgid "Install (OEM mode, for manufacturers only)"
+msgstr "Sajáiduhte (OEM-modi, dušše buvttadeaddjiide)"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:10001
+msgid ""
+"You are installing in system manufacturer mode. Please enter a unique name "
+"for this batch of systems. This name will be saved on the installed system "
+"and can be used to help with bug reports."
+msgstr ""
+"Don sajáiduhtát vuogádatbuvttadeaddji moddas. Čále erenoamáš nama dán "
+"vuogádatsajáiduhtimii. Dat namma vurdojuvvo sajáiduvvan vuogádahkii ja das "
+"sáhttá leat veahkkin meattáhusdieđáhusaide."
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#. MEDIUM is a variable substituted into this string, and may be 'CD'
+#: ../ubiquity.templates:11001
+msgid ""
+"You can try ${RELEASE} without making any changes to your computer, directly "
+"from this ${MEDIUM}."
+msgstr ""
+"Don sáhtát geahččalit ${RELEASE} nu ahte it rievdda maidege iežat dihtoris, "
+"njuolgut dán ${MEDIUM}:as."
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:11001
+msgid ""
+"Or if you're ready, you can install ${RELEASE} alongside (or instead of) "
+"your current operating system.  This shouldn't take too long."
+msgstr ""
+"Dahje jos leat gárvvis, don sáhtát sajáiduhttit ${RELEASE} ovttas (dahje "
+"sadjái) dálá operatiivavuogádagain. Dát ii galgga guhká bistit."
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:12001
+msgid "Try ${RELEASE}"
+msgstr "Geahččal ${RELEASE}"
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:13001
+msgid "Install ${RELEASE}"
+msgstr "Sajáiduhttit ${RELEASE}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:14001
+msgid ""
+"You may wish to read the <a href=\"release-notes\">release notes</a> or <a "
+"href=\"update\">update this installer</a>."
+msgstr ""
+"Sáhtát lohkat <a href=\"release-notes\">ođđasatdieđáhusaid</a> dahje <a "
+"href=\"update\">ođastit dán sajáiduhttinprográmma</a>."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:15001
+msgid "You may wish to read the <a href=\"release-notes\">release notes</a>."
+msgstr "Sáhtát lohkat <a href=\"release-notes\">ođđasatdieđáhusaid</a>."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:16001
+msgid "You may wish to <a href=\"update\">update this installer</a>."
+msgstr "Sáhtát <a href=\"update\">ođastit dán sajáiduhttinprográmma</a>."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:17001
+msgid "Where are you?"
+msgstr "Gos don leat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:18001
+msgid "Keyboard layout"
+msgstr "Boallobeavdekártii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:19001
+msgid "Choose your keyboard layout:"
+msgstr "Vállje boallobeavdekártii:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:20001
+msgid "Type here to test your keyboard"
+msgstr "Čále dása geahččalit iežat boallobeavddi."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:21001
+msgid "Detect Keyboard Layout"
+msgstr "Gávnnahit Boallobeavdekártii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:22001
+msgid "Detect Keyboard Layout..."
+msgstr "Gávnnahit Boallobeavdekártii..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:23001
+msgid "Please press one of the following keys:"
+msgstr "Leage buorre ja coahkkal okta čuovvovaš boaluin:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:24001
+msgid "Is the following key present on your keyboard?"
+msgstr "Lea go čuovvovaš boallu iežat boallobeavddis?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:25001
+msgid "Who are you?"
+msgstr "Gii don leat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:26001
+msgid "Your name:"
+msgstr "Iežat namma:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:27001
+msgid "Pick a username:"
+msgstr "Vállje geavaheaddjinama:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:28001
+msgid ""
+"&lt;small&gt;If more than one person will use this computer, you can set up "
+"multiple accounts after installation.&lt;/small&gt;"
+msgstr ""
+"&lt;small&gt;Jos eanet go okta olmmoš geavaha dán dihtora, sáhtát "
+"sajáiduhttin maŋŋá ráhkadit máŋga kontu.&lt;/small&gt;"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:29001
+msgid "Must start with a lower-case letter."
+msgstr "Galggašii álgit smávva bustávaiguin."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:30001
+msgid ""
+"May only contain lower-case letters, digits, hyphens, and underscores."
+msgstr ""
+"Oaivvilduvvon sisttisdoallat dušše smávva bustávaid, numero, sádde- ja "
+"vuollestávvaliid."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:31001
+msgid "Skip"
+msgstr "Njuikes"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:32001
+msgid "Choose a password:"
+msgstr "Vállje beassansátni:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:33001
+msgid ""
+"&lt;small&gt;Enter the same password twice, so that it can be checked for "
+"typing errors.&lt;/small&gt;"
+msgstr ""
+"&lt;small&gt;Čále seamma beassansáni guktii, vai sáhttá dárkkistit "
+"čállinmeattáhusaid.&lt;/small&gt;"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:34001
+msgid "Password"
+msgstr "Beassansátni"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:35001
+msgid "Confirm password"
+msgstr "Nanne beassansátni"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:36001
+msgid "Confirm your password:"
+msgstr "Duođaš beassansáni:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:37001
+msgid "Your computer's name:"
+msgstr "Du dihtora namma:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:38001
+msgid "The name it uses when it talks to other computers."
+msgstr "Namma man dat geavaha go áššáskii eará dihtoriiguin."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:39001
+msgid "Must be between 1 and 63 characters long."
+msgstr "Galggašii leat 1 ja 63 bustáva gaskkas guhki."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:40001
+msgid "May only contain letters, digits, hyphens, and dots."
+msgstr ""
+"Oaivvilduvvon sisttisdoallat dušše bustávaid, numero, sádde- ja "
+"čuokkismeriid."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:41001
+msgid "May not start or end with a hyphen."
+msgstr "Ii oaččo álgit dahje nohkat sáddemearkkaiguin."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:42001
+msgid "May not start or end with a dot, or contain the sequence \"..\"."
+msgstr ""
+"Ii oaččo álgit dahje nohkat čuokkismeriiguin, iige sisttisdoallat "
+"bustávaortnega \"..\"."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:43001
+msgid "You are running in debugging mode. Do not use a valuable password!"
+msgstr "Don johtit debuggenmoddas. Ale geavat arvvosaš beassansáni!"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:44001 ../ubiquity.templates:343001
+msgid "Passwords do not match"
+msgstr "Beassansánit eai leat ovttamađu"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:45001 ../ubiquity.templates:344001
+msgid "Short password"
+msgstr "Oanehaš beassansánit"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:46001 ../ubiquity.templates:345001
+msgid "Weak password"
+msgstr "Heajos beassansáni"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:47001 ../ubiquity.templates:346001
+msgid "Fair password"
+msgstr "Gaskageardán beassansátni"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:48001 ../ubiquity.templates:347001
+msgid "Good password"
+msgstr "Buorre beassansátni"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:49001 ../ubiquity.templates:348001
+msgid "Strong password"
+msgstr "Gievrras beassansáni"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:50001
+msgid "Log in automatically"
+msgstr "Logge sisa automáhtalaččat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:51001
+msgid "Require my password to log in"
+msgstr "Gáibidit beassansáni sisaloggema várás."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:52001
+msgid "Installation type"
+msgstr "Sajáiduhttin šládja"
+
+#. Type: text
+#. Description
+#. SIZE is a variable substituted into this string, and may be '100 GB'
+#: ../ubiquity.templates:53001
+msgid "Files (${SIZE})"
+msgstr "Fiillat (${SIZE})"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:54001
+msgid "Where would you like to install Kubuntu?"
+msgstr "Gosa háliidat sajáiduhttit Kubuntu?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:55001
+msgid "Prepare partitions"
+msgstr "Ráhkadahte partišuvnnaid"
+
+#. Type: text
+#. Description
+#. This is used as a button label, and should be translated as an action.
+#. Omit the [ ... ] from the translation.
+#: ../ubiquity.templates:56001
+msgid "_Restart[ action ]"
+msgstr "_Ođđasit álggahit[ action ]"
+
+#. Type: text
+#. Description
+#. This is used as a button label, and should be translated as an action.
+#. Omit the [ ... ] from the translation.
+#: ../ubiquity.templates:57001
+msgid "_Install Now[ action ]"
+msgstr "_Sajáiduhtte Dál[ action ]"
+
+#. Type: title
+#. Description
+#: ../ubiquity.templates:58001
+msgid "Quit the installation?"
+msgstr "Heaittihit sajáiduhttin?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:59001
+msgid "Do you really want to quit the installation now?"
+msgstr "Háliidatgo duođaid heaittihit sajáiduhttima dál?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:60001
+msgid "Bootloader install failed"
+msgstr "Boahtteláddi sajáiduhttin filtii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:61001
+msgid ""
+"Sorry, an error occurred and it was not possible to install the bootloader "
+"at the specified location."
+msgstr ""
+"Ándagassii, meattáhus dáhpáhuvai ja ii sáhttán sajáiduhttit boahtteláddi "
+"dihto báikái."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:62001
+msgid "Choose a different device to install the bootloader on:"
+msgstr "Vállje eará ovttadaga masa sajáiduhttit boahtteláddi:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:63001
+msgid "Continue without a bootloader."
+msgstr "Joatkkit boahtteládi haga."
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:64001
+msgid ""
+"You will need to manually install a bootloader in order to start ${RELEASE}."
+msgstr ""
+"Dutnje dárbbašuvvo gieđaldat sajáiduhttit boahtteláddi vai sáhtát álggahit "
+"${RELEASE}."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:65001
+msgid "Cancel the installation."
+msgstr "Gáhttet sajáiduhttima."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:66001
+msgid "This may leave your computer unable to boot."
+msgstr "Dát sáhttá dahkat ahte du dihtor ii sáhte álggahuvvat."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:67001
+msgid "How would you like to proceed?"
+msgstr "Mii háliidat bargat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:68001
+msgid "_Skip"
+msgstr "_Njuikke"
+
+#. Type: title
+#. Description
+#: ../ubiquity.templates:69001
+msgid "Installation Complete"
+msgstr "Sajáiduhttin gárvvis"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:70001
+msgid "Continue Testing"
+msgstr "Joatkit geahččaleami"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:71001
+msgid "Restart Now"
+msgstr "Álggat ođđasit Dál"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:72001
+msgid "Shutdown Now"
+msgstr "Jaddat Dál"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:74001 ../ubiquity.templates:75001
+msgid "Installer crashed"
+msgstr "Installerejeaddji heađastii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:76001
+msgid ""
+"We're sorry; the installer crashed. After you close this window, we'll allow "
+"you to file a bug report using the integrated bug reporting tool. This will "
+"gather information about your system and your installation process. The "
+"details will be sent to our bug tracker and a developer will attend to the "
+"problem as soon as possible."
+msgstr ""
+"Ándagassii; sajáiduhttinprográmma heađastii. Maŋŋá go heaittiha dán láse, "
+"mii doarijut du dieđihit meattáhusaid integerejuvvon reaidduiguin. Dat "
+"čoakká dieđuid du vuogádaga ja sajáiduhttinproseassa birra. Dieđut "
+"sáddejuvvojit min meattáhusbáŋkui ja ráhkadeaddji čuovvola dáhpáhusa nu "
+"johtilit go vejolaš."
+
+#. Type: text
+#. Description
+#. An indicator menu item.  The underscore goes before an accelerator key.
+#: ../ubiquity.templates:77001
+msgid "_High Contrast"
+msgstr "_Alla kontrasta"
+
+#. Type: text
+#. Description
+#. An indicator menu item.  The underscore goes before an accelerator key.
+#: ../ubiquity.templates:78001
+msgid "_Screen Reader"
+msgstr "_Čájáhuslohkki"
+
+#. Type: text
+#. Description
+#. An indicator menu item.  The underscore goes before an accelerator key.
+#: ../ubiquity.templates:79001
+msgid "_Keyboard Modifiers"
+msgstr "_Boallomolssodat"
+
+#. Type: text
+#. Description
+#. An indicator menu item.  The underscore goes before an accelerator key.
+#: ../ubiquity.templates:80001
+msgid "_On-screen Keyboard"
+msgstr "_Čájáhusboallobeavdi"
+
+#. Type: text
+#. Description
+#. An action, displayed on a button or as a menu item.
+#: ../ubiquity.templates:81001
+msgid "New Partition Table..."
+msgstr "Ođđa partišuvdna tabealla..."
+
+#. Type: text
+#. Description
+#. An action, displayed on a button or as a menu item.
+#: ../ubiquity.templates:82001
+msgid "Add..."
+msgstr "Lasit…"
+
+#. Type: text
+#. Description
+#. An action, displayed on a button or as a menu item.
+#: ../ubiquity.templates:83001
+msgid "Change..."
+msgstr "Rievdat…"
+
+#. Type: text
+#. Description
+#. An action, displayed on a button or as a menu item.
+#: ../ubiquity.templates:84001
+msgid "Delete"
+msgstr "Sihko"
+
+#. Type: text
+#. Description
+#. An action, displayed on a button or as a menu item.
+#. Type: text
+#. Description
+#: ../ubiquity.templates:85001 ../ubiquity.templates:306001
+msgid "Revert"
+msgstr "Máhcat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:86001
+msgid "Recalculating partitions..."
+msgstr "Máhcahit ođđasit rehkenastimin partišuvnnaid..."
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner.
+#: ../ubiquity.templates:87001
+msgid "Device"
+msgstr "Ovttadat"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner. Indicates how the partition is to be
+#. used (ext2, swap, etc.).
+#: ../ubiquity.templates:88001
+msgid "Type"
+msgstr "Šládja"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner.
+#: ../ubiquity.templates:89001
+msgid "Mount point"
+msgstr "Čatnanbáiki"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner.
+#: ../ubiquity.templates:90001
+msgid "Format?"
+msgstr "Formáhtain?"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner.
+#: ../ubiquity.templates:91001
+msgid "Size"
+msgstr "Sturrodaga"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner. Indicates how much of the space on
+#. this partition is used by data.
+#: ../ubiquity.templates:92001
+msgid "Used"
+msgstr "Geavahuvvon"
+
+#. Type: text
+#. Description
+#. A column heading in the partitioner.
+#: ../ubiquity.templates:93001
+msgid "System"
+msgstr "Vuogádat"
+
+#. Type: text
+#. Description
+#. Indicates unpartitioned free space on a disk.
+#: ../ubiquity.templates:94001
+msgid "free space"
+msgstr "friddja sadji"
+
+#. Type: text
+#. Description
+#. Indicates that we do not know how much space is used on this partition.
+#: ../ubiquity.templates:95001
+msgid "unknown"
+msgstr "amas"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:96001
+msgid "Create partition"
+msgstr "Ráhkadahte partišuvnna"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:97001
+msgid "Size:"
+msgstr "Sturrodat:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:98001
+msgid "Beginning of this space"
+msgstr "Dán sáji álgu"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:99001
+msgid "End of this space"
+msgstr "Dán sáji loahpá"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:100001
+msgid "Primary"
+msgstr "Primára"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:101001
+msgid "Logical"
+msgstr "Logalaš"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:102001
+msgid "Edit partition"
+msgstr "Rievdat partišuvnna"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:103001
+msgid "Edit a partition"
+msgstr "Rievdat partišuvnna"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:104001
+msgid "Boot loader"
+msgstr "Boahtteláddi"
+
+#. Type: text
+#. Description
+#. RELEASE is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:105001
+msgid ""
+"Installation has finished.  You can continue testing ${RELEASE} now, but "
+"until you restart the computer, any changes you make or documents you save "
+"will not be preserved."
+msgstr ""
+"Sajáiduhttin lea válmmas. Don sáhtát joatkit geahččaleami ${RELEASE} dál, "
+"muhto dassážii go ođđasit álggahat dihtora, rievdadusat maid dahkat dahje "
+"dokumeanttat maid vurdet eai seailluhuvvo."
+
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#: ../ubiquity.templates:106001
+msgid "Go Back"
+msgstr "Máhca"
+
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#: ../ubiquity.templates:107001 ../ubiquity.templates:110001
+msgid "Continue"
+msgstr "Joatkke"
+
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#: ../ubiquity.templates:108001
+msgid "Connect"
+msgstr "Laktašeamen"
+
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#: ../ubiquity.templates:109001
+msgid "Stop"
+msgstr "Bisset"
+
+#. Type: text
+#. Description
+#. Translators, this text will appear on a button, so KEEP IT SHORT
+#: ../ubiquity.templates:111001
+msgid "Continue in UEFI mode"
+msgstr "Joatkke UEFI-moddis"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:112001
+msgid ""
+"Installation is complete. You need to restart the computer in order to use "
+"the new installation."
+msgstr ""
+"Sajáiduhttin lea gárvvis. Don dárbbašat ođđasit álggahit dihtora vai sáhtát "
+"geavahit ođđa sajáiduhttima."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:113001
+msgid "Verifying the installation configuration..."
+msgstr "Duođaštimin sajáiduhttima heivehusa..."
+
+#. Type: title
+#. Description
+#: ../ubiquity.templates:114001
+msgid "Installing system"
+msgstr "Sajáiduhttimin vuogádaga"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:115001
+msgid "Finding the distribution to copy..."
+msgstr "Gávnnamin distribušuvnna máŋgehit..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:117001
+msgid "Copying files..."
+msgstr "Máŋget fiillat..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:118001
+msgid "Almost finished copying files..."
+msgstr "Lea measta gárvvis fiillaid máŋget..."
+
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#. Type: select
+#. Description
+#: ../ubiquity.templates:119001 ../ubiquity.templates:120001
+#: ../ubiquity.templates:121001 ../ubiquity.templates:122001
+#: ../ubiquity.templates:123001
+msgid "Installation Failed"
+msgstr "Sajáiduhttin filtii"
+
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#: ../ubiquity.templates:119001 ../ubiquity.templates:120001
+#: ../ubiquity.templates:121001 ../ubiquity.templates:122001
+msgid "The installer encountered an error copying files to the hard disk:"
+msgstr ""
+"Sajáiduhttinprográmma gávnnai meattáhusa go máŋgii fiillaid garraskerrui:"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:119001
+msgid ""
+"This is due to there being insufficient disk space for the install to "
+"complete on the target partition.  Please run the installer again and select "
+"a larger partition to install into."
+msgstr ""
+"Dát lea das go ii leat doarvái skearrusadji vai sajáiduhttin sáhttá "
+"gárvvistit dihto partišuvnna ala. Vuolggat sajáiduhttinprográmma ođđasit ja "
+"vállje stuorát partišuvnna masa sajáiduhttit."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:120001
+msgid ""
+"This is often due to a faulty CD/DVD disk or drive. It may help to clean the "
+"CD/DVD, to burn the CD/DVD at a lower speed, or to clean the CD/DVD drive "
+"lens (cleaning kits are often available from electronics suppliers)."
+msgstr ""
+"Dát lea dábálaččat das go CD/DVD-skearru dahje -čoavdda lea billašuvvan. "
+"Sáhttá leat ávki buhtistit CD/DVD-skearu, boaldit CD/DVD-skearu unnit "
+"leahttovuođas, dahje buhtistit CD/DVD-čoavddaga linssa (buhtistangalggat "
+"leat dábálaččat ožžon elektrovuorkážiin)."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:121001
+msgid ""
+"This is often due to a faulty hard disk. It may help to check whether the "
+"hard disk is old and in need of replacement, or to move the system to a "
+"cooler environment."
+msgstr ""
+"Dát lea dábálaččat das go garraskearru lea billašuvvan. Sáhttá leat ávki "
+"dárkkistit jos garraskearru lea boaris ja dárbbaša molssodit, dahje sirdit "
+"vuogádaga golgi birrasii."
+
+#. Type: error
+#. Description
+#. This is used when we don't know whether the CD/DVD or the hard disk is at
+#. fault.
+#. Type: select
+#. Description
+#. This is used when there was an md5 mismatch during copying, meaning that
+#. the source file and destination file are not equal.
+#: ../ubiquity.templates:122001 ../ubiquity.templates:123001
+msgid ""
+"This is often due to a faulty CD/DVD disk or drive, or a faulty hard disk. "
+"It may help to clean the CD/DVD, to burn the CD/DVD at a lower speed, to "
+"clean the CD/DVD drive lens (cleaning kits are often available from "
+"electronics suppliers), to check whether the hard disk is old and in need of "
+"replacement, or to move the system to a cooler environment."
+msgstr ""
+"Dát lea dábálaččat das go CD/DVD-skearru dahje -čoavdda lea billašuvvan, "
+"dahje garraskearru. Sáhttá leat ávki buhtistit CD/DVD-skearu, boaldit CD/DVD-"
+"skearu unnit leahttovuođas, buhtistit CD/DVD-čoavddaga linssa "
+"(buhtistangalggat leat dábálaččat ožžon elektrovuorkážiin), dárkkistit jos "
+"garraskearru lea boaris ja dárbbaša molssodit, dahje sirdit vuogádaga golgi "
+"birrasii."
+
+#. Type: select
+#. Description
+#: ../ubiquity.templates:123001
+msgid "The following file did not match its source copy on the CD/DVD:"
+msgstr "Čuovvovaš fiila ii leat seammalágan go gáldomáŋggus CD/DVD:s:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:124001
+msgid "Copying installation logs..."
+msgstr "Máŋget sajáiduhttinloggaid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:125001
+msgid "Configuring target system..."
+msgstr "Heiveheapmin dábálašvuogádaga..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:126001
+msgid "Configuring system locales..."
+msgstr "Heiveheapmin vuogádaga lokálanastin..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:127001
+msgid "Configuring apt..."
+msgstr "Heiveheamen apt..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:128001
+msgid "Configuring time zone..."
+msgstr "Heiveheamen áigeavádat..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:129001
+msgid "Configuring keyboard..."
+msgstr "Heiveheamen boallobeavdi..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:130001
+msgid "Creating user..."
+msgstr "Ráhkadeamen geavaheaddji..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:131001
+msgid "Configuring hardware..."
+msgstr "Heiveheamen mašiidna..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:132001
+msgid "Installing third-party software..."
+msgstr "Sajáiduhttimin goalmmát-oasbeliid prográmmagálvvu..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:133001
+msgid "Configuring network..."
+msgstr "Heiveheamen fierpmádat..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:134001
+msgid "Configuring boot loader..."
+msgstr "Heiveheapmin boahtteládi..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:135001
+msgid "Configuring Active Directory..."
+msgstr "Heiveheapmin Aktiiva Direktora..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:136001
+msgid "Saving installed packages..."
+msgstr "Vurkeheapmin sajáiduvvan páhkaid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:137001
+msgid "Restoring previously installed packages..."
+msgstr "Máhcaheapmin ovddeš sajáiduvvan páhkaid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:138001
+msgid "Installing additional packages..."
+msgstr "Sajáiduhttimin lassipáhkaid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:139001
+msgid "Checking for packages to install..."
+msgstr "Dárkkisteapmi páhkaid várás maid galgá sajáiduhttit..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:140001
+msgid "Removing extra packages..."
+msgstr "Sihkkoheapmin liigepáhkaid..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:141001
+msgid "Checking for packages to remove..."
+msgstr "Dárkkisteapmi páhkaid várás maid galgá sihkkut..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:142001
+msgid "Downloading packages (${TIME} remaining)..."
+msgstr "Viežžamin páhkaid (${TIME} báhcá)..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:143001
+msgid "Downloading package lists..."
+msgstr "Viežžamin páhkalisttu..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:144001
+msgid "Downloading package lists (${TIME} remaining)..."
+msgstr "Viežžamin páhkalisttu (${TIME} báhcá)..."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:146001
+msgid "Error installing ${PACKAGE}"
+msgstr "Meattáhus sajáiduhttit ${PACKAGE}"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:147001
+msgid "Error removing ${PACKAGE}"
+msgstr "Meattáhus sihkkut ${PACKAGE}"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:148001
+msgid "Error while installing packages"
+msgstr "Meattáhus páhkaid sajáiduhttimis"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:148001
+msgid "An error occurred while installing packages:"
+msgstr "Meattáhus dáhpáhuvai páhkaid sajáiduhttimis:"
+
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#: ../ubiquity.templates:148001 ../ubiquity.templates:149001
+msgid "The following packages are in a broken state:"
+msgstr "Čuovvovaš páhkat leat billašuvvan ortnegis:"
+
+#. Type: error
+#. Description
+#. Type: error
+#. Description
+#: ../ubiquity.templates:148001 ../ubiquity.templates:149001
+msgid ""
+"This may be due to using an old installer image, or it may be due to a bug "
+"in some of the packages listed above. More details may be found in "
+"/var/log/syslog. The installer will try to continue anyway, but may fail at "
+"a later point, and will not be able to install or remove other packages "
+"(possibly including itself) from the installed system. You should first look "
+"for newer versions of your installer image, or failing that report the "
+"problem to your distributor."
+msgstr ""
+"Dát sáhttá leat das go geavahuvvo boares sajáiduhttinmynda, dahje lea "
+"meattáhus muhtun badjel namuhuvvon páhkas. Lasidieđuid gávdná "
+"/var/log/syslog. Sajáiduhttinprográmma geahččalá joatkit goittotge, muhto "
+"sáhttá filtit maŋŋel, iige sáhte sajáiduhttit dahje sihkkut eará páhkaid (ja "
+"vejolaččat maiddái iežas) sajáiduvvan vuogádagas. Don galggašii vuos ohcat "
+"ođđaseamos veršuvnna sajáiduhttinmyndas, dahje jos dat ii leat vejolaš, "
+"dieđihit váttisvuođa distributorii."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:149001
+msgid "Error while removing packages"
+msgstr "Meattáhus páhkaid sihkkumis"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:149001
+msgid "An error occurred while removing packages:"
+msgstr "Meattáhus dáhpáhuvai páhkaid sihkkumis:"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:150001
+msgid "Error copying network configuration"
+msgstr "Meattáhus fierpmádatheivehusa máŋgehis"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:150001
+msgid ""
+"An error occurred while copying the network settings.  The installation will "
+"continue, but the network configuration will have to be set up again in the "
+"installed system."
+msgstr ""
+"Meattáhus dáhpáhuvai go máŋgii fierpmádatheivehusaid. Sajáiduhttin joatká, "
+"muhto fierpmádatheivehus ferte bidjat ođđasit sajáiduvvan vuogádahkii."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:151001
+msgid "Error copying bluetooth configuration"
+msgstr "Meattáhus bluetooth-heivehusa máŋgehis"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:151001
+msgid ""
+"An error occurred while copying the bluetooth settings.  The installation "
+"will continue, but the bluetooth configuration will have to be set up again "
+"in the installed system."
+msgstr ""
+"Meattáhus dáhpáhuvai go máŋgii bluetooth-heivehusaid. Sajáiduhttin joatká, "
+"muhto bluetooth-heivehus ferte bidjat ođđasit sajáiduvvan vuogádahkii."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:152001
+msgid "Error configuring connection to Active Directory"
+msgstr "Meattáhus heivehit čatnaseami Aktiiva Direktorii"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:152001
+msgid ""
+"Sorry, Active Directory can't be set up at the moment. Once your system is "
+"up and running, visit help.ubuntu.com/activedirectory for help."
+msgstr ""
+"Ándagassii, Aktiiva Direktora ii sáhte biddjot dál. Go vuogádat lea doaibmi, "
+"geahččal help.ubuntu.com/activedirectory veahki várás."
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+msgid "Error setting LUKS recovery key"
+msgstr "Meattáhus biddjot LUKS máhcahangalčča"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+msgid ""
+"An error occurred while setting the recovery key.  The installation will "
+"continue, but you may have to manually add the recovery key in the installed "
+"system with the command:"
+msgstr ""
+"Meattáhus dáhpáhuvai máhcahangalčča biddjomis. Sajáiduhttin joatká, muhto "
+"don vejolaččat fertet gieđaldat lasihit máhcahangalčča sajáiduvvan "
+"vuogádahkii dainna gomiin:"
+
+#. Type: error
+#. Description
+#: ../ubiquity.templates:153001
+msgid "cryptsetup luksAddKey device_name"
+msgstr "cryptsetup luksAddKey ovttadatnamma"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:157001
+msgid "Calculating files to skip copying..."
+msgstr "Rehkenastimin fiillaid maid galgá badjelit..."
+
+#. Type: title
+#. Description
+#: ../ubiquity.templates:158001
+msgid "Installing language packs"
+msgstr "Sajáiduhttimin giellapáhkaid"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:159001
+msgid "Downloading language packs (${TIME} remaining)..."
+msgstr "Viežžamin giellapáhkaid (${TIME} báhcá)..."
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:168001
+msgid "Failed to unmount partitions"
+msgstr "Ii sáhttán galgat partišuvnnaid"
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:168001
+msgid ""
+"The installer needs to commit changes to partition tables, but cannot do so "
+"because partitions on the following mount points could not be unmounted:"
+msgstr ""
+"Sajáiduhttinprográmma dárbbaša dahkat rievdadusaid partišuvdantabeallaide, "
+"muhto ii sáhte dasgo partišuvnnat čuovvovaš čatnanbáikkiin eai sáhttán "
+"galggahuvvot:"
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:168001
+msgid "Please close any applications using these mount points."
+msgstr ""
+"Leage buorre ja devde buot applikationat mat geavahit dáid čatnanbáikkiid."
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:168001
+msgid ""
+"Would you like the installer to try to unmount these partitions again?"
+msgstr ""
+"Háliidatgo ahte sajáiduhttinprográmma geahččalii ođđasit gálgget dáid "
+"partišuvnnaid?"
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:174001
+msgid "Do you want to return to the partitioner?"
+msgstr "Háliidatgo máhccat partišuvdnareiduide?"
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:174001
+msgid ""
+"Some of the partitions you created are too small.  Please make the following "
+"partitions at least this large:"
+msgstr ""
+"Muhtun partišuvnnat maid ráhkadehkot leat menddo unnit. Leage buorre ja "
+"dahke čuovvovaš partišuvnnaid unnimustá nu stuoris go:"
+
+#. Type: boolean
+#. Description
+#: ../ubiquity.templates:174001
+msgid ""
+"If you do not go back to the partitioner and increase the size of these "
+"partitions, the installation may fail."
+msgstr ""
+"Jos it máhca partišuvdnareiduide ja lasit dáid partišuvnnaid sturrodaga, "
+"sáhttá sajáiduhttin filtit."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:176001
+msgid "System Configuration"
+msgstr "Vuogádatheivehus"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:177001 ../ubiquity.templates:259001
+msgid "Welcome"
+msgstr "Bures boahtin"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:178001
+msgid "Network configuration"
+msgstr "Fierpmádatheivehusain"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:179001
+msgid "Language"
+msgstr "Giella"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:180001 ../ubiquity.templates:204001
+msgid "Wireless"
+msgstr "Árpu erret fierpmádat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:181001
+msgid "Software"
+msgstr "Prográmmagálvu"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:182001
+msgid "Timezone"
+msgstr "Áigeávadat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:183001
+msgid "Keyboard"
+msgstr "Boallobeavdi"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:184001
+msgid "Disk Setup"
+msgstr "Skearroheivehus"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:185001
+msgid "User Info"
+msgstr "Geavaheaddjedieđut"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:187001
+msgid "installation process"
+msgstr "sajáiduhttinproseassa"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:189001
+msgid "Checking for installer updates"
+msgstr "Dárkkisteapmi sajáiduhttinprográmma ođastusaid"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:190001
+msgid "Reading package information"
+msgstr "Loggen páhkaid dieđuid"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:191001
+msgid "Updating package information"
+msgstr "Ođasteapmi páhkaid dieđuid"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:192001
+msgid "File ${INDEX} of ${TOTAL} at ${SPEED}/s"
+msgstr "Fiila ${INDEX} / ${TOTAL} ${SPEED}/s"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:193001
+msgid "File ${INDEX} of ${TOTAL}"
+msgstr "Fiila ${INDEX} / ${TOTAL}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:194001
+msgid "Installing update"
+msgstr "Sajáiduhttimin ođastusa"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:195001
+msgid "Error updating installer"
+msgstr "Meattáhus ođastit sajáiduhttinprográmma"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:195001
+msgid "The installer encountered an error while trying to update itself:"
+msgstr ""
+"Sajáiduhttinprográmma gávnnai meattáhusa go geahččalii ođastit iežas:"
+
+#. Type: text
+#. Description
+#. Translated acronym for Universal Serial Bus.
+#: ../ubiquity.templates:196001
+msgid "USB disk"
+msgstr "USB-skearru"
+
+#. Type: text
+#. Description
+#. Translated acronym for Compact Disc.
+#: ../ubiquity.templates:197001
+msgid "CD"
+msgstr "CD"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:198001
+msgid ""
+"Please choose the language to use for the install process. This language "
+"will be the default language for this computer."
+msgstr ""
+"Vállje giella mii geavahuvvo sajáiduhttinproseassas. Dát giella šaddá "
+"dábálašgiellan dán dihtorii."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:199001
+msgid ""
+"Please choose the language used for the configuration process. This language "
+"will be the default language for this computer."
+msgstr ""
+"Vállje giella mii geavahuvvo heivehusproseassas. Dát giella šaddá "
+"dábálašgiellan dán dihtorii."
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:200001 ../ubiquity.templates:201001
+msgid "Installation failed"
+msgstr "Sajáiduhttin filtii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:200001
+msgid ""
+"The installer encountered an unrecoverable error.  A desktop session will "
+"now be run so that you may investigate the problem or try installing again."
+msgstr ""
+"Sajáiduhttinprográmma gávnnai meattáhusa mii ii sáhte divoduvvot. "
+"Čállinbáddi álgá dál vai sáhtát dutkat meattáhusa dahje geahččalit ođđasit "
+"sajáiduhttit."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:201001
+msgid "The installer encountered an unrecoverable error and will now reboot."
+msgstr ""
+"Sajáiduhttinprográmma gávnnai meattáhusa mii ii sáhte divoduvvot ja ođđasit "
+"álggaha dál."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:203001
+msgid "Updates and other software"
+msgstr "Ođđasteamit ja eará prográmmagálvu"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:205001
+msgid ""
+"Connecting this computer to a Wi-Fi network allows you to install third-"
+"party software, download updates, automatically detect your timezone, and "
+"install full support for your language."
+msgstr ""
+"Go čátná dán dihtora Wi-Fi-fierpmádahkii, sáhtát sajáiduhttit goalmmát-"
+"oasbeliid prográmmagálvvu, viežžat ođđastusaid, automáhtalaččat gávdnat "
+"áigeavádaga, ja sajáiduhttit dievas doarjaga iežat gillii."
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:206001 ../ubiquity.templates:328001
+msgid "Password:"
+msgstr "Beassansátni:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:207001
+msgid "Display password"
+msgstr "Čájet beassansáni"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:208001
+msgid "I don't want to connect to a Wi-Fi network right now"
+msgstr "In háliit čatnat Wi-Fi-fierpmádahkii dál"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:209001
+msgid "Connect to this network"
+msgstr "Čána dán fierpmádahkii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:215001
+msgid "Select drive:"
+msgstr "Vállje girjji:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:216001
+msgid "Allocate drive space by dragging the divider below:"
+msgstr "Juoge girjjesaji sáddemis gaskamuša vulobealis:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:217001
+msgid "The entire disk will be used:"
+msgstr "Olles skearru geavahuvvo:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:218001
+#, no-c-format
+msgid ""
+"<small>%d smaller partitions are hidden, use the <a href=\"\">advanced "
+"partitioning tool</a> for more control</small>"
+msgstr ""
+"<small>%d unnit partišuvnna leat čihkkon, geavat <a href=\"\">dássevaš "
+"partišuvdnareaiddu</a> eanet hálddašeapmái</small>"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:219001
+msgid ""
+"<small>1 smaller partition is hidden, use the <a href=\"\">advanced "
+"partitioning tool</a> for more control</small>"
+msgstr ""
+"<small>1 unnit partišuvdna lea čihkkojuvvon, geavat <a href=\"\">dássevaš "
+"partišuvdnareaiddu</a> eanet hálddašeapmái</small>"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:220001
+#, no-c-format
+msgid ""
+"%d partitions will be deleted, use the <a href=\"\">advanced partitioning "
+"tool</a> for more control"
+msgstr ""
+"%d partišuvnna sihkkut, geavat <a href=\"\">dássevaš partišuvdnareaiddu</a> "
+"eanet hálddašeapmái"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:221001
+msgid ""
+"1 partition will be deleted, use the <a href=\"\">advanced partitioning "
+"tool</a> for more control"
+msgstr ""
+"1 partišuvdna sihkkut, geavat <a href=\"\">dássevaš partišuvdnareaiddu</a> "
+"eanet hálddašeapmái"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:222001
+msgid "Split Largest Partition"
+msgstr "Juoge stuorámus partišuvnna"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:224001
+msgid "For best results, please ensure that this computer:"
+msgstr "Vai oččot buoremus boađusa, veahket ahte dát dihtor:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:225001
+msgid "Sorry"
+msgstr "Ándagassii"
+
+#. Type: text
+#. Description
+#. RST means "Rapid Storage Technology". Don't translate it.
+#: ../ubiquity.templates:226001
+msgid "Turn off RST"
+msgstr "Čájet RST:a"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:227001
+msgid ""
+"This computer uses Intel RST (Rapid Storage Technology). You need to turn "
+"off RST before installing Ubuntu. For instructions, open this page on a "
+"phone or other device: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+msgstr ""
+"Dát dihtor geavaha Intel RST (Rapid Storage Technology). Dutnje dárbbašuvvo "
+"čájihit RST:a ovdal go sajáiduhtát Ubuntu. Várás dieđuid, rabá dán siiddu "
+"telefovnnas dahje eará ovttadagas: <a "
+"href=\"https://help.ubuntu.com/rst\">help.ubuntu.com/rst</a>"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:228001
+msgid "Turn off BitLocker"
+msgstr "Čájet BitLocker:a"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:229001
+msgid ""
+"This computer uses Windows BitLocker encryption. You need to turn off "
+"BitLocker in Windows before installing Ubuntu. For instructions, open this "
+"page on a phone or other device: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+msgstr ""
+"Dát dihtor geavaha Windows BitLocker-krypptena. Dutnje dárbbašuvvo čájihit "
+"BitLocker:a Windowsas ovdal go sajáiduhtát Ubuntu. Várás dieđuid, rabá dán "
+"siiddu telefovnnas dahje eará ovttadagas: <a "
+"href=\"https://help.ubuntu.com/bitlocker\">help.ubuntu.com/bitlocker</a>"
+
+#. Type: text
+#. Description
+#. SIZE is a variable substituted into this string, and may be '3.7 GB'
+#. RELEASE is a variable substituted into this string, the Ubuntu flavor'
+#: ../ubiquity.templates:230001
+msgid "You need at least ${SIZE} disk space to install ${RELEASE}."
+msgstr "Don dárbbašat unnimustá ${SIZE} skearrusaji ${RELEASE} sajáiduhttit."
+
+#. Type: text
+#. Description
+#. SIZE is a variable substituted into this string, and may be '3.7 GB'
+#: ../ubiquity.templates:231001
+msgid "This computer has only ${SIZE}."
+msgstr "Dán dihtoris lea dušše ${SIZE}."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:232001
+msgid "is plugged in to a power source"
+msgstr "lea čuldon elektrii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:233001
+msgid "is connected to the Internet"
+msgstr "lea čatnon internettii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:234001
+msgid ""
+"This software is subject to license terms included with its documentation. "
+"Some is proprietary."
+msgstr ""
+"Dát prográmmagálvu álggaha liseanssa eavttuide mat čuovvut su "
+"dokumentašuvnna. Muhtun gálvu lea propráridár."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:235001
+msgid ""
+"Install third-party software for graphics and Wi-Fi hardware and additional "
+"media formats"
+msgstr ""
+"Sajáiduhte goalmmát-oasbeliid prográmmagálvvu gráfihkka- ja Wi-Fi-"
+"jođiheddjiide ja lassimediaformáhtaid"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:236001
+msgid "Download updates while installing ${RELEASE}"
+msgstr "Viečča ođđastusaid go sajáiduhtát ${RELEASE}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:237001
+msgid "This saves time after installation."
+msgstr "Dát seailluha áiggi maŋŋá sajáiduhttima."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:238001
+msgid "Not available because there is no Internet connection."
+msgstr "Ii leat oažžumis dasgo internettovttaláddii ii leat."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:239001
+msgid "What apps would you like to install to start with?"
+msgstr "Maid prográmmaid háliidat sajáiduhttit álgošii?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:240001
+msgid "Which applications would you like to start with?"
+msgstr "Maid applikationaid háliidat álgit?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:241001
+msgid "Minimal installation"
+msgstr "Minimála sajáiduhttin"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:242001
+msgid "Web browser and basic utilities."
+msgstr "Fierpmádatlogan ja vuođđoreaidut."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:243001
+msgid "Web browser plus basic utilities and applications."
+msgstr "Fierpmádatlogan, vuođđoreaidut ja applikationat."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:244001
+msgid "Normal installation"
+msgstr "Dábálaš sajáiduhttin"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:245001
+msgid "Web browser, utilities, office software, games, and media players."
+msgstr "Fierpmádatlogan, reaidut, kontorprográmmat, spealut ja mediagieddi."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:246001
+msgid ""
+"Web browser, utilities, office software, plus additional internet "
+"applications and media players."
+msgstr ""
+"Fierpmádatlogan, reaidut, kontorprográmmat, lassin internettapplikationat ja "
+"mediagieddi."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:247001
+msgid "Other options"
+msgstr "Eará eavttut"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:248001
+msgid ""
+"Installing third-party drivers requires configuring Secure Boot. To do this, "
+"you need to choose a security key now, and enter it when the system restarts."
+msgstr ""
+"Goalmmát-oasbeliid drivveriid sajáiduhttin dárbbaša heivehit Dáhkádus "
+"Boahtteválddi (Secure Boot). Dan bargat válljet dál dáhkádusčoavdaga, ja "
+"čále dan go vuogádat ođđasit álggaha."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:252001
+msgid "Layout:"
+msgstr "Fárda:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:253001
+msgid "Variant:"
+msgstr "Variašuvdna:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:254001
+msgid "Below is an image of your current layout:"
+msgstr "Vulobealde lea govva iežat dálá fárdaas:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:255001
+msgid ""
+"Select your location, so that the system can use appropriate display "
+"conventions for your country, fetch updates from sites close to you, and set "
+"the clock to the correct local time."
+msgstr ""
+"Vállje iežat báikki, vai vuogádat sáhttá geavahit heivvolaš čájehanmálle du "
+"riikkii, viežžat ođđastusaid báikkiid mat leat lahka du, ja bidjat diibmu "
+"rivttes báikeáiggii."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:256001
+msgid "Time Zone:"
+msgstr "Áigeavádat:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:257001
+msgid "Region:"
+msgstr "Guovlu:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:258001
+msgid "[type here to change]"
+msgstr "[čále dása rievdadit]"
+
+#. Type: text
+#. Description
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:261001
+msgid "Replace ${OS} with ${DISTRO}"
+msgstr "Molssoda ${OS} ${DISTRO}:in"
+
+#. Type: text
+#. Description
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#: ../ubiquity.templates:261001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete all of your "
+"${OS} programs, documents, photos, music, and any other files."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot iežat ${OS} "
+"prográmmaid, dokumeanttaid, govaid, musihka ja eará fiillaid."
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#: ../ubiquity.templates:262001
+msgid "Install ${DISTRO} alongside ${OS}"
+msgstr "Sajáiduhte ${DISTRO} ${OS}:a báldii"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:262001 ../ubiquity.templates:263001
+#: ../ubiquity.templates:266001 ../ubiquity.templates:271001
+msgid ""
+"Documents, music, and other personal files will be kept. You can choose "
+"which operating system you want each time the computer starts up."
+msgstr ""
+"Dokumeanttat, musihkka ja eará persovnnalaš fiillat seailuhuvvojit. Don "
+"sáhtát válljet makkár operatiivavuogádaga háliidat juohke háve go dihtor "
+"álggaha."
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#: ../ubiquity.templates:263001
+msgid "Install ${DISTRO} inside ${OS}"
+msgstr "Sajáiduhte ${DISTRO} ${OS}:a siskkobealde"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:264001
+msgid "Something else"
+msgstr "Juoga eará"
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:264001
+msgid ""
+"You can create or resize partitions yourself, or choose multiple partitions "
+"for ${DISTRO}."
+msgstr ""
+"Don sáhtát ieš ráhkadit dahje rievdadit partišuvnnaid sturrodaga, dahje "
+"válljet máŋga partišuvnna ${DISTRO}:ii."
+
+#. Type: text
+#. Description
+#. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
+#: ../ubiquity.templates:265001
+msgid "Erase ${CURDISTRO} and reinstall"
+msgstr "Sihko ${CURDISTRO} ja sajáiduhte ođđasit"
+
+#. Type: text
+#. Description
+#. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
+#: ../ubiquity.templates:265001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete all your "
+"${CURDISTRO} programs, documents, photos, music, and any other files."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot iežat "
+"${CURDISTRO} prográmmaid, dokumeanttaid, govaid, musihka ja eará fiillaid."
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#. VER is a variable substituted into this string, and may be '11.04'
+#. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
+#: ../ubiquity.templates:266001
+msgid "Install ${DISTRO} ${VER} alongside ${CURDISTRO}"
+msgstr "Sajáiduhte ${DISTRO} ${VER} ${CURDISTRO}:a báldii"
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:267001 ../ubiquity.templates:270001
+msgid "Erase disk and install ${DISTRO}"
+msgstr "Sihko skearru ja sajáiduhte ${DISTRO}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:267001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete any files on "
+"the disk."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot fiillaid skearrus."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:268001
+msgid "Erase everything and reinstall"
+msgstr "Sihko buot ja sajáiduhte ođđasit"
+
+#. Type: text
+#. Description
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
+#: ../ubiquity.templates:268001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete all your "
+"programs, documents, photos, music, and other files in both ${OS} and "
+"${CURDISTRO}."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot iežat "
+"prográmmaid, dokumeanttaid, govaid, musihka ja eará fiillaid sihke ${OS}:as "
+"ja ${CURDISTRO}:as."
+
+#. Type: text
+#. Description
+#. CURDISTRO is a variable substituted into this string, and may be 'Ubuntu 10.10'
+#: ../ubiquity.templates:269001
+msgid "Reinstall ${CURDISTRO}"
+msgstr "Ođđasit sajáiduhttit ${CURDISTRO}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:269001
+msgid ""
+"Documents, music, and other personal files will be kept. Installed software "
+"and system-wide settings will be cleared."
+msgstr ""
+"Dokumeanttat, musihkka ja eará persovnnalaš fiillat seailuhuvvojit. "
+"Sajáiduvvan prográmmagálvu ja ollesvuogádaga heivehusat sihkkut."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:270001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete all your "
+"programs, documents, photos, music, and any other files in all operating "
+"systems."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot iežat "
+"prográmmaid, dokumeanttaid, govaid, musihka ja eará fiillaid buot "
+"operatiivavuogádagain."
+
+#. Type: text
+#. Description
+#. DISTRO is a variable substituted into this string, and may be 'Ubuntu'
+#: ../ubiquity.templates:271001
+msgid "Install ${DISTRO} alongside them"
+msgstr "Sajáiduhte ${DISTRO} daidda báldii"
+
+#. Type: text
+#. Description
+#. OS is a variable substituted into this string, and may be 'Windows 7'
+#: ../ubiquity.templates:272001
+msgid "This computer currently has ${OS} on it. What would you like to do?"
+msgstr "Dán dihtoris lea dál ${OS}. Mii háliidat bargat?"
+
+#. Type: text
+#. Description
+#. OS1 is a variable substituted into this string, and may be 'Windows 7'
+#. OS2 is a variable substituted into this string, and may be 'Mac OS X'
+#: ../ubiquity.templates:273001
+msgid ""
+"This computer currently has ${OS1} and ${OS2} on it. What would you like to "
+"do?"
+msgstr "Dán dihtoris lea dál ${OS1} ja ${OS2}. Mii háliidat bargat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:274001
+msgid ""
+"This computer currently has multiple operating systems on it. What would you "
+"like to do?"
+msgstr ""
+"Dán dihtoris leat dál máŋga operatiivavuogádaga. Mii háliidat bargat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:275001
+msgid ""
+"This computer currently has no detected operating systems. What would you "
+"like to do?"
+msgstr ""
+"Dán dihtoris eai leat gávdnon operatiivavuogádagat. Mii háliidat bargat?"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:276001
+msgid "Before:"
+msgstr "Ovdal:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:277001
+msgid "After:"
+msgstr "Maŋŋil"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:278001
+msgid "Encrypt the new ${RELEASE} installation for security"
+msgstr "Krypter ođđa ${RELEASE} sajáiduhttima dáhkádusa várás"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:279001
+msgid "You will choose a security key in the next step."
+msgstr "Don válljet dáhkádusčoavdaga čuovvovaš mearrádusas."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:280001
+msgid "Use LVM with the new ${RELEASE} installation"
+msgstr "Geavat LVM:a ođđa ${RELEASE} sajáiduhttimii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:281001
+msgid ""
+"This will set up Logical Volume Management. It allows taking snapshots and "
+"easier partition resizing."
+msgstr ""
+"Dáin bidjá Logalaš Vuolggaedemona (LVM). Dat addá vejolašvuođa váldit "
+"govviid ja álkit rievdadit partišuvnnaid sturrodaga."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:282001
+msgid "Erase disk and use ZFS"
+msgstr "Sihko skearru ja geavat ZFS:a"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:283001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> This will delete all your files "
+"on all operating systems."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Dát sihko buot iežat fiillaid "
+"buot operatiivavuogádagain."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:285001
+msgid "Advanced Features"
+msgstr "Dássevaš dovddaldagat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:286001
+msgid "None"
+msgstr "Ii mihkkiige"
+
+#. Type: text
+#. Description
+#. Type: text
+#. Description
+#: ../ubiquity.templates:287001 ../ubiquity.templates:289001
+msgid "None selected"
+msgstr "Ii mihkkiige válljejuvvon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:288001
+msgid "Advanced features..."
+msgstr "Dássevaš dovddaldagat..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:290001
+msgid "LVM selected"
+msgstr "LVM válljejuvvon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:291001
+msgid "LVM and encryption selected"
+msgstr "LVM ja kryptering válljejuvvon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:292001
+msgid "ZFS selected"
+msgstr "ZFS válljejuvvon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:293001
+msgid "ZFS and encryption selected"
+msgstr "ZFS ja kryptering válljejuvvon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:294001
+msgid "Confirm the security key:"
+msgstr "Duođaš dáhkádusčoavdaga:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:295001
+msgid "Choose a security key:"
+msgstr "Vállje dáhkádusčoavdaga:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:296001
+msgid ""
+"Disk encryption protects your files in case you lose your computer. It "
+"requires you to enter a security key each time the computer starts up."
+msgstr ""
+"Skearru kryptering suodjala iežat fiillaid jus láhppot iežat dihtora. Dat "
+"gáibida du čállit dáhkádusčoavdaga juohke háve go dihtor álggaha."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:297001
+msgid "Any files outside of ${RELEASE} will not be encrypted."
+msgstr "Buot fiillat olggobeal ${RELEASE} eai leat krypterejuvvon."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:298001
+msgid ""
+"<span foreground=\"darkred\">Warning:</span> If you lose this security key, "
+"all data will be lost. If you need to, write down your key and keep it in a "
+"safe place elsewhere."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus:</span> Jus láhppot dán "
+"dáhkádusčoavdaga, buot dieđut láhppojit. Jus dárbbaš, čále čoavdaga ja "
+"doalat dasa dorvvolaš báikái eará sadjái."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:299001
+msgid "For more security:"
+msgstr "Lassi dáhkádusa várás:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:300001
+msgid "Overwrite empty disk space"
+msgstr "Sihko ja čále badjel guoros skearrusaji"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:301001
+msgid "The installation may take much longer."
+msgstr "Sajáiduhttin sáhttá bistit menddo guhká."
+
+#. Type: text
+#. description
+#: ../ubiquity.templates:302001
+msgid "LVM..."
+msgstr "LVM..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:303001
+msgid "Volume groups:"
+msgstr "Vuolggačeahkki:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:304001
+msgid "Encryption Options"
+msgstr "Krypteringválljemat"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:305001
+msgid "Physical volumes:"
+msgstr "Fysalaš vuolggačeahkki:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:307001
+msgid "Encrypt this partition (LUKS)"
+msgstr "Krypter dán partišuvnna (LUKS)"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:308001
+msgid "MB"
+msgstr "MB"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:309001
+msgid ""
+"Logical Volume Management (LVM) lets ${RELEASE} treat multiple physical "
+"volumes as a single volume."
+msgstr ""
+"Logalaš Vuolggaedemon (LVM) addá ${RELEASE}:ii vejolašvuođa gieđahallat "
+"máŋga fysalaš vuolggačeaekki nu go okta vuolggačeahkki."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:310001
+msgid "Logical Volume Management"
+msgstr "Logalaš Vuolggaedemon"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:311001
+msgid "Encryption options..."
+msgstr "Krypteringválljemat..."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:312001
+msgid "UEFI Secure Boot"
+msgstr "UEFI Dáhkádus Boahtteváldi"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:313001
+msgid ""
+"You have chosen to enable third-party software as part of your install, "
+"which for this system includes hardware drivers for graphics and/or Wi-Fi "
+"hardware. Your system also has UEFI Secure Boot enabled. UEFI Secure Boot "
+"needs to be configured to allow the use of these third-party drivers."
+msgstr ""
+"Don leat válljen aktiverehit goalmmát-oasbeliid prográmmagálvvu oassin iežat "
+"sajáiduhttimis, mii dán vuogádahkii sisttisdoallá jođiha "
+"mašiidnagálvvudrivveriid gráfihkka- ja/dahje Wi-Fi-jođiheddjiide. Du "
+"vuogádagas lea maiddái UEFI Dáhkádus Boahtteváldi aktiverejuvvon. UEFI "
+"Dáhkádus Boahtteváldi dárbbašuvvo heivehit vai dát goalmmát-oasbeliid "
+"drivverat sáhttet geavahuvvot."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:313001
+msgid ""
+"After installation completes, Ubuntu will assist you in configuring UEFI "
+"Secure Boot. To ensure that this change is being made by you as an "
+"authorized user, and not by an attacker, you must choose a password now and "
+"then use the same password after reboot to confirm the change."
+msgstr ""
+"Sajáiduhttima maŋŋá Ubuntu veahkeha du heivehit UEFI Dáhkádus Boahtteválddi. "
+"Dan sihkkarastit ahte dát rievdadus dahkkojuvvo du bokte autoriserejuvvon "
+"geavaheaddjin, iige bahásáhttideaddji, dárbbašat dál válljet beassansáni ja "
+"de geavahit seamma beassansáni ođđasit álggahettiin vai doaččahat rievdadusa."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:313001
+msgid ""
+"<span foreground=\"darkred\">Warning</span>: If you choose not to install "
+"these drivers, or if you proceed but do not confirm the password upon "
+"reboot, Ubuntu will still be able to boot on your system but these third-"
+"party drivers will not be available for your hardware."
+msgstr ""
+"<span foreground=\"darkred\">Árvvus</span>: Jus it vállje sajáiduhttit dáid "
+"drivveriid, dahje jus joatkát muhto it duođaš beassansáni ođđasit "
+"álggahettiin, Ubuntu sáhttá ain álggahuvvot du vuogádagas muhto dát goalmmát-"
+"oasbeliid drivverat eai šat leat oažžumis du mašiidnagálvui."
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:314001
+msgid "SecureBoot key for MokPW"
+msgstr "DáhkádusBoahtteválddi čoavdda MokPW:ii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:315001
+#, no-c-format
+msgid "partition #%(partid)s as %(parttype)s used for %(partusage)s"
+msgstr ""
+"partišuvdna #%(partid)s šládja %(parttype)s geavahuvvon %(partusage)s várás"
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:316001
+msgid "Key to secure the keystore on ZFS installations"
+msgstr "Čoavdda dáhkádussii čoavddabáikki ZFS-sajáiduhttimiin"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:317001
+msgid "Authenticate against a directory"
+msgstr "Duođaš direktora vuostá"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:318001
+msgid "Active Directory domain name"
+msgstr "Aktiiva Direktora váldonamma"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:319001
+msgid "Administrator to join the domain"
+msgstr "Hálddašeaddji mii searvá váldui"
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:320001
+msgid "Administrator password to join the domain"
+msgstr "Hálddašeaddji beassansátni searvat váldui"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:321001
+msgid "Use Active Directory"
+msgstr "Geavat Aktiiva Direktora"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:322001
+msgid " You'll enter domain and other details in the next step."
+msgstr " Don čálet válddu ja eará dieđuid čuovvovaš mearrádusas."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:323001
+msgid "Domain:"
+msgstr "Váldu:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:324001
+msgid "You must enter a domain name"
+msgstr "Don fertet čállit váldonama"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:325001
+msgid "Test Connection"
+msgstr "Geahččal oktavuođa"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:326001
+msgid "Domain Administrator:"
+msgstr "Váldohálddašeaddji:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:327001
+msgid "You must enter a user name"
+msgstr "Don fertet čállit geavaheaddjinama"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:329001
+msgid "Configure Active Directory"
+msgstr "Heiveha Aktiiva Direktora"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:330001
+msgid "That name already exists on the network."
+msgstr "Dat namma lea juo fierpmádagas."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:331001
+msgid "Failed to connect to domain."
+msgstr "Filtii čatnat váldui."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:332001
+msgid "Enable recovery key:"
+msgstr "Aktivere máhcahangalčča:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:333001
+msgid "Recovery key:"
+msgstr "Máhcahangalččat:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:334001
+msgid "Confirm recovery key:"
+msgstr "Duođaš máhcahangalčča:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:335001
+msgid "Display recovery key:"
+msgstr "Čájet máhcahangalčča:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:336001
+msgid ""
+"A recovery key is generated and will be temporarily saved on the live "
+"system. You can select an alternate location. Save this file and keep it in "
+"a safe place elsewhere before rebooting."
+msgstr ""
+"Máhcahangalččat ráhkaduvvo ja vurdojuvvo gaskabottalaččat live-vuogádahkii. "
+"Sáhtát válljet eará báikki. Vurde dán fiilla ja doalat dasa dorvvolaš báikái "
+"eará sadjái ovdal ođđasit álggahahttit."
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:337001
+msgid "Location:"
+msgstr "Báiki:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:338001
+msgid "It is not recommended to store the key on a non removable device."
+msgstr "Ii ávžžuhuvvo vurkkodit čoavdaga dutnje mii ii sáhte eret váldit."
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:339001
+msgid "Crypto key for LUKS + LVM"
+msgstr "Kryptograafalaš čoavdda LUKS + LVM:ii"
+
+#. Type: password
+#. Description
+#: ../ubiquity.templates:340001
+msgid "Recovery key for LUKS + LVM"
+msgstr "Máhcahangalččat LUKS + LVM:ii"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:341001
+msgid "Could not save recovery key:"
+msgstr "Ii sáhttán vurkkodit máhcahangalčča:"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:341001
+msgid "${ERRORMSG}"
+msgstr "${ERRORMSG}"
+
+#. Type: text
+#. Description
+#: ../ubiquity.templates:342001
+msgid "Enter recovery key filename"
+msgstr "Čále máhcahangalčča fiillanama"
+
+#. Type: title
+#. Description
+#. Info message displayed when running in OEM mode
+#: ../oem-config-check.templates:2001
+msgid "OEM mode (for manufacturers only)"
+msgstr "OEM-modi (dušše buvttadeaddjiide)"
+
+#. Type: text
+#. Description
+#. Translators: OEM stands for "Original Equipment Manufacturer", used in
+#. this case to describe an organisation that pre-installs the operating
+#. system on hardware and then sells the result to end users. These strings
+#. will typically only be displayed to OEMs themselves, so you don't have to
+#. worry too much about clarity.
+#: ../oem-config-udeb.templates:1001
+msgid "Prepare for OEM configuration"
+msgstr "Ráhkadahte OEM-heivehusa várás"
+
+#. Type: text
+#. Description
+#. finish-install progress bar item
+#: ../oem-config-udeb.templates:2001
+msgid "Preparing for OEM configuration..."
+msgstr "Ráhkadamen OEM-heivehusa..."
+
+#. Type: text
+#. Description
+#: ../oem-config-udeb.templates:3001
+msgid "Ready for OEM configuration"
+msgstr "Gárvvis OEM-heivehusii"
+
+#. Type: text
+#. Description
+#: ../oem-config-udeb.templates:3001
+msgid ""
+"When you boot into the new system, you will be able to log in as the 'oem' "
+"user with the password you selected earlier; this user also has "
+"administrative privileges using 'sudo'. You will then be able to make any "
+"additional modifications you require to the system."
+msgstr ""
+"Go álggahat ođđa vuogádaga, sáhtát logget sisa 'oem'-geavaheaddjin dain "
+"beassansániin maid válljehpedje ovdal; dát geavaheaddji maiddái lea "
+"hálddašanriekti 'sudo' geavahettiin. Dasto sáhtát dahkat "
+"lassimodifikationaid maid dárbbašat vuogádahkii."
+
+#. Type: text
+#. Description
+#: ../oem-config-udeb.templates:3001
+msgid ""
+"Once the system is configured to your satisfaction, run 'oem-config-"
+"prepare'. This will cause the system to delete the temporary 'oem' user and "
+"ask the end user various configuration questions the next time it boots."
+msgstr ""
+"Go vuogádat lea heivehuvvon du beroštumiid mielde, geavat 'oem-config-"
+"prepare'. Dat dagaha ahte vuogádat sihko gaskabottalaš 'oem'-geavaheaddji ja "
+"jearrá loahppageavaheaddjis máŋga heivehusgažaldagaid čuovvovaš háve go dat "
+"álggahuvvo."
+
+#. Type: text
+#. Description
+#: ../oem-config.templates:3001
+msgid "Removing packages"
+msgstr "Sihkko páhkaid"

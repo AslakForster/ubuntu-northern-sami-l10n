@@ -1,0 +1,483 @@
+# Northern Sami translation for update-notifier
+# Copyright (c) 2012 Rosetta Contributors and Canonical Ltd 2012
+# This file is distributed under the same license as the update-notifier package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2012.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: update-notifier\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-04-16 21:07+0000\n"
+"PO-Revision-Date: 2026-03-24 04:39+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:32+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+"Language: se\n"
+
+#: ../data/apt_check.py:63
+#, python-format
+msgid "Unknown Error: '%s' (%s)"
+msgstr "Dovdameahttun meattáhus: '%s' (%s)"
+
+#: ../data/apt_check.py:152
+#, python-format
+msgid "%d of these updates is an ESM %s security update."
+msgid_plural "%d of these updates are ESM %s security updates."
+msgstr[0] "%d dain ođasmahttimiin lea ESM %s turvvaođasmihttun."
+msgstr[1] "%d dain ođasmahttimiin leat ESM %s turvvaođasmihttumat."
+
+#: ../data/apt_check.py:181
+#, python-format
+msgid ""
+"%i additional security update can be applied with ESM %s.\n"
+"Learn more about enabling ESM %s service %s"
+msgid_plural ""
+"%i additional security updates can be applied with ESM %s.\n"
+"Learn more about enabling ESM %s service %s"
+msgstr[0] ""
+"%i lassedavtta turvvaođasmihttun sáhttá bidjat fámus ESM %s:in.\n"
+"Lassedieđut ESM %s bálvalusa fámusteamis %s"
+msgstr[1] ""
+"%i lassedavtta turvvaođasmihttuma sáhttá bidjat fámus ESM %s:in.\n"
+"Lassedieđut ESM %s bálvalusa fámusteamis %s"
+
+#: ../data/apt_check.py:197
+#, python-format
+msgid "Enable ESM %s to receive additional future security updates."
+msgstr ""
+
+#: ../data/apt_check.py:205
+msgid "See https://ubuntu.com/esm or run: sudo pro status"
+msgstr "Geahča https://ubuntu.com/esm dahje vuojáža: sudo pro status"
+
+#: ../data/apt_check.py:213
+#, python-format
+msgid "Expanded Security Maintenance for %s is enabled."
+msgstr "Expanded Security Maintenance %s:ii lea fámustus."
+
+#: ../data/apt_check.py:217
+#, python-format
+msgid "Expanded Security Maintenance for %s is not enabled."
+msgstr "Expanded Security Maintenance %s:ii leat fámustus."
+
+#: ../data/apt_check.py:246
+#, python-format
+msgid "%i update can be applied immediately."
+msgid_plural "%i updates can be applied immediately."
+msgstr[0] "%i ođasmihttun sáhttá bidjat fámus dál."
+msgstr[1] "%i ođasmihttuma sáhttá bidjat fámus dál."
+
+#: ../data/apt_check.py:260
+#, python-format
+msgid "%i of these updates is a standard security update."
+msgid_plural "%i of these updates are standard security updates."
+msgstr[0] "%i dain ođasmahttimiin lea dábálaš turvvaođasmihttun."
+msgstr[1] "%i dain ođasmahttimiin leat dábálaš turvvaođasmihttumat."
+
+#: ../data/apt_check.py:270
+msgid "To see these additional updates run: apt list --upgradable"
+msgstr ""
+"Jos hálidat oaidnit dán lassedavtti ođasmahttimiid, vuojáža: apt list --"
+"upgradable"
+
+#: ../data/apt_check.py:385
+#, python-format
+msgid "Error: Opening the cache (%s)"
+msgstr "Meattáhus: Ráhkadansaji rabadeapmi (%s)"
+
+#: ../data/apt_check.py:395
+msgid "Error: BrokenCount > 0"
+msgstr "Meattáhus: BrokenCount > 0"
+
+#: ../data/apt_check.py:402
+#, python-format
+msgid "Error: Marking the upgrade (%s)"
+msgstr "Meattáhus: Ođasmahttima merken (%s)"
+
+#: ../data/apt_check.py:517
+msgid "Show the packages that are going to be installed/upgraded"
+msgstr "Čájet daid bádji masat main lea ođasmahttin/installeren"
+
+#: ../data/apt_check.py:523
+msgid "Show human readable output on stdout"
+msgstr "Čájet olbmo lohkanvárddosa stdout:ii"
+
+#: ../data/apt_check.py:528
+msgid "Do not show esm related messages in human readable output"
+msgstr "Ále čájet ESM:ii laktáseaddji dieđuid olbmo lohkanvárddosis"
+
+#: ../data/apt_check.py:533
+msgid ""
+"Return the time in days when security updates are installed unattended (0 "
+"means disabled)"
+msgstr ""
+"Máhcat áiggi beaivviin go turvvaođasmihttumat installerejuvvojit "
+"automáhtalaččat (0 mearkkaša heaittihuvvon)"
+
+#: ../src/crash.c:46 ../src/system-crash.c:20
+msgid "System program problem detected"
+msgstr "Gárvvisprográmma váttisvuohta gávdnon"
+
+#: ../src/crash.c:47 ../src/system-crash.c:21
+msgid "Do you want to report the problem now?"
+msgstr "Hálidatko raporteret váttisvuođa dál?"
+
+#: ../src/crash.c:57 ../src/system-crash.c:31
+msgid "Report problem…"
+msgstr "Raportere váttisvuohta..."
+
+#: ../src/crash.c:99 ../src/crash.c:206
+msgid "Crash report detected"
+msgstr "Časkojumi raporta gávdnon"
+
+#: ../src/crash.c:100
+msgid ""
+"An application has crashed on your system (now or in the past). Click on the "
+"notification icon to display details. "
+msgstr ""
+"Prográmma lea časkojuvvon ovttas systemtain (dál dahje ovdal). Coahkkal "
+"diehtuihat logahii oaidnit lassedieđuid. "
+
+#: ../src/cdroms.c:48
+msgid "Software Packages Volume Detected"
+msgstr "Prográmma báji volbma gávdnon"
+
+#: ../src/cdroms.c:49
+msgid ""
+"<span weight=\"bold\" size=\"larger\">A volume with software packages has "
+"been detected.</span>\n"
+"\n"
+"Would you like to open it with the package manager?"
+msgstr ""
+"<span weight=\"bold\" size=\"larger\">Volbma mas leat prográmma bájjit lea "
+"gávdnon.</span>\n"
+"\n"
+"Hálidatko rababet dan bájihánteriin?"
+
+#: ../src/cdroms.c:57
+msgid "Start Package Manager"
+msgstr "Álgit Package Manager"
+
+#: ../src/cdroms.c:63
+msgid "Upgrade volume detected"
+msgstr "Ođasmahttinvolbma gávdnon"
+
+#: ../src/cdroms.c:64
+msgid ""
+"<span weight=\"bold\" size=\"larger\">A distribution volume with software "
+"packages has been detected.</span>\n"
+"\n"
+"Would you like to try to upgrade from it automatically? "
+msgstr ""
+"<span weight=\"bold\" size=\"larger\">Juhkkinvolbma mas leat prográmma "
+"bájjit lea gávdnon.</span>\n"
+"\n"
+"Hálidatko geahččalit ođasmahttit das automáhtalaččat? "
+
+#: ../src/cdroms.c:71
+msgid "Run upgrade"
+msgstr "Vuoje ođasmahttimiid"
+
+#: ../src/cdroms.c:79
+msgid "APTonCD volume detected"
+msgstr "APTonCD volbma gávdnon"
+
+#: ../src/cdroms.c:80
+msgid ""
+"<span weight=\"bold\" size=\"larger\">A volume with unofficial software "
+"packages has been detected.</span>\n"
+"\n"
+"Would you like to open it with the package manager?"
+msgstr ""
+"<span weight=\"bold\" size=\"larger\">Volbma mas leat ii-officiála prográmma "
+"bájjit lea gávdnon.</span>\n"
+"\n"
+"Hálidatko rababet dan bájihánteriin?"
+
+#: ../src/cdroms.c:88
+msgid "Start package manager"
+msgstr "Álgit bájihántera"
+
+#: ../src/hooks.c:412 ../ui/hooks-dialog.ui.h:2
+msgid "_Run this action now"
+msgstr "_Vuoje dán doaimma dál"
+
+#: ../src/hooks.c:564 ../src/hooks.c:723
+msgid "Information available"
+msgstr "Dieđut leat olamuttus"
+
+#: ../src/hooks.c:724
+msgid "Click on the notification icon to show the available information.\n"
+msgstr "Coahkkal diehtuihat logahii čájehit olámuttus dieđuid.\n"
+
+#: ../src/livepatch.c:63 ../src/livepatch.c:65
+msgid "Show Settings…"
+msgstr "Čájeheapmái..."
+
+#: ../src/livepatch.c:136
+msgid "An update has just been applied."
+msgstr "Ođasmihttun lea dál fámustuvvon."
+
+#: ../src/livepatch-tray.c:85
+msgid "Livepatch Settings…"
+msgstr "Livepatch heivehusat..."
+
+#: ../src/livepatch-tray.c:118 ../src/livepatch-tray.c:134
+msgid "Livepatch is on"
+msgstr "Livepatch lea alde"
+
+#: ../src/livepatch-tray.c:146
+msgid "No current updates"
+msgstr "Eai dálá ođasmahttimat"
+
+#: ../src/livepatch-tray.c:148
+#, c-format
+msgid "%zd current update"
+msgid_plural "%zd current updates"
+msgstr[0] "%zd dálá ođasmihttun"
+msgstr[1] "%zd dálá ođasmihttuma"
+
+#: ../src/livepatch-tray.c:166
+msgid "An error occured when checking for Livepatch updates."
+msgstr "Meattáhus gávdnon go dárkkistii Livepatch ođasmahttimiid."
+
+#: ../src/livepatch-tray.c:171
+msgid "An error occured when applying Livepatch updates."
+msgstr "Meattáhus gávdnon go bidjá fámus Livepatch ođasmahttimiid."
+
+#: ../src/reboot.c:32 ../src/reboot.c:254 ../src/reboot.c:255
+msgid "System restart required"
+msgstr "Gárvvis cealká álggahit ođđasit"
+
+#: ../src/reboot.c:33
+msgid ""
+"To finish updating your system, please restart it.\n"
+"\n"
+"Click on the notification icon for details."
+msgstr ""
+"Vai systema ođasmahttin šaddá gearggus, álggah dan ođđasit.\n"
+"\n"
+"Coahkkal diehtuihat logahii lassedieđuid várás."
+
+#: ../src/reboot.c:110
+msgid "Reboot failed"
+msgstr "Ođđasit álgim ii lihkostuvvan"
+
+#: ../src/reboot.c:111
+msgid "Failed to request reboot, please shutdown manually"
+msgstr ""
+"Ii lihkostuvvan áššit ođđasit álgima, dearvvaš geahča ja heaittih "
+"manuálalaččat"
+
+#: ../src/ubuntu-advantage.c:88
+msgid "Ubuntu Pro is available for this computer."
+msgstr "Ubuntu Pro lea olámuttus dán dihtoris."
+
+#: ../src/ubuntu-advantage.c:89
+msgid "Do you want to enable Ubuntu Pro?"
+msgstr "Hálidatko fámustit Ubuntu Pro?"
+
+#: ../src/ubuntu-advantage.c:92
+msgid "Don’t remind me again"
+msgstr "Ále muituš mu fas"
+
+#: ../src/ubuntu-advantage.c:94 ../src/ubuntu-advantage.c:96
+msgid "Enable Ubuntu Pro"
+msgstr "Fámusta Ubuntu Pro"
+
+#: ../src/update.c:38
+msgid "Install Now"
+msgstr "Installa dál"
+
+#: ../src/update.c:43
+msgid "Show Updates"
+msgstr "Čájet ođasmahttimiid"
+
+#: ../src/update.c:113
+#, c-format
+msgid "There is %i update available"
+msgid_plural "There are %i updates available"
+msgstr[0] "Lea %i ođasmihttun olámuttus"
+msgstr[1] "Leat %i ođasmihttuma olámuttus"
+
+#: ../src/update.c:186
+msgid "Show notifications"
+msgstr "Čájet muittuhus"
+
+#. and update the tooltip
+#: ../src/update.c:243
+msgid "A package manager is working"
+msgstr "Bájihánter doaibmá"
+
+#. now show a notification handle
+#: ../src/update.c:316
+#, c-format
+msgid "%i Update Available"
+msgid_plural "%i Updates Available"
+msgstr[0] "%i ođasmihttun olámuttus"
+msgstr[1] "%i ođasmihttuma olámuttus"
+
+#. TRANSLATORS: %s is the already translated name for the update-manager.desktop application
+#: ../src/update.c:322
+#, c-format
+msgid "You can review them in the %s."
+msgstr "Sáhtát dárkkistit daid %s:as."
+
+#: ../src/update.c:365
+msgid ""
+"The update information is outdated. This may be caused by network problems "
+"or by a repository that is no longer available. Please update manually by "
+"selecting 'Show updates' from the indicator menu, and watching for any "
+"failing repositories."
+msgstr ""
+"Ođasmahttindieđut leat boarásmuvvan. Dát sáhttá johtit "
+"fierpmádatváttisvuođain dahje repo-siiddus mii ii leat šat olamuttus. Divot "
+"manuálalaččat válljen 'Čájet ođasmahttimiid' čájeheaddji fállosis, ja "
+"geahčče jus muhtin repo-siiddut eai doaimma."
+
+#: ../src/update.c:657
+#, c-format
+msgid ""
+"An error occurred, please run Package Manager from the right-click menu or "
+"apt-get in a terminal to see what is wrong.\n"
+"The error message was: '%s'. "
+msgstr ""
+"Meattáhus gávdnon, dearvvaš vuojáža Package Manager olgeš-coahkkalanfállosis "
+"dahje apt-get terminálas oaidnit mii lea meattáhus.\n"
+"Meattáhusreivve lea: '%s'. "
+
+#: ../src/update.c:664
+msgid ""
+"An error occurred, please run Package Manager from the right-click menu or "
+"apt-get in a terminal to see what is wrong."
+msgstr ""
+"Meattáhus gávdnon, dearvvaš vuojáža Package Manager olgeš-coahkkalanfállosis "
+"dahje apt-get terminálas oaidnit mii lea meattáhus."
+
+#: ../src/update.c:668
+msgid ""
+"This usually means that your installed packages have unmet dependencies"
+msgstr ""
+"Dát dábálaččat mearkkaša ahte du installerjuvvon bájjit eai leat buot "
+"gáibádusat"
+
+#: ../src/update.c:681
+msgid "A problem occurred when checking for the updates."
+msgstr "Váttisvuohta gávdnon go dárkkistii ođasmahttimiid."
+
+#: ../src/update-notifier.c:616
+msgid "- inform about updates"
+msgstr "- muital ođasmahttimiin"
+
+#: ../src/update-notifier.c:618
+#, c-format
+msgid "Failed to init the UI: %s\n"
+msgstr "Ii lihkostuvvan álggahit GUI: %s\n"
+
+#: ../src/update-notifier.c:619
+msgid "unknown error"
+msgstr "amas meattáhus"
+
+#: ../src/update-notifier.c:647
+msgid "update-notifier"
+msgstr "ođasmahttinmuituš"
+
+#: ../ui/hooks-dialog.ui.h:1
+msgid "<span weight=\"bold\" size=\"larger\">Update information</span>"
+msgstr "<span weight=\"bold\" size=\"larger\">Ođasmahttindieđut</span>"
+
+#: ../ui/reboot-dialog.ui.h:1
+msgid "Restart Required"
+msgstr "Ođđasit álgim gáibida"
+
+#: ../ui/reboot-dialog.ui.h:2
+msgid "Restart _Later"
+msgstr "Ođđasit álggit _maŋŋel"
+
+#: ../ui/reboot-dialog.ui.h:3
+msgid "_Restart Now"
+msgstr "_Álggat ođđasit dál"
+
+#: ../ui/reboot-dialog.ui.h:4
+msgid ""
+"The computer needs to restart to finish installing updates. Please save your "
+"work before continuing."
+msgstr ""
+"Dihtor ferte álggahit ođđasit vai ođasmahttimiid installeremiid šaddá "
+"gearggus. Dárkilis, vurke dutnje barggus ovdal go joatká."
+
+#: ../data/com.ubuntu.update-notifier.policy.in.h:1
+msgid "Authentication is needed to upgrade"
+msgstr "Ođasmahttin gáibiduvvo autentiseren"
+
+#: ../data/com.ubuntu.update-notifier.policy.in.h:2
+msgid "Authentication is needed to query package system lock status"
+msgstr "Autentiseren gáibiduvvo jearrat bájisystema låsa stáhtusa"
+
+#: ../data/update-notifier.desktop.in.h:1
+msgid "Update Notifier"
+msgstr "Ođasmahttinmuituš"
+
+#: ../data/update-notifier.desktop.in.h:2
+msgid "Check for available updates automatically"
+msgstr "Dárkkist olamuttus ođasmahttimiid automáhtalaččat"
+
+#: ../data/ubuntu-advantage-notification.desktop.in.h:1
+msgid "Ubuntu Advantage Notification"
+msgstr "Ubuntu Advantage muituš"
+
+#: ../data/ubuntu-advantage-notification.desktop.in.h:2
+msgid "Notifies user if user has not connected to Ubuntu Advantage."
+msgstr ""
+"Muituš geavaheaddjii jus geavaheaddji ii leat čatnan Ubuntu Advantage:ii."
+
+#. Name
+#: ../data/package-data-downloads-failed.in:2
+msgid "Failure to download extra data files"
+msgstr "Lassedieđafáiluid viežžan ii lihkostuvvan"
+
+#. Description
+#: ../data/package-data-downloads-failed.in:5
+#: ../data/package-data-downloads-failed-permanently.in:3
+msgid ""
+"The following packages requested additional data downloads after package "
+"installation, but the data could not be downloaded or could not be processed."
+msgstr ""
+"Čuovvovaš bájjit jearre lassedieđaid viežžama báji installerema maŋŋá, muhto "
+"dieđuid ii sáhttán viežžat dahje ii sáhttán dahkkot."
+
+#. Description
+#: ../data/package-data-downloads-failed.in:5
+#: ../data/package-data-downloads-failed-permanently.in:3
+msgid "  $packages"
+msgstr "  $packages"
+
+#. Description
+#: ../data/package-data-downloads-failed.in:5
+msgid ""
+"The download will be attempted again later, or you can try the download "
+"again now.  Running this command requires an active Internet connection."
+msgstr ""
+"Viežžama geahččalit fas maŋŋel, dahje sáhtát geahččalit viežžama fas dál. "
+"Dán gávtti vuojádeapmi gáibidá aktiivvalaš fierpmádatčatnima."
+
+#. Name
+#: ../data/package-data-downloads-failed-permanently.in:2
+msgid "Data files for some packages could not be downloaded"
+msgstr "Muhtin bájiid dieđafáiluid ii sáhttán viežžat"
+
+#. Description
+#: ../data/package-data-downloads-failed-permanently.in:3
+msgid ""
+"This is a permanent failure that leaves these packages unusable on your "
+"system.  You may need to fix your Internet connection, then remove and "
+"reinstall the packages to fix this problem."
+msgstr ""
+"Dát lea bissovaš meattáhus mii dagaha ahte dát bájjit eat geavahuvvo du "
+"systemtas. Sáhtát dárbbašit divot du fierpmádatčatnima, de sihkkut ja "
+"installeret fas bájjit divot dán váttisvuođa."

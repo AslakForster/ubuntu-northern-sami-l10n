@@ -1,0 +1,175 @@
+# Northern Sami translation for gnome-menus
+# Copyright (c) 2012 Rosetta Contributors and Canonical Ltd 2012
+# This file is distributed under the same license as the gnome-menus package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2012.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gnome-menus\n"
+"Report-Msgid-Bugs-To: FULL NAME <EMAIL@ADDRESS>\n"
+"POT-Creation-Date: 2020-03-10 18:46-0500\n"
+"PO-Revision-Date: 2026-05-14 12:16+0000\n"
+"Last-Translator: Christopher Forster <Unknown>\n"
+"Language-Team: Northern Sami <se@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Launchpad-Export-Date: 2026-05-14 15:32+0000\n"
+"X-Generator: Launchpad (build 21e17fefcf122f18da93c143f29f40ba940e464c)\n"
+
+#: desktop-directories/AudioVideo.directory.desktop.in:3
+msgid "Sound & Video"
+msgstr "Jietna ja Video"
+
+#: desktop-directories/AudioVideo.directory.desktop.in:4
+msgid "Multimedia menu"
+msgstr "Multimedia fállu"
+
+#: desktop-directories/AudioVideo.directory.desktop.in:6
+msgid "applications-multimedia"
+msgstr "Multimedia-Prográmmat"
+
+#: desktop-directories/Development.directory.desktop.in:3
+msgid "Programming"
+msgstr "Programmere"
+
+#: desktop-directories/Development.directory.desktop.in:4
+msgid "Tools for software development"
+msgstr "Prográmmaráhkadeami reaiddut"
+
+#: desktop-directories/Development.directory.desktop.in:6
+msgid "applications-development"
+msgstr "prográmmaid ovddideapmi"
+
+#: desktop-directories/Education.directory.desktop.in:3
+msgid "Education"
+msgstr "Oahpahus"
+
+#: desktop-directories/Education.directory.desktop.in:5
+msgid "applications-science"
+msgstr "applikašuvdnadieđa"
+
+#: desktop-directories/Game.directory.desktop.in:3
+msgid "Games"
+msgstr "Spealut"
+
+#: desktop-directories/Game.directory.desktop.in:4
+msgid "Games and amusements"
+msgstr "Spealut ja guoimmuheamit"
+
+#: desktop-directories/Game.directory.desktop.in:6
+msgid "applications-games"
+msgstr "prográmmat-spealut"
+
+#: desktop-directories/Graphics.directory.desktop.in:3
+msgid "Graphics"
+msgstr "Grafihkka"
+
+#: desktop-directories/Graphics.directory.desktop.in:4
+msgid "Graphics applications"
+msgstr "Grafihkka Prográmmat"
+
+#: desktop-directories/Graphics.directory.desktop.in:6
+msgid "applications-graphics"
+msgstr "prográmmat-grafihkka"
+
+#: desktop-directories/Network.directory.desktop.in:3
+msgid "Internet"
+msgstr "Interneahtta"
+
+#: desktop-directories/Network.directory.desktop.in:4
+msgid "Programs for Internet access such as web and email"
+msgstr "Interneahttaoktavuođa prográmmat nugo neahtta ja e-poasta"
+
+#: desktop-directories/Network.directory.desktop.in:6
+#: desktop-directories/X-GNOME-WebApplications.directory.desktop.in:6
+msgid "applications-internet"
+msgstr "prográmmat-interneahtta"
+
+#: desktop-directories/Office.directory.desktop.in:3
+msgid "Office"
+msgstr "Kántuvra"
+
+#: desktop-directories/Office.directory.desktop.in:4
+msgid "Office Applications"
+msgstr "Kantuvraapplikašuvnnat"
+
+#: desktop-directories/Office.directory.desktop.in:6
+msgid "applications-office"
+msgstr "prográmmakantuvra"
+
+#: desktop-directories/System-Tools.directory.desktop.in:3
+msgid "System Tools"
+msgstr "Reaiddut Vuogádat"
+
+#: desktop-directories/System-Tools.directory.desktop.in:4
+msgid "System configuration and monitoring"
+msgstr "Systema konfigureren ja čuovvoleapmi"
+
+#: desktop-directories/System-Tools.directory.desktop.in:6
+msgid "applications-system"
+msgstr "prográmmaid-vuogádat"
+
+#: desktop-directories/Utility-Accessibility.directory.desktop.in:3
+msgid "Universal Access"
+msgstr "Universála beassanlohpi"
+
+#: desktop-directories/Utility-Accessibility.directory.desktop.in:4
+msgid "Universal Access Settings"
+msgstr "Universála sisabeassanheiveheamit"
+
+#: desktop-directories/Utility-Accessibility.directory.desktop.in:7
+msgid "preferences-desktop-accessibility"
+msgstr "miellaguottuid-dihtor-geavaheapmi"
+
+#: desktop-directories/Utility.directory.desktop.in:3
+msgid "Accessories"
+msgstr "Liigeávdnasat"
+
+#: desktop-directories/Utility.directory.desktop.in:4
+msgid "Desktop accessories"
+msgstr "Dihtorrusttegat"
+
+#: desktop-directories/Utility.directory.desktop.in:6
+#: desktop-directories/X-GNOME-Utilities.directory.desktop.in:6
+msgid "applications-accessories"
+msgstr "prográmmat-liigeávdnasat"
+
+#: desktop-directories/X-GNOME-Menu-Applications.directory.desktop.in:3
+#: desktop-directories/X-GNOME-Menu-Applications.directory.desktop.in:4
+msgid "Applications"
+msgstr "Prográmmat"
+
+#: desktop-directories/X-GNOME-Menu-Applications.directory.desktop.in:6
+#: desktop-directories/X-GNOME-Other.directory.desktop.in:6
+#: desktop-directories/X-GNOME-Sundry.directory.desktop.in:5
+msgid "applications-other"
+msgstr "prográmmat-eará"
+
+#: desktop-directories/X-GNOME-Other.directory.desktop.in:3
+msgid "Other"
+msgstr "Eará"
+
+#: desktop-directories/X-GNOME-Other.directory.desktop.in:4
+msgid "Applications that did not fit in other categories"
+msgstr "Ohcamušat mat eai heive eará kategoriijaide"
+
+#: desktop-directories/X-GNOME-Sundry.directory.desktop.in:3
+msgid "Sundry"
+msgstr "Máŋggalágan"
+
+#: desktop-directories/X-GNOME-Utilities.directory.desktop.in:3
+msgid "Utilities"
+msgstr "Reaiddut"
+
+#: desktop-directories/X-GNOME-Utilities.directory.desktop.in:4
+msgid "Small but useful GNOME tools"
+msgstr ""
+
+#: desktop-directories/X-GNOME-WebApplications.directory.desktop.in:3
+msgid "Web Applications"
+msgstr "Neahttaprográmmat"
+
+#: desktop-directories/X-GNOME-WebApplications.directory.desktop.in:4
+msgid "Applications and sites saved from Web"
+msgstr "Prográmmat ja siiddut leat vurkejuvvon neahttasiiddus"
